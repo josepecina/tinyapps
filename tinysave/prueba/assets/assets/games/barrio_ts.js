@@ -253,3 +253,7 @@ signAt=function(x,y,L){const T=LVd[L],c=(CFG.col&&CFG.col[L])||T.c,nm=(CFG.lv&&C
  if(T.locked){g.font='900 10px N';const pw=g.measureText('PRÓXIMAMENTE').width+16;g.fillStyle='#22324F';rr(-pw/2,H/2+6,pw,16,8);g.fill();txt('PRÓXIMAMENTE',0,H/2+14.5,10,'#fff',900,'center','N');}
  g.restore();};
 fixSigns=function(){SIGNS.forEach(q=>{q[0]=Math.max(92,Math.min(W-92,q[0]));});};
+
+// ======================= r36 (Jose) =======================
+// · La parada guarda su dibujo por id + hecho + DORADO + hoy (antes solo id + hecho: al cambiar a un comodín seguía del color normal).
+stSpr=function(p){const key=p.id+'|'+(p.done?1:0)+(p.gold?'g':'')+(p.cur?'c':'')+(p.lock?'l':'');let c=STC.get(key);if(!c){c=document.createElement('canvas');c.width=Math.ceil(70*BS);c.height=Math.ceil(70*BS);g=c.getContext('2d');g.scale(BS,BS);g.translate(35-p.x,40-p.y);drawStation(p);STC.set(key,c);g=ctx;}return c;};
