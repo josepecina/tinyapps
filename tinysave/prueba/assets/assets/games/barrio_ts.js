@@ -186,3 +186,70 @@ drawStation=function(p){const x=p.x,y=p.y,r=21,c=p.gold?'#E2A21A':(CFG.col&&CFG.
  g.fillStyle='rgba(255,255,255,.6)';g.beginPath();g.ellipse(x-7,y-13,5,2.2,-.5,0,7);g.fill();};
 // botón de Savy arriba a la derecha: con el color del barrio cuando estás sobre Savy, blanco si no
 setInterval(()=>{try{const b=document.getElementById('hoy');if(!b||!booted)return;const p=roadXY(TODAY),on=Math.abs(cy-p[1])<vh*.3,c=(CFG.col&&CFG.col[0])||'#2FA38C';b.style.background=on?c:'#FFFFFF';b.style.color=on?'#FFFFFF':'#22324F';b.style.border='2px solid '+(on?sh(c,-.25):'#D8DEE8');}catch(e){}},250);
+// ======================= r34 (Jose, 1 dic) — Barrios =======================
+// · Solo se mueve de ARRIBA ABAJO: el zoom se queda fijo en «el ancho entero del mapa» (antes se movía un poco de lado).
+const _clamp34=clamp;clamp=function(){if(MODE==='big'&&zb){z=zb;}_clamp34();};
+zoomAt=function(){clamp();};
+// · Savy del tamaño de una parada (no gigante), nítido con cualquier zoom, y ENTRE la última conseguida y la siguiente:
+//   avanza a medida que consigues objetivos. La parada de hoy ya se ve (con su número); tocar a Savy la abre.
+const _boot34=boot2;boot2=function(){_boot34();window.SAVY_K=.62;tinyC=null;};
+const _reb34=barRebuild;barRebuild=function(){_reb34();window.SAVY_K=.62;tinyC=null;};
+tinyPos=function(){const cur=PRZ.find(p=>p.cur&&!p.home);if(!cur)return roadXY(TODAY);const i=PRZ.indexOf(cur),prev=PRZ[i-1];return roadXY(prev?(prev.pos+cur.pos)/2:cur.pos-1.5);};
+const _ob34=openBubble;openBubble=function(p){if(p&&p.tiny){const cur=PRZ.find(q=>q.cur&&!q.home);if(cur)send('open:'+cur.id);return;}_ob34(p);};
+// · El camino SALE POR ABAJO del mapa (antes empezaba en mitad del suelo).
+const _bake34=bakeRect2;bakeRect2=function(rect,cv,sc){const c=_bake34(rect,cv,sc);const da=Math.min(dayAt(rect[0],rect[1]),dayAt(rect[2],rect[3]))-3;if(da<-2){g.save();roadDraw(-14,-2.6);g.restore();
+  PRZ.filter(p=>p.home).forEach(p=>{const [x,y]=roadXY(p.pos);if(y>rect[1]-120&&y<rect[3]+60)fortHouse(x,y+8,1.15);});}return c;};
+// · Icono de la casa EN el camino: grande y como la casa de verdad (el fuerte de mantas de Mi casa: manta de retales
+//   sobre dos sillas, entrada oscura, banderines y un cojín). Regla: cada casa tendrá su icono propio con su forma real.
+function fortHouse(x,y,s){g.save();g.translate(x,y);g.scale(s,s);_feather(10,2,34,6,.22);
+ // patas y respaldos de las sillas que sujetan la manta
+ g.fillStyle='#A9733F';[-30,30].forEach(dx=>{rr(dx-2.5,-44,5,44,2);g.fill();rr(dx-6,-48,12,6,3);g.fill();});
+ // manta de retales (cuerpo): caída curva entre las sillas
+ const P=new Path2D();P.moveTo(-36,0);P.quadraticCurveTo(-34,-26,-30,-44);P.quadraticCurveTo(0,-36,30,-44);P.quadraticCurveTo(34,-26,36,0);P.closePath();
+ g.save();g.clip(P);for(let i=0;i<8;i++)for(let j=0;j<5;j++){g.fillStyle=QC[(i*3+j*5)%7];g.fillRect(-36+i*9,-48+j*10,9,10);}
+ g.strokeStyle='rgba(255,255,255,.7)';g.lineWidth=.8;g.setLineDash([1.8,1.8]);for(let i=1;i<8;i++){g.beginPath();g.moveTo(-36+i*9,-48);g.lineTo(-36+i*9,2);g.stroke();}for(let j=1;j<5;j++){g.beginPath();g.moveTo(-40,-48+j*10);g.lineTo(40,-48+j*10);g.stroke();}g.setLineDash([]);
+ g.fillStyle=lin(-46,0,[[0,'rgba(255,255,255,.22)'],[1,'rgba(0,0,0,.10)']]);g.fillRect(-40,-50,80,52);g.restore();
+ g.strokeStyle=sh('#F7B6C3',-.35);g.lineWidth=1.4;g.stroke(P);
+ // entrada (arco oscuro con la luz de dentro) y cojín en la puerta
+ g.fillStyle='#5A3A4A';g.beginPath();g.moveTo(-11,0);g.quadraticCurveTo(-10,-24,0,-26);g.quadraticCurveTo(10,-24,11,0);g.closePath();g.fill();
+ g.fillStyle=rad(0,-8,1,14,[[0,'rgba(255,214,120,.75)'],[1,'rgba(255,214,120,0)']]);g.beginPath();g.arc(0,-8,14,0,7);g.fill();
+ ell3d(13,-3,8,4,'#A9CBF4',0);
+ // banderines de lado a lado
+ g.strokeStyle='#8A5A34';g.lineWidth=.9;g.beginPath();g.moveTo(-30,-44);g.quadraticCurveTo(0,-34,30,-44);g.stroke();
+ ['#FF9C86','#FFD98A','#9FDCC4','#A9CBF4','#C9B3EE'].forEach((c,i)=>{const t=(i+.5)/5,bx=-30+60*t,by=-44+20*t*(1-t)*2*1.0;g.fillStyle=c;g.beginPath();g.moveTo(bx-4,by);g.lineTo(bx+4,by);g.lineTo(bx,by+7);g.closePath();g.fill();});
+ g.restore();}
+drawStation=(function(prev){return function(p){if(p.home)return; // la casa se pinta en grande con fortHouse
+  const x=p.x,y=p.y,r=21,c=p.gold?'#E2A21A':(CFG.col&&CFG.col[0])||'#F0727F';
+  if(!p.cur){prev(p);return;}
+  // parada de HOY: la misma, con un anillo blanco gordo para que se vea que es la siguiente
+  g.fillStyle='rgba(255,255,255,.95)';g.beginPath();g.arc(x,y,r+5,0,7);g.fill();g.fillStyle=sh(c,-.22);g.beginPath();g.arc(x,y+2,r,0,7);g.fill();g.fillStyle=lin(y-r,y+r,[[0,sh(c,.2)],[1,c]]);g.beginPath();g.arc(x,y-1,r,0,7);g.fill();
+  txt(String(p.n),x,y-1,18,'#fff',700);g.fillStyle='rgba(255,255,255,.6)';g.beginPath();g.ellipse(x-7,y-13,5,2.2,-.5,0,7);g.fill();};})(drawStation);
+// · Volador que se entienda: un GLOBO de cumpleaños con su cuerda (antes una bola de papel que parecía un círculo).
+paperBall=function(x,y,s,t){g.save();g.translate(x,y);_feather(4,58,8,2.4,.1);g.rotate(Math.sin(t*.9)*.08);
+ g.strokeStyle='rgba(120,100,90,.7)';g.lineWidth=.9;g.beginPath();g.moveTo(0,12*s);g.bezierCurveTo(4*s,20*s,-4*s,28*s,2*s,36*s);g.stroke();
+ g.fillStyle=rad(-3*s,-5*s,1,13*s,[[0,'#FFB3C6'],[.5,'#FF6F91'],[1,'#D6456C']]);g.beginPath();g.ellipse(0,0,10*s,12.5*s,0,0,7);g.fill();
+ g.fillStyle='#D6456C';g.beginPath();g.moveTo(-2*s,12*s);g.lineTo(2*s,12*s);g.lineTo(0,14.5*s);g.closePath();g.fill();
+ g.fillStyle='rgba(255,255,255,.75)';g.beginPath();g.ellipse(-3.6*s,-5*s,2.2*s,3.6*s,-.4,0,7);g.fill();g.restore();};
+// · Cojín rediseñado (era una mancha azul): cuadrado mullido con 4 esquinas, ribete, botón en el centro y rayas.
+F.cushion=(x,y,s,c)=>{shadowG(x,y+1,20*s,4.5*s,.24);g.save();g.translate(x,y-11*s);
+ const P=new Path2D();P.moveTo(-20*s,-8*s);P.quadraticCurveTo(0,-13*s,20*s,-8*s);P.quadraticCurveTo(24*s,2*s,20*s,9*s);P.quadraticCurveTo(0,13*s,-20*s,9*s);P.quadraticCurveTo(-24*s,2*s,-20*s,-8*s);P.closePath();
+ g.fillStyle=lin(-12*s,12*s,[[0,sh(c,.25)],[1,sh(c,-.12)]]);g.fill(P);g.save();g.clip(P);g.fillStyle='rgba(255,255,255,.28)';for(let i=-3;i<=3;i++)g.fillRect(i*6*s-1.5*s,-14*s,3*s,28*s);g.restore();
+ g.strokeStyle=sh(c,-.3);g.lineWidth=1.6*s;g.stroke(P);g.strokeStyle='rgba(255,255,255,.75)';g.lineWidth=.8;g.setLineDash([2,2]);g.beginPath();g.moveTo(-17*s,-5*s);g.quadraticCurveTo(0,-9.5*s,17*s,-5*s);g.stroke();g.setLineDash([]);
+ [[-6,-2,-.6],[6,-2,.6],[-6,4,.6],[6,4,-.6]].forEach(([dx,dy,a])=>{g.strokeStyle=sh(c,-.18);g.lineWidth=.9*s;g.beginPath();g.moveTo(0,1*s);g.lineTo(dx*s,dy*s);g.stroke();});
+ ball3d(0,1*s,2.4*s,sh(c,-.28),0);g.restore();};
+// · Cartel nuevo (todos los barrios e idiomas): a la izquierda el icono de la casa arriba y «Barrio N» debajo (pequeño);
+//   a la derecha SOLO el nombre, grande y centrado, hasta 3 líneas. Zonas seguras: 10 px por dentro del borde; el nombre
+//   baja de 17 a 11 px antes de partirse en más de 3 líneas; «Barrio 45» siempre cabe en su columna.
+signAt=function(x,y,L){const T=LVd[L],c=(CFG.col&&CFG.col[L])||T.c,nm=(CFG.lv&&CFG.lv[L])||T.n;g.save();g.translate(x,y-14);
+ g.fillStyle=cyl(-3.5,3.5,'#8A5A34');rr(-3.5,26,7,30,2);g.fill();_feather(10,58,16,3.5,.2);
+ const H=74,W2=176,SZ=10,LC=58;g.fillStyle=sh(c,-.35);rr(-W2/2,-H/2+3,W2,H,16);g.fill();g.fillStyle=lin(-H/2,H/2,[[0,sh(c,.18)],[1,sh(c,-.08)]]);rr(-W2/2,-H/2,W2,H,16);g.fill();g.strokeStyle='rgba(255,255,255,.7)';g.lineWidth=1.6;rr(-W2/2+3,-H/2+3,W2-6,H-6,13);g.stroke();
+ // columna izquierda: icono centrado arriba + «Barrio N»
+ const cx0=-W2/2+SZ+LC/2-6;g.fillStyle=_hexL(c,.62);g.beginPath();g.arc(cx0,-9,19,0,7);g.fill();g.strokeStyle='rgba(255,255,255,.9)';g.lineWidth=2;g.stroke();fortHouse(cx0,1,.36);
+ txt('Barrio '+(L+1),cx0,22,10.5,'#fff',900,'center','N');
+ g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=1;g.beginPath();g.moveTo(-W2/2+SZ+LC-2,-H/2+12);g.lineTo(-W2/2+SZ+LC-2,H/2-12);g.stroke();
+ // columna derecha: el nombre, centrado en su caja
+ const bx0=-W2/2+SZ+LC+4,bw=W2/2-SZ-bx0,bc=bx0+bw/2;let sz=17,Ls=_wrap2(nm,bw,sz);while((Ls.length>3||Ls.some(q=>g.measureText(q).width>bw))&&sz>11){sz-=.5;Ls=_wrap2(nm,bw,sz);}
+ const lh=sz*1.12,y0=-(Ls.length-1)*lh/2;Ls.slice(0,3).forEach((q,i)=>txt(q,bc,y0+i*lh+1,sz,'#fff',700,'center'));
+ if(T.locked){g.font='900 10px N';const pw=g.measureText('PRÓXIMAMENTE').width+16;g.fillStyle='#22324F';rr(-pw/2,H/2+6,pw,16,8);g.fill();txt('PRÓXIMAMENTE',0,H/2+14.5,10,'#fff',900,'center','N');}
+ g.restore();};
+fixSigns=function(){SIGNS.forEach(q=>{q[0]=Math.max(92,Math.min(W-92,q[0]));});};
