@@ -30376,7 +30376,7 @@ d7.$3("Ingreso de 100 \u20ac suma a lo ingresado",a8-d9>=99.99,"sum\xf3 "+B.d.a4
 b0=d8.$1(A.e1(30,!1,A.a(["Facturas","Luz"],d1),d4,"m",0,null,null,null,B.ae,B.ae,"\ud83e\uddea prueba",null,B.b7,null,1,null,0))
 d7.$2("Peri\xf3dico mensual aparece en pr\xf3ximos movimientos",B.b.be(d0.Cs(40),new A.bkJ(b0)))
 d7.$2("Factura peri\xf3dica no es capricho",!d0.ly(b0))
-d1=d0.uL(d5)===m||d0.fD(d5)<0
+d1=!(m&&!d0.uL(d5))||d0.fD(d5)<0
 c4=m?"verde":"rojo"
 c5=d0.uL(d5)?"verde":"rojo"
 d7.$3("Hoy sigue verde como antes (los b\xe1sicos no la rompen)",d1,"antes "+c4+" \xb7 ahora "+c5)
@@ -134222,7 +134222,7 @@ f=A.a([h,i,g,d,a0,q.$3("Trabajo",B.J,A.a([p.$5$col$ic$onTap$sub("Horas de trabaj
 f.push(q.$3("Tester",B.k,A.a([p.$5$col$ic$onTap$sub("Panel de pruebas",B.k,b1,new A.b7r(b4),"Animaciones, pantallas de inicio, amigos, empezar de cero\u2026")],c)))
 f.push(B.Nq)
 i=b2.R8?" \xb7 probador":""
-f.push(A.bc(A.ae(a6,A.o("TinySave v0 prueba 05/12 11:01"+i,a6,a6,a6,a6,A.k(a6,a6,r,a6,a6,a6,a6,a6,a7,a6,a6,12,a6,a6,B.G,a6,a6,!0,a6,a6,a6,a6,a6,a6,a6,a6),a6,a6),B.q,!1,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,new A.b7s(this.a,b4,b2),a6,a6,a6,a6,a6,a6),a6,a6))
+f.push(A.bc(A.ae(a6,A.o("TinySave v0 prueba 05/12 11:04"+i,a6,a6,a6,a6,A.k(a6,a6,r,a6,a6,a6,a6,a6,a7,a6,a6,12,a6,a6,B.G,a6,a6,!0,a6,a6,a6,a6,a6,a6,a6,a6),a6,a6),B.q,!1,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,new A.b7s(this.a,b4,b2),a6,a6,a6,a6,a6,a6),a6,a6))
 return A.l0(j,b3,A.bj(B.a1,A.a([B.at6,A.ct(a6,f,B.C,a6,a6,B.yW,a6,B.ap,!1)],c),B.C,B.V,a6),a6,!1,!1)},
 $S:145}
 A.b7E.prototype={
@@ -134684,7 +134684,7 @@ if(n===0)return A.R("tick")
 s=p.b
 r=B.e.b7(s.a.a)
 q=A.ax(p.c,!1)
-$.cQ().AX(""+n+"/5 \xb7 "+r,"v0 prueba 05/12 11:01").bN(new A.biM(o,p.d,s),t.P)
+$.cQ().AX(""+n+"/5 \xb7 "+r,"v0 prueba 05/12 11:04").bN(new A.biM(o,p.d,s),t.P)
 A.bf("pick3")
 q.e2()},
 $S:0}
