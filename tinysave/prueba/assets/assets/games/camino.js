@@ -686,10 +686,10 @@ function frame2(now){{const W1=boxW(),H1=boxH();if(W1>20&&H1>20&&(W1!==vw||H1!==
   else if(it.a==='walk'){const dx=Math.sin(t*.22+ph)*16,dv=Math.cos(t*.22+ph);g.translate(dx,-Math.abs(Math.sin(t*5+ph))*1.2*(Math.abs(dv)>.15?1:0));if(dv*(it.f||1)<0)g.scale(-1,1);}
   g.drawImage(c,bb[0]-it.x,bb[1]-it.y,bb[2]-bb[0],bb[3]-bb[1]);g.restore();});
  FXL.forEach(it=>{if(it.bb[2]>v[0]-60&&it.bb[0]<v[2]+60&&it.bb[3]>v[1]-60&&it.bb[1]<v[3]+60){g.save();try{it.fx(it.x,it.y,it.s||1,t,it.i||0);}catch(e){}g.restore();}});
- skyDraw(t,v);
  PRZ.forEach(p=>{if(p.x<v[0]-40||p.x>v[2]+40||p.y<v[1]-50||p.y>v[3]+50)return;const c=stSpr(p);const pop=p===SEL?1.12:1;g.save();g.translate(p.x,p.y-5);g.scale(pop,pop);g.drawImage(c,-35,-35,70,70);g.restore();});
  const tq=tinyPos();if(!tinyC){tinyC=document.createElement('canvas');tinyC.width=Math.ceil(90*BS);tinyC.height=Math.ceil(90*BS);g=tinyC.getContext('2d');g.scale(BS,BS);tiny(45,60,62);if(!window.SAVY_K){g.fillStyle=INK;rr(23,68,44,20,10);g.fill();txt(T_('hoy','Hoy'),45,78,11.5,'#fff',900,'center','N');g.beginPath();g.moveTo(40,68);g.lineTo(50,68);g.lineTo(45,63);g.fill();}g=ctx;}
  {const K=window.SAVY_K||1;ctx.drawImage(tinyC,tq[0]-45*K,tq[1]-60*K+Math.sin(t*2.2)*1.5,90*K,90*K);}
+ g=ctx;skyDraw(t,v); /* r38 (Jose): lo que vuela va POR ENCIMA de los números de los objetivos y de Savy (perspectiva) */
  if(SEL)placeBubble();
 
  if(idleK<12){idleK++;}else{idleK=0;prebake();}}
