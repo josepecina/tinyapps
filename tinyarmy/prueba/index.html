@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#BFE6FA">
+<title>TinyArmy · prueba de batalla</title>
+<style>
+  :root { --crema:#FFF8EA; --cafe:#6B4E3D; --cafe2:#9A7B63; --azul:#4F8FEF; --rojo:#E8605A; --verde:#62AA4A; --oro:#F2B33D; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; user-select:none; -webkit-user-select:none; }
+  html, body { margin:0; height:100%; overflow:hidden; background:#BFE6FA; touch-action:none;
+    font-family: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--cafe); }
+  canvas#gl { position:fixed; inset:0; width:100%; height:100%; display:block; }
+  #ui { position:fixed; inset:0; pointer-events:none; display:flex; justify-content:center; }
+  #marco { position:relative; width:100%; max-width:520px; height:100%; }
+  .pill { pointer-events:auto; background:var(--crema); border-radius:999px; box-shadow:0 3px 0 rgba(107,78,61,.18), 0 6px 14px rgba(60,40,20,.10);
+    border:2px solid #F1E3C8; display:flex; align-items:center; justify-content:center; font-weight:800; }
+  #arriba { position:absolute; left:12px; right:12px; top:calc(10px + env(safe-area-inset-top)); display:flex; gap:8px; align-items:center; }
+  .btn { width:46px; height:46px; cursor:pointer; font-size:17px; }
+  .btn:active { transform:translateY(2px); box-shadow:0 1px 0 rgba(107,78,61,.18); }
+  #vel { width:54px; }
+  #modo { padding:0 12px; height:34px; font-size:12px; letter-spacing:.06em; color:var(--cafe2); pointer-events:none; }
+  #mando { margin-left:auto; height:46px; padding:0 12px 0 14px; gap:8px; font-size:13px; }
+  #mando .pts { display:flex; gap:4px; }
+  #mando .pt { width:11px; height:11px; border-radius:50%; background:var(--oro); box-shadow:inset 0 -2px 0 rgba(0,0,0,.12); transition:transform .25s, background .25s; }
+  #mando .pt.gastado { background:#E7DCC8; transform:scale(.75); }
+  #mando.temblor { animation:temblor .35s; }
+  @keyframes temblor { 20%,60%{transform:translateX(-5px)} 40%,80%{transform:translateX(5px)} }
+  #fps { position:absolute; top:calc(62px + env(safe-area-inset-top)); right:14px; font-size:10px; color:rgba(107,78,61,.65); font-weight:700; }
+  #ayuda { position:absolute; left:50%; transform:translateX(-50%); bottom:calc(122px + env(safe-area-inset-bottom)); width:calc(100% - 24px);
+    text-align:center; font-size:12.5px; font-weight:800; color:#fff; text-shadow:0 1px 2px rgba(60,40,20,.55), 0 0 8px rgba(60,40,20,.25); transition:opacity .3s; line-height:1.35; }
+  #cartas { position:absolute; left:8px; right:8px; bottom:calc(10px + env(safe-area-inset-bottom)); display:flex; gap:6px; justify-content:center; }
+  .carta { pointer-events:auto; flex:1; max-width:92px; height:100px; background:var(--crema); border-radius:18px; border:3px solid #F1E3C8; cursor:pointer;
+    box-shadow:0 4px 0 rgba(107,78,61,.2), 0 8px 16px rgba(60,40,20,.12); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px;
+    transition:transform .18s, border-color .18s; position:relative; padding:4px 2px; }
+  .carta.sel { transform:translateY(-10px); border-color:var(--azul); box-shadow:0 4px 0 #3B6FC0, 0 12px 22px rgba(79,143,239,.35); }
+  .carta.muerta { opacity:.4; filter:grayscale(1); }
+  .carta svg { width:34px; height:34px; }
+  .carta .num { font-size:15px; font-weight:900; }
+  .carta .barra { width:76%; height:6px; border-radius:6px; background:#EADFC9; overflow:hidden; }
+  .carta .barra i { display:block; height:100%; background:var(--azul); border-radius:6px; transition:width .3s; }
+  .carta .ord { font-size:9.5px; font-weight:800; color:var(--cafe2); letter-spacing:.02em; }
+  .carta .n { position:absolute; top:5px; left:8px; font-size:10px; font-weight:900; color:var(--cafe2); }
+  #aviso { position:absolute; left:50%; top:calc(78px + env(safe-area-inset-top)); transform:translate(-50%, -20px); opacity:0; transition:all .3s;
+    padding:12px 18px; font-size:15px; text-align:center; max-width:calc(100% - 24px); border-radius:18px; white-space:nowrap; }
+  #aviso.ver { opacity:1; transform:translate(-50%, 0); }
+  #aviso.peligro { background:#FFE3DD; border-color:#F5B4A8; color:#B2463C; }
+  #aviso.bien { background:#E3F5D8; border-color:#B7DEA3; color:#3F7F2E; }
+  #lento { position:absolute; inset:0; pointer-events:none; opacity:0; transition:opacity .25s;
+    box-shadow: inset 0 0 120px 30px rgba(255,248,234,.55); }
+  #lento.ver { opacity:1; }
+  .chapa { position:absolute; transform:translate(-50%,-100%); pointer-events:auto; cursor:pointer; padding:3px 7px 3px 5px; border-radius:999px; font-size:11px; font-weight:900;
+    display:flex; align-items:center; gap:3px; color:#fff; box-shadow:0 2px 0 rgba(0,0,0,.18); border:2px solid rgba(255,255,255,.85); white-space:nowrap; }
+  .chapa svg { width:15px; height:15px; }
+  .chapa.yo { background:var(--azul); } .chapa.rival { background:var(--rojo); }
+  .chapa.sel { outline:3px solid #fff; transform:translate(-50%,-100%) scale(1.15); }
+  .chapa.latido { animation:latido .5s infinite alternate; }
+  @keyframes latido { to { transform:translate(-50%,-100%) scale(1.3); } }
+  #fin { position:absolute; inset:0; display:none; align-items:center; justify-content:center; pointer-events:auto; background:rgba(255,248,234,.35); backdrop-filter:blur(2px); }
+  #fin.ver { display:flex; animation:aparece .45s cubic-bezier(.2,1.4,.4,1); }
+  @keyframes aparece { from { opacity:0; transform:scale(.85); } }
+  #fin .caja { width:min(88%, 380px); background:var(--crema); border-radius:28px; border:3px solid #F1E3C8; padding:26px 22px 20px; text-align:center;
+    box-shadow:0 6px 0 rgba(107,78,61,.2), 0 18px 40px rgba(60,40,20,.2); }
+  #fin h1 { margin:0 0 6px; font-size:34px; font-weight:900; }
+  #fin h1.v { color:var(--verde); } #fin h1.d { color:var(--rojo); }
+  #fin .linea { font-size:14.5px; font-weight:700; margin:8px 0; line-height:1.4; }
+  #fin .linea b { font-weight:900; }
+  #fin .botones { display:flex; flex-direction:column; gap:10px; margin-top:18px; }
+  #fin button { font:inherit; font-weight:900; font-size:16px; border:0; border-radius:999px; height:50px; cursor:pointer; color:#fff; background:var(--azul);
+    box-shadow:0 4px 0 #3B6FC0; }
+  #fin button.sec { background:#EFE4CF; color:var(--cafe); box-shadow:0 4px 0 #D6C6A8; }
+  #fin button:active { transform:translateY(3px); box-shadow:0 1px 0 #3B6FC0; }
+  #carga { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:#BFE6FA; font-weight:900; font-size:18px; color:var(--cafe); z-index:5; }
+</style>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="carga">Preparando el prado…</div>
+<div id="ui"><div id="marco">
+  <div id="lento"></div>
+  <div id="chapas"></div>
+  <div id="arriba">
+    <div class="pill btn" id="pausa" title="Pausa"></div>
+    <div class="pill btn" id="vel" title="Velocidad">×1</div>
+    <div class="pill" id="modo">ATACAR</div>
+    <div class="pill" id="mando"><span>Órdenes</span><span class="pts"></span></div>
+  </div>
+  <div id="fps"></div>
+  <div class="pill" id="aviso"></div>
+  <div id="ayuda"></div>
+  <div id="cartas"></div>
+  <div id="fin"><div class="caja"></div></div>
+</div></div>
+<script type="module" src="./main.js?v=1796826808"></script>
+</body>
+</html>
