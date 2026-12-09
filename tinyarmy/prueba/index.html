@@ -4,77 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#BFE6FA">
-<title>TinyArmy · prueba 2</title>
+<title>TinyArmy · prueba 3</title>
 <style>
-  :root { --crema:#FFF8EA; --borde:#F1E3C8; --cafe:#6B4E3D; --cafe2:#9A7B63; --azul:#4F8FEF; --rojo:#E8605A; --verde:#62AA4A; }
+  :root { --crema:#FFF8EA; --borde:#F1E3C8; --cafe:#6B4E3D; --cafe2:#9A7B63; --azul:#4F8FEF; --rojo:#E8605A; --verde:#62AA4A; --oro:#F2B33D; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; user-select:none; -webkit-user-select:none; }
-  html, body { margin:0; height:100%; overflow:hidden; background:#BFE6FA; touch-action:none;
-    font-family: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--cafe); }
+  html, body { margin:0; height:100%; overflow:hidden; background:#BFE6FA; touch-action:none; font-family: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--cafe); }
   canvas#gl { position:fixed; inset:0; width:100%; height:100%; display:block; }
   #ui { position:fixed; inset:0; pointer-events:none; display:flex; justify-content:center; }
   #marco { position:relative; width:100%; max-width:520px; height:100%; }
-  .pill { pointer-events:auto; background:var(--crema); border-radius:999px; border:2px solid var(--borde);
-    box-shadow:0 3px 0 rgba(107,78,61,.18), 0 6px 14px rgba(60,40,20,.10); display:flex; align-items:center; justify-content:center; font-weight:800; }
+  .pill { pointer-events:auto; background:var(--crema); border-radius:999px; border:2px solid var(--borde); box-shadow:0 3px 0 rgba(107,78,61,.18), 0 6px 14px rgba(60,40,20,.10); display:flex; align-items:center; justify-content:center; font-weight:800; }
   #arriba { position:absolute; left:12px; right:12px; top:calc(10px + env(safe-area-inset-top)); display:flex; gap:8px; align-items:center; }
-  #nivel { height:42px; padding:0 16px; font-size:15px; }
-  #rival { height:42px; padding:0 16px; font-size:14px; gap:6px; color:var(--rojo); } #rival b { font-size:18px; }
-  #otra { margin-left:auto; width:42px; height:42px; font-size:20px; cursor:pointer; }
-  #fps { position:absolute; top:calc(58px + env(safe-area-inset-top)); right:14px; font-size:10px; color:rgba(107,78,61,.6); font-weight:700; }
-  .chapa { position:absolute; transform:translate(-50%,-100%); padding:3px 8px 3px 5px; border-radius:999px; font-size:12px; font-weight:900; display:flex; align-items:center; gap:3px;
-    color:#fff; background:var(--rojo); border:2px solid rgba(255,255,255,.9); box-shadow:0 2px 0 rgba(0,0,0,.18); white-space:nowrap; transition:opacity .2s; }
-  .chapa svg { width:16px; height:16px; } .chapa.frente { transform:translate(-50%,-100%) scale(1.12); }
-  #abajo { position:absolute; left:10px; right:10px; bottom:calc(10px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; gap:8px; }
-  #campamento { pointer-events:none; align-self:center; background:rgba(255,248,234,.92); border:2px solid var(--borde); border-radius:18px; padding:5px 8px 7px;
-    box-shadow:0 3px 0 rgba(107,78,61,.15); display:flex; flex-direction:column; align-items:center; gap:4px; transition:background .3s, border-color .3s; }
-  #campamento.apurado { background:#FFE3DD; border-color:#F5B4A8; }
-  #campamento .titulo { font-size:10px; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:var(--cafe2); }
-  .huecos { display:flex; gap:6px; }
-  .hueco { width:46px; height:46px; border-radius:13px; border:2.5px dashed #DCCBAE; display:flex; flex-direction:column; align-items:center; justify-content:center; font-size:12px; font-weight:900; }
-  .hueco.lleno { border:2.5px solid var(--azul); background:#fff; animation:entra .3s cubic-bezier(.2,1.6,.4,1); }
-  .hueco svg { width:24px; height:24px; }
-  @keyframes entra { from { transform:scale(.4); } }
-  #montones { display:grid; gap:8px; }
-  .monton { pointer-events:auto; position:relative; height:132px; cursor:pointer; display:flex; justify-content:center; }
-  .monton.vacio { pointer-events:none; }
-  .monton.vacio::after { content:''; position:absolute; left:6%; right:6%; bottom:0; height:96px; border-radius:20px; border:2.5px dashed rgba(255,255,255,.6); }
-  .carta, .asoma { position:absolute; left:4%; right:4%; bottom:0; height:100px; border-radius:20px; background:var(--crema); border:3px solid var(--borde);
-    box-shadow:0 4px 0 rgba(107,78,61,.22), 0 8px 16px rgba(60,40,20,.12); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; }
-  .asoma { bottom:calc(var(--k) * 13px); transform:scale(calc(1 - var(--k) * .06)); opacity:.92; justify-content:flex-start; padding-top:3px; flex-direction:row; gap:4px; }
-  .asoma svg { width:16px; height:16px; } .asoma b { font-size:12px; }
-  .carta svg { width:40px; height:40px; } .carta b { font-size:22px; font-weight:900; line-height:1; }
-  .carta .gana { font-size:10px; font-weight:800; color:var(--cafe2); }
-  .monton:active .carta { transform:translateY(3px); box-shadow:0 1px 0 rgba(107,78,61,.22); }
-  .carta.brilla { border-color:#FFD45E; animation:brilla 1s infinite alternate; }
-  @keyframes brilla { to { box-shadow:0 4px 0 rgba(107,78,61,.22), 0 0 0 5px rgba(255,212,94,.55); } }
-  .mas { position:absolute; top:0; right:6%; font-size:11px; font-weight:900; color:#fff; background:var(--cafe2); border-radius:999px; padding:1px 6px; }
-  #aviso { position:absolute; left:50%; top:calc(66px + env(safe-area-inset-top)); transform:translate(-50%,-16px); opacity:0; transition:all .3s; padding:10px 16px; font-size:14px; white-space:nowrap; }
+  #nivel { height:40px; padding:0 14px; font-size:14px; flex-direction:column; line-height:1.05; }
+  #titulo { font-size:10px; color:var(--cafe2); font-weight:800; }
+  #monedas { height:40px; padding:0 14px; font-size:14px; gap:5px; } #monedas b { font-size:18px; }
+  #monedas.temblor { animation:temblor .35s; } @keyframes temblor { 20%,60%{transform:translateX(-5px)} 40%,80%{transform:translateX(5px)} }
+  body:not(.prep) #monedas { color:var(--rojo); }
+  #otra { margin-left:auto; width:40px; height:40px; font-size:19px; cursor:pointer; }
+  #fps { position:absolute; top:calc(56px + env(safe-area-inset-top)); right:14px; font-size:10px; color:rgba(107,78,61,.6); font-weight:700; }
+  .chapa { position:absolute; transform:translate(-50%,-100%); padding:3px 8px 3px 4px; border-radius:999px; font-size:11px; font-weight:900; display:flex; align-items:center; gap:3px; color:#fff; background:var(--rojo); border:2px solid rgba(255,255,255,.9); box-shadow:0 2px 0 rgba(0,0,0,.18); white-space:nowrap; }
+  .chapa svg { width:17px; height:17px; } .chapa.pronto { animation:latido .45s infinite alternate; }
+  @keyframes latido { to { transform:translate(-50%,-100%) scale(1.18); } }
+  #aviso { position:absolute; left:50%; top:calc(62px + env(safe-area-inset-top)); transform:translate(-50%,-16px); opacity:0; transition:all .3s; padding:10px 16px; font-size:14px; white-space:nowrap; z-index:2; }
   #aviso.ver { opacity:1; transform:translate(-50%,0); }
   #aviso.peligro { background:#FFE3DD; border-color:#F5B4A8; color:#B2463C; } #aviso.bien { background:#E3F5D8; border-color:#B7DEA3; color:#3F7F2E; }
-  #ayuda { text-align:center; font-size:12.5px; font-weight:800; color:#fff; text-shadow:0 1px 2px rgba(60,40,20,.6), 0 0 8px rgba(60,40,20,.3); line-height:1.35; transition:opacity .3s; padding:0 6px; }
-  #fin { position:absolute; inset:0; display:none; align-items:center; justify-content:center; pointer-events:auto; background:rgba(255,248,234,.35); backdrop-filter:blur(2px); }
-  #fin.ver { display:flex; animation:aparece .45s cubic-bezier(.2,1.4,.4,1); }
-  @keyframes aparece { from { opacity:0; transform:scale(.85); } }
-  #fin .caja { width:min(88%,380px); background:var(--crema); border-radius:28px; border:3px solid var(--borde); padding:26px 22px 20px; text-align:center; box-shadow:0 6px 0 rgba(107,78,61,.2), 0 18px 40px rgba(60,40,20,.2); }
-  #fin h1 { margin:0 0 8px; font-size:34px; font-weight:900; } #fin h1.v { color:var(--verde); } #fin h1.d { color:var(--rojo); }
+  #abajo { position:absolute; left:8px; right:8px; bottom:calc(8px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; gap:7px; }
+  #ayuda { text-align:center; font-size:12.5px; font-weight:800; color:#fff; text-shadow:0 1px 2px rgba(60,40,20,.6), 0 0 8px rgba(60,40,20,.3); line-height:1.35; transition:opacity .3s; padding:0 8px; }
+  #tray { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+  .tropa { pointer-events:auto; position:relative; background:var(--crema); border:3px solid var(--borde); border-radius:18px; padding:6px 5px 5px; cursor:pointer; box-shadow:0 4px 0 rgba(107,78,61,.2), 0 8px 14px rgba(60,40,20,.1); display:flex; flex-direction:column; align-items:center; gap:2px; }
+  .tropa:active { transform:translateY(3px); box-shadow:0 1px 0 rgba(107,78,61,.2); }
+  .tropa .ico svg { width:34px; height:34px; } .tropa > b { font-size:11.5px; font-weight:900; }
+  .tropa.cara { opacity:.55; } .tropa.cerrada { opacity:.5; filter:grayscale(.8); pointer-events:none; } .tropa .cand { font-size:10px; font-weight:800; color:var(--cafe2); margin-top:6px; }
+  .stats { width:100%; display:flex; flex-direction:column; gap:1px; margin-top:2px; }
+  .st { display:flex; align-items:center; justify-content:space-between; font-size:7.5px; font-weight:800; color:var(--cafe2); }
+  .st i { display:flex; gap:1px; } .st em, .st s { display:block; width:5px; height:5px; border-radius:2px; } .st em { background:var(--azul); } .st s { background:#E7DCC8; }
+  .pie { width:100%; display:flex; flex-direction:column; align-items:center; gap:1px; margin-top:2px; }
+  .coste { font-size:11.5px; font-weight:900; } .pref { font-size:8.5px; font-weight:800; color:var(--cafe2); display:flex; align-items:center; gap:2px; white-space:nowrap; }
+  .mini { display:inline-flex; width:15px; height:15px; border-radius:50%; background:var(--rojo); align-items:center; justify-content:center; } .mini svg.m { width:11px; height:11px; }
+  .cuenta { position:absolute; top:-7px; right:-5px; background:var(--azul); color:#fff; font-size:11px; font-weight:900; border-radius:999px; padding:1px 7px; border:2px solid #fff; }
+  #ya, #todos { pointer-events:auto; grid-column:1 / -1; font:inherit; font-weight:900; font-size:17px; height:52px; border:0; border-radius:999px; color:#fff; background:var(--azul); box-shadow:0 4px 0 #3B6FC0; cursor:pointer; }
+  #ya:disabled, #todos:disabled { background:#CFC3AE; box-shadow:0 4px 0 #B5A88F; }
+  #ya:active, #todos:active { transform:translateY(3px); box-shadow:0 1px 0 #3B6FC0; }
+  body:not(.prep) #tray { display:flex; flex-direction:column; gap:7px; }
+  .cartas { display:flex; gap:6px; justify-content:center; flex-wrap:wrap; }
+  .carta { pointer-events:auto; width:62px; height:86px; background:var(--crema); border:3px solid var(--borde); border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; cursor:pointer; box-shadow:0 4px 0 rgba(107,78,61,.2); transition:transform .15s; }
+  .carta .ico svg { width:28px; height:28px; } .carta .n { font-size:15px; font-weight:900; line-height:1; }
+  .carta .barra { width:76%; height:5px; border-radius:5px; background:#EADFC9; overflow:hidden; } .carta .barra i { display:block; height:100%; background:var(--azul); }
+  .carta .est { font-size:8.5px; font-weight:900; color:var(--cafe2); }
+  .carta.espera { border-color:#FFD45E; animation:brilla .8s infinite alternate; } .carta.espera .est { color:#C98A12; }
+  @keyframes brilla { to { box-shadow:0 4px 0 rgba(107,78,61,.2), 0 0 0 5px rgba(255,212,94,.5); } }
+  .carta.muerta { opacity:.4; filter:grayscale(1); }
+  #todos { height:44px; font-size:15px; }
+  #fin { position:absolute; inset:0; display:none; align-items:center; justify-content:center; pointer-events:auto; background:rgba(255,248,234,.35); backdrop-filter:blur(2px); z-index:3; }
+  #fin.ver { display:flex; animation:aparece .45s cubic-bezier(.2,1.4,.4,1); } @keyframes aparece { from { opacity:0; transform:scale(.85); } }
+  #fin .caja { width:min(88%,380px); background:var(--crema); border-radius:28px; border:3px solid var(--borde); padding:24px 22px 20px; text-align:center; box-shadow:0 6px 0 rgba(107,78,61,.2), 0 18px 40px rgba(60,40,20,.2); }
+  #fin h1 { margin:0 0 4px; font-size:34px; font-weight:900; } #fin h1.v { color:var(--verde); } #fin h1.d { color:var(--rojo); }
+  .estrellas { font-size:40px; letter-spacing:4px; } .estrellas span { color:#E7DCC8; display:inline-block; } .estrellas span.on { color:var(--oro); animation:estrella .5s both cubic-bezier(.2,1.8,.4,1); }
+  @keyframes estrella { from { transform:scale(0) rotate(-90deg); } }
   #fin .linea { font-size:15px; font-weight:700; margin:8px 0; line-height:1.4; } #fin .suave { font-size:13px; color:var(--cafe2); }
-  #fin .botones { display:flex; flex-direction:column; gap:10px; margin-top:16px; }
-  #fin button { font:inherit; font-weight:900; font-size:16px; border:0; border-radius:999px; height:50px; cursor:pointer; color:#fff; background:var(--azul); box-shadow:0 4px 0 #3B6FC0; }
+  #fin .botones { display:flex; flex-direction:column; gap:10px; margin-top:14px; }
+  #fin button { font:inherit; font-weight:900; font-size:16px; border:0; border-radius:999px; height:48px; cursor:pointer; color:#fff; background:var(--azul); box-shadow:0 4px 0 #3B6FC0; }
   #fin button.sec { background:#EFE4CF; color:var(--cafe); box-shadow:0 4px 0 #D6C6A8; }
   #carga { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:#BFE6FA; font-weight:900; font-size:18px; z-index:5; }
 </style>
 <script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
 </head>
-<body>
+<body class="prep">
 <canvas id="gl"></canvas>
 <div id="carga">Preparando el prado…</div>
 <div id="ui"><div id="marco">
   <div id="chapas"></div>
-  <div id="arriba"><div class="pill" id="nivel">Nivel 1</div><div class="pill" id="rival"></div><div class="pill" id="otra" title="Empezar de nuevo">↻</div></div>
+  <div id="arriba"><div class="pill" id="nivel">Nivel 1</div><div class="pill" id="monedas"></div><div class="pill" id="otra" title="Empezar de nuevo">↻</div></div>
   <div id="fps"></div>
   <div class="pill" id="aviso"></div>
-  <div id="abajo"><div id="ayuda"></div><div id="campamento"></div><div id="montones"></div></div>
+  <div id="abajo"><div id="ayuda"></div><div id="tray"></div></div>
   <div id="fin"><div class="caja"></div></div>
 </div></div>
-<script type="module" src="./main.js?v=1796829879"></script>
+<script type="module" src="./main.js?v=1796831561"></script>
 </body>
 </html>
