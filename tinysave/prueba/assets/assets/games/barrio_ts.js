@@ -152,7 +152,7 @@ F.rug=(x,y,s,c,i)=>{const k=(i||0)%3,rx=60*s,ry=20*s;_feather(x+rx*.12,y+ry*.25,
 F.plantTin=(x,y,s)=>{shadowG(x,y,10*s,3*s,.26);
  g.fillStyle=cyl(x-7*s,x+7*s,'#C9D3DD');g.fillRect(x-7*s,y-14*s,14*s,14*s);g.fillStyle=cyl(x-7*s,x+7*s,'#E8505B');g.fillRect(x-7*s,y-10*s,14*s,6*s);
  g.fillStyle='#EEF2F6';g.beginPath();g.ellipse(x,y-14*s,7*s,2*s,0,0,7);g.fill();g.fillStyle='#7A5A3C';g.beginPath();g.ellipse(x,y-14*s,5.6*s,1.4*s,0,0,7);g.fill();
- g.save();const clip=new Path2D();clip.rect(x-60*s,y-80*s,120*s,66*s);clip.ellipse(x,y-14*s,7*s,2*s,0,Math.PI,0,true);g.clip(clip);
+ g.save();const clip=new Path2D();clip.rect(x-60*s,y-80*s,120*s,66*s);clip.moveTo(x-7*s,y-14*s);clip.ellipse(x,y-14*s,7*s,2*s,0,Math.PI,0,true);g.clip(clip);
  [[-1,17],[-.5,21],[0,23],[.5,20],[1,16],[-.25,14],[.3,13]].forEach(([a,l],i)=>{g.save();g.translate(x,y-14*s);g.rotate(a*.85);g.fillStyle=i%2?'#3FAE5A':'#5BC46E';g.beginPath();g.moveTo(0,0);g.quadraticCurveTo(-5.5*s,-l*.55*s,0,-l*s);g.quadraticCurveTo(5.5*s,-l*.55*s,0,0);g.fill();g.restore();});
  g.restore();g.strokeStyle='#EEF2F6';g.lineWidth=1.2*s;g.beginPath();g.ellipse(x,y-14*s,7*s,2*s,0,0,Math.PI);g.stroke();};
 F.slipper=(x,y,s,c)=>{shadowG(x,y,8*s,2.2*s,.2);ell3d(x,y-2*s,8*s,3*s,c,0);ell3d(x+3*s,y-2.6*s,3.6*s,2.1*s,'#FFFFFF',0);};
