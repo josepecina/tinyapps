@@ -343,12 +343,13 @@ function puedeAtacar(t) {
 const vp = new THREE.Vector3();
 function pintarChapas() {
   let quedan = 0;
+  const ml = document.getElementById('marco').getBoundingClientRect().left;
   for (const c of chapas) {
     const vivos = c.sq.units.filter((u) => u.vivo).length; quedan += vivos;
     if (!vivos) { c.d.style.display = 'none'; continue; }
     const fr = enFrente(c.sq);
     vp.set(xCarril(c.sq.c), altura(xCarril(c.sq.c), zFila(filaVisible(c.sq))) + 2.6, zFila(filaVisible(c.sq)) - 0.8).project(camera);
-    c.d.style.display = 'flex'; c.d.style.left = ((vp.x + 1) / 2 * innerWidth) + 'px'; c.d.style.top = ((1 - vp.y) / 2 * innerHeight) + 'px';
+    c.d.style.display = 'flex'; c.d.style.left = ((vp.x + 1) / 2 * innerWidth - ml) + 'px'; c.d.style.top = ((1 - vp.y) / 2 * innerHeight) + 'px';
     c.d.style.opacity = fr ? 1 : 0.75; c.d.classList.toggle('frente', fr);
     const h = ICO[c.sq.t].replace('#5B9BF2', '#fff') + vivos;
     if (h !== c.html) { c.d.innerHTML = h; c.html = h; }
