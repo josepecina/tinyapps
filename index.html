@@ -68,7 +68,11 @@ h1 b{color:#1FA89A}
 .badge.off .soon{opacity:1}
 .wide{height:56px;font-size:18px;padding:0 16px}
 .fit{display:flex;align-items:center;white-space:nowrap;overflow:hidden;max-width:100%;line-height:1.5} /* flex: si el texto se reduce para caber, sigue centrado a lo alto */
-.badge small.fit{line-height:1.8}
+.badge small.fit{line-height:1.8;margin-bottom:-6px} /* 14 dic (Jose): las 2 líneas más juntas, como las insignias oficiales (las cajas siguen altas: no se cortan rabitos) */
+.badge .big.fit{margin-top:-5px}
+.badge{justify-content:center}
+.badge .lb{flex:0 1 auto}
+html[lang^=ja] .badge .lb,html[lang^=zh] .badge .lb{transform:translateY(2px)} /* letras CJK: su caja queda más arriba */
 .fit.mq>span{display:inline-block;animation:mq 6s ease-in-out infinite alternate}
 .chip{font-family:Nunito;font-weight:900;font-size:11.5px;letter-spacing:.3px;padding:4px 10px;border-radius:999px;background:#FFF3C4;color:#9A6B00;line-height:1.2}
 details{margin-top:calc(var(--same) + 12px);border-radius:18px;background:#F4F8FC}
