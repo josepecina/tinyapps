@@ -162,7 +162,7 @@ footer{margin-top:0;text-align:center;color:var(--muted)}
   // ── CONFIGURACIÓN (lo único que se toca al haber novedades) ──
   // Cada app = una línea. state: 'live' (con tiendas) o 'soon' (MUY PRONTO + botón para probarla). ios: '' mientras Apple no la apruebe.
   var APPS=[
-    {id:'quit', a:'Tiny', b:'Quit', color:'#2E9BE6', icon:'tinyquit.jpg', state:'live', play:'https://play.google.com/store/apps/details?id=com.tinyapps.tinyquit', ios:''},  // al aprobar: 'https://apps.apple.com/app/id6837468388'
+    {id:'quit', a:'Tiny', b:'Quit', color:'#2E9BE6', icon:'tinyquit.jpg', state:'live', play:'https://play.google.com/store/apps/details?id=com.tinyapps.tinyquit', ios:'https://apps.apple.com/app/id6837468388'},  // aprobada en App Store el 11 dic (F0 9.0)
     {id:'save', a:'Tiny', b:'Save', color:'#E0A800', icon:'tinysave.jpg', state:'soon', tester:'https://groups.google.com/g/tinyapps-testers'}
   ];
   var NEXT=['📚','⛰️','🌙'];   // pistas de las que vienen (se quita una cuando su app entra en APPS)
@@ -180,10 +180,13 @@ footer{margin-top:0;text-align:center;color:var(--muted)}
   }
   var gpI='<svg class="logo2" viewBox="0 0 24 24"><path fill="#00D7FE" d="M3.6 2.2c-.3.3-.4.8-.4 1.4v16.8c0 .6.1 1.1.4 1.4l.1.1 9.4-9.4v-.2L3.7 2.1z"/><path fill="#FFCE00" d="M16.2 15.6L13.1 12.4v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1z"/><path fill="#FF3A44" d="M16.3 15.5L13.1 12.3l-9.5 9.5c.4.4.9.4 1.6.1l11.1-6.4"/><path fill="#00F076" d="M16.3 9.1L5.2 2.7c-.7-.4-1.2-.3-1.6.1l9.5 9.5z"/></svg>';
   var apI='<svg class="logo2" viewBox="0 0 24 24"><path fill="#fff" d="M16.4 12.6c0-2.4 2-3.5 2-3.6a4.3 4.3 0 0 0-3.4-1.8c-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8a4.5 4.5 0 0 0-3.8 2.3c-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3s1.6-.7 3-.7 1.8.7 3 .7 2-1.1 2.8-2.3a9.7 9.7 0 0 0 1.3-2.6 4 4 0 0 1-2.5-3.6zM14.1 5.5A4 4 0 0 0 15 2.6a4.1 4.1 0 0 0-2.7 1.4 3.8 3.8 0 0 0-1 2.8 3.4 3.4 0 0 0 2.8-1.3z"/></svg>';
+  // (F0 9.0, Jose 14 dic: «pinché el enlace y salía en inglés») el enlace de App Store va a la tienda del país del navegador y en su idioma
+  function storeUrl(u,c){if(!u||u.indexOf('apps.apple.com/app/')<0)return u;var rg='';var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length;i++){var m=String(L[i]).match(/^[a-z]{2}-([A-Za-z]{2})$/);if(m){rg=m[1].toLowerCase();break;}}
+    if(rg==='cn')rg='';var lc=c==='zh'?'':c;return u.replace('apps.apple.com/app/','apps.apple.com/'+(rg?rg+'/':'')+'app/')+(lc?(u.indexOf('?')<0?'?':'&')+'l='+lc:'');}
   function badge(href,icon,small,big,soon){return '<a class="badge'+(soon?' off':'')+'" '+(soon?'aria-disabled="true"':'href="'+href+'" target="_blank" rel="noopener"')+'>'+icon+'<span class="lb"><small class="fit"><span>'+small+'</span></small><span class="big fit"><span>'+big+'</span></span></span>'+(soon?'<span class="soon">'+soon+'</span>':'')+'</a>';}
   function appCard(a,t){
     var h='<section class="card"><div class="row"><img class="ico" src="'+a.icon+'" alt="'+a.a+a.b+'"><div class="txt"><p class="name"><span>'+a.a+'<b style="color:'+a.color+'">'+a.b+'</b></span>'+(a.state==='soon'?'<span class="chip">'+t.soon+'</span>':'')+'</p><p class="what">'+t[a.id]+'</p></div></div>';
-    if(a.state==='live'){var g=badge(a.play,gpI,t.gp,'Google Play'), s=badge(a.ios,apI,t.as,'App Store',a.ios?'':t.asSoon); h+='<div class="btns stores">'+(ios?s+g:g+s)+'</div>';}
+    if(a.state==='live'){var g=badge(a.play,gpI,t.gp,'Google Play'), s=badge(storeUrl(a.ios,cur),apI,t.as,'App Store',a.ios?'':t.asSoon); h+='<div class="btns stores">'+(ios?s+g:g+s)+'</div>';}
     else{h+='<div class="btns"><a class="b3d gold wide" href="'+a.tester+'" target="_blank" rel="noopener"><span class="fit"><span>'+t.saveBtn+'</span></span></a></div><details><summary>'+t.how+'</summary><ol><li>'+t.s1+'</li><li>'+t.s2+'</li><li>'+t.s3+'</li><li>'+t.s4+'</li></ol></details>';}
     return h+'</section>';
   }
