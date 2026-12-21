@@ -70,7 +70,7 @@ h1 b{color:#1FA89A}
 .fit{display:flex;align-items:center;white-space:nowrap;overflow:hidden;max-width:100%;line-height:1.5} /* flex: si el texto se reduce para caber, sigue centrado a lo alto */
 .badge small.fit{line-height:1.8;margin-bottom:-6px} /* 14 dic (Jose): las 2 líneas más juntas, como las insignias oficiales (las cajas siguen altas: no se cortan rabitos) */
 .badge .big.fit{margin-top:-5px}
-.badge{justify-content:center}
+.badge{justify-content:flex-start} /* 21 dic (Jose): logo y texto a la IZQUIERDA, como las insignias oficiales */
 .badge .lb{flex:0 1 auto}
 html[lang^=ja] .badge .lb,html[lang^=zh] .badge .lb{transform:translateY(2px)} /* letras CJK: su caja queda más arriba */
 .fit.mq>span{display:inline-block;animation:mq 6s ease-in-out infinite alternate}
