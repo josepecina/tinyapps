@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 /* Web Tiny Apps (28 nov, v2). Escala de espacios = la de las apps (GUIA-DISENO §0.3 y §0.15): bloque 16 · misma categoría 12 · padding 16 · bordes ≥ 16.
-   Se comprueba con _comun/qa/qa_espacios.py (20 idiomas × móvil pequeño, móvil, tablet, ordenador) → ESPACIOS_WEB_OK.
+   Se comprueba con _comun/qa/qa_espacios.py (27 idiomas × móvil pequeño, móvil, tablet, ordenador) → ESPACIOS_WEB_OK.
    App nueva = una línea más en APPS (abajo, en el script). Idioma nuevo = i18n.js. */
 :root{--hg:max(14px,calc(clamp(40px,11vw,60px) * .36));--ink:#22324F;--muted:#5A6785;--sh:0 14px 26px rgba(35,105,175,.18);--gap:16px;--same:12px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0}
@@ -54,7 +54,7 @@ h1 b{color:#1FA89A}
 .ico{width:76px;height:76px;border-radius:20px;flex:none;box-shadow:0 6px 14px rgba(35,105,175,.25)}
 .txt{min-width:0;flex:1}
 .name{font-family:Fredoka;font-weight:700;font-size:28px;line-height:1.15;margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.what{margin:var(--whatt,8px) 0 0;font-weight:800;font-size:15.5px;line-height:1.35;color:var(--muted)}
+.what{margin:var(--whatt,13px) 0 0;font-weight:800;font-size:15.5px;line-height:1.35;color:var(--muted)}
 .btns{display:grid;gap:var(--same);margin-top:var(--gap)}
 /* Botones de tienda con el diseño oficial (negro, borde gris, logo, texto pequeño arriba y nombre grande) */
 .badge{position:relative;display:flex;align-items:center;gap:12px;height:58px;padding:0 18px;border-radius:12px;background:#000;border:1.5px solid #A6A6A6;color:#fff;text-decoration:none;font-family:-apple-system,"SF Pro Text","Helvetica Neue",Roboto,Arial,sans-serif;min-width:0}
@@ -85,7 +85,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"";width:9px;height:9px;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
 details[open] summary::after{transform:rotate(225deg) translateY(-3px)}
 ol{margin:0;padding:0 16px 16px 38px;font-size:15px;line-height:1.5}ol li+li{margin-top:6px}
-.next .name{font-size:24px}.next .what{--whatt:12px}
+.next .name{font-size:24px}.next .what{--whatt:16px}
 .minis{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--same);margin-top:12px}
 .mini{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 8px;border-radius:20px;background:linear-gradient(#EEF7FF,#DDEBF8);box-shadow:inset 0 -5px 0 rgba(160,200,235,.5)}
 .mini .q{font-size:34px;line-height:1}.mini .lock{width:18px;height:18px}
@@ -104,6 +104,7 @@ footer{margin-top:0;text-align:center;color:var(--muted)}
  /* 9.0 (Jose 30 nov): en pantalla grande, más aire (hay sitio y se ve menos vacío) */
  :root{--gap:20px;--same:14px}
  .card,.foot{padding:20px}
+ .what{--whatt:18px} /* Jose 22 dic: la frase, más abajo del nombre en el ordenador */
  .made{gap:10px}
  .wrap{max-width:1080px;padding:24px 32px 120px;display:grid;grid-template-columns:400px 1fr;column-gap:40px;align-items:start}
  .topbar{grid-column:1/-1}
@@ -121,6 +122,7 @@ footer{margin-top:0;text-align:center;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 /* árabe: de derecha a izquierda; las insignias de las tiendas, siempre como las oficiales */
 [dir=rtl] .langmenu{right:auto;left:0}[dir=rtl] ol{padding:0 38px 16px 16px}.badge,.fit{direction:ltr}.langmenu button{text-align:start}[dir=rtl] summary{direction:ltr}[dir=rtl] .what{--whatt:16px}[dir=rtl] .next .what{--whatt:16px}[dir=rtl] .minis{margin-top:16px}[dir=rtl] .fit>span{unicode-bidi:plaintext}
+html[lang=th] .badge small.fit{line-height:2.1;margin-bottom:-9px}:lang(zh-Hant) .tag,:lang(ko) .tag{margin-top:calc(var(--hg) + 1.5px)}html[lang=bn] .fit{line-height:1.7}
 html[lang=hi] .badge .lb,html[lang=bn] .badge .lb,html[lang=pa] .badge .lb,html[lang=mr] .badge .lb,html[lang=ko] .badge .lb{transform:translateY(1px)}
 </style>
 </head>
@@ -183,17 +185,17 @@ html[lang=hi] .badge .lb,html[lang=bn] .badge .lb,html[lang=pa] .badge .lb,html[
   var ua=navigator.userAgent||'', ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
   function flag(c,w,h){return '<svg class="flag" viewBox="0 0 30 20" width="'+w+'" height="'+h+'" aria-hidden="true"><clipPath id="f'+c+w+'"><rect width="30" height="20" rx="5"/></clipPath><g clip-path="url(#f'+c+w+')">'+FL[c]+'</g></svg>';}
   function pick(){
-    var q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1]; if(q&&T[q]) return q;
+    var q=(location.search.match(/[?&]lang=([A-Za-z0-9-]+)/)||[])[1]; if(q&&T[q]) return q;
     try{var s=localStorage.getItem('ta.lang'); if(s&&T[s]) return s;}catch(e){}
     var L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);
-    for(var i=0;i<L.length;i++){var c=String(L[i]).slice(0,2).toLowerCase(); if(T[c]) return c;}
+    for(var i=0;i<L.length;i++){var g=String(L[i]), c=g.slice(0,2).toLowerCase(); if(c==='es'&&/^es-/i.test(g)&&!/^es-ES/i.test(g)) return 'es-419'; if(c==='zh'&&/hant|-(tw|hk|mo)/i.test(g)) return 'zh-Hant'; if(T[c]) return c;}
     return 'en';
   }
   var gpI='<svg class="logo2" viewBox="0 0 24 24"><path fill="#00D7FE" d="M3.6 2.2c-.3.3-.4.8-.4 1.4v16.8c0 .6.1 1.1.4 1.4l.1.1 9.4-9.4v-.2L3.7 2.1z"/><path fill="#FFCE00" d="M16.2 15.6L13.1 12.4v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1z"/><path fill="#FF3A44" d="M16.3 15.5L13.1 12.3l-9.5 9.5c.4.4.9.4 1.6.1l11.1-6.4"/><path fill="#00F076" d="M16.3 9.1L5.2 2.7c-.7-.4-1.2-.3-1.6.1l9.5 9.5z"/></svg>';
   var apI='<svg class="logo2" viewBox="0 0 24 24"><path fill="#fff" d="M16.4 12.6c0-2.4 2-3.5 2-3.6a4.3 4.3 0 0 0-3.4-1.8c-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8a4.5 4.5 0 0 0-3.8 2.3c-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3s1.6-.7 3-.7 1.8.7 3 .7 2-1.1 2.8-2.3a9.7 9.7 0 0 0 1.3-2.6 4 4 0 0 1-2.5-3.6zM14.1 5.5A4 4 0 0 0 15 2.6a4.1 4.1 0 0 0-2.7 1.4 3.8 3.8 0 0 0-1 2.8 3.4 3.4 0 0 0 2.8-1.3z"/></svg>';
   // (F0 9.0, Jose 14 dic: «pinché el enlace y salía en inglés») el enlace de App Store va a la tienda del país del navegador y en su idioma
   function storeUrl(u,c){if(!u||u.indexOf('apps.apple.com/app/')<0)return u;var rg='';var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length;i++){var m=String(L[i]).match(/^[a-z]{2}-([A-Za-z]{2})$/);if(m){rg=m[1].toLowerCase();break;}}
-    if(rg==='cn')rg='';var lc=c==='zh'?'':c;return u.replace('apps.apple.com/app/','apps.apple.com/'+(rg?rg+'/':'')+'app/')+(lc?(u.indexOf('?')<0?'?':'&')+'l='+lc:'');}
+    if(rg==='cn')rg='';var lc=c==='zh'?'':c==='es-419'?'es-MX':c==='zh-Hant'?'zh-Hant-TW':c;return u.replace('apps.apple.com/app/','apps.apple.com/'+(rg?rg+'/':'')+'app/')+(lc?(u.indexOf('?')<0?'?':'&')+'l='+lc:'');}
   function badge(href,icon,small,big,soon){return '<a class="badge'+(soon?' off':'')+'" '+(soon?'aria-disabled="true"':'href="'+href+'" target="_blank" rel="noopener"')+'>'+icon+'<span class="lb"><small class="fit"><span>'+small+'</span></small><span class="big fit"><span>'+big+'</span></span></span>'+(soon?'<span class="soon">'+soon+'</span>':'')+'</a>';}
   function appCard(a,t){
     var h='<section class="card"><div class="row"><img class="ico" src="'+a.icon+'" alt="'+a.a+a.b+'"><div class="txt"><p class="name"><span>'+a.a+'<b style="color:'+a.color+'">'+a.b+'</b></span>'+(a.state==='soon'?'<span class="chip">'+t.soon+'</span>':'')+'</p><p class="what">'+t[a.id]+'</p></div></div>';
@@ -206,7 +208,7 @@ html[lang=hi] .badge .lb,html[lang=bn] .badge .lb,html[lang=pa] .badge .lb,html[
     document.getElementById('langbtn').setAttribute('aria-label',t.name); document.getElementById('langflag').innerHTML=flag(c,27,18);
     document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t[e.getAttribute('data-t')]||T.en[e.getAttribute('data-t')];});
     var LC=['pt','fr','de','it','nl','pl','tr','id','ja','ru','zh'].indexOf(c)>=0; // idiomas con páginas legales propias (el hindi se añade en cuanto se suban los legales de la 9.0; al generar otro con gen_legales.py, igual)
-    var sfx=c==='es'?['privacidad','terminos']:c==='en'||!LC?['privacy','terms']:['privacy-'+c,'terms-'+c];
+    var sfx=c==='es'||c==='es-419'?['privacidad','terminos']:c==='en'||!LC?['privacy','terms']:['privacy-'+c,'terms-'+c];
     document.getElementById('lpriv').href=LEGAL+sfx[0]+'.html'; document.getElementById('lterm').href=LEGAL+sfx[1]+'.html';
     document.getElementById('apps').innerHTML=APPS.map(function(a){return appCard(a,t);}).join('');
     document.getElementById('minis').innerHTML=NEXT.map(function(e){return '<div class="mini"><span class="q">'+e+'</span><svg class="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="3" fill="#8A98B2"/><path d="M8 10V8a4 4 0 0 1 8 0v2" fill="none" stroke="#8A98B2" stroke-width="2.4"/></svg></div>';}).join('');
