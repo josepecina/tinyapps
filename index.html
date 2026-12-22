@@ -207,7 +207,7 @@ html[lang=hi] .badge .lb,html[lang=bn] .badge .lb,html[lang=pa] .badge .lb,html[
     cur=c; var t=T[c]; document.documentElement.lang=c; document.documentElement.dir=c==='ar'?'rtl':'ltr';
     document.getElementById('langbtn').setAttribute('aria-label',t.name); document.getElementById('langflag').innerHTML=flag(c,27,18);
     document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t[e.getAttribute('data-t')]||T.en[e.getAttribute('data-t')];});
-    var LC=['pt','fr','de','it','nl','pl','tr','id','ja','ru','zh'].indexOf(c)>=0; // idiomas con páginas legales propias (el hindi se añade en cuanto se suban los legales de la 9.0; al generar otro con gen_legales.py, igual)
+    var LC=['pt','fr','de','it','nl','pl','tr','id','ja','ru','zh','hi'].indexOf(c)>=0; // idiomas con páginas legales propias (al generar otro con gen_legales.py, se añade aquí)
     var sfx=c==='es'||c==='es-419'?['privacidad','terminos']:c==='en'||!LC?['privacy','terms']:['privacy-'+c,'terms-'+c];
     document.getElementById('lpriv').href=LEGAL+sfx[0]+'.html'; document.getElementById('lterm').href=LEGAL+sfx[1]+'.html';
     document.getElementById('apps').innerHTML=APPS.map(function(a){return appCard(a,t);}).join('');
