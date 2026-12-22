@@ -1,0 +1,243 @@
+{
+ "planeta": {
+  "id": "antiguedad",
+  "nombre": "Antigüedad",
+  "sistema": "Historia",
+  "galaxia": "Tiempo",
+  "radio": 10
+ },
+ "continentes": [
+  {
+   "id": "egipto",
+   "nombre": "Egipto",
+   "estado": "abierto",
+   "lat": 6,
+   "lon": 0,
+   "color": "#F2A93B",
+   "frase": "Pirámides, dioses y el gran Nilo",
+   "pin": [
+    4.4,
+    7.0
+   ]
+  },
+  {
+   "id": "grecia",
+   "nombre": "Grecia",
+   "estado": "pronto",
+   "lat": 52,
+   "lon": 34,
+   "color": "#4C8DF0",
+   "frase": "Atenas, Esparta y los Juegos",
+   "pin": [
+    0.4,
+    3.9
+   ]
+  },
+  {
+   "id": "roma",
+   "nombre": "Roma",
+   "estado": "pronto",
+   "lat": 44,
+   "lon": -50,
+   "color": "#E0604A",
+   "frase": "Legiones, césares y gladiadores",
+   "pin": [
+    -1.8,
+    2.6
+   ]
+  },
+  {
+   "id": "africa",
+   "nombre": "África",
+   "estado": "pronto",
+   "lat": -36,
+   "lon": -48,
+   "color": "#3FA65A",
+   "frase": "Kush, Cartago y Aksum",
+   "pin": [
+    -2.4,
+    0.9
+   ]
+  },
+  {
+   "id": "mesopotamia",
+   "nombre": "Mesopotamia",
+   "estado": "pronto",
+   "lat": 8,
+   "lon": 66,
+   "color": "#2F6FC4",
+   "frase": "Sumer y Babilonia, entre dos ríos",
+   "pin": [
+    1.4,
+    3.6
+   ]
+  },
+  {
+   "id": "persia",
+   "nombre": "Persia",
+   "estado": "pronto",
+   "lat": -48,
+   "lon": 48,
+   "color": "#C2563F",
+   "frase": "El imperio de Ciro y Darío",
+   "pin": [
+    1.2,
+    4.4
+   ]
+  },
+  {
+   "id": "india",
+   "nombre": "India",
+   "estado": "pronto",
+   "lat": -34,
+   "lon": 126,
+   "color": "#E07A2C",
+   "frase": "Del Indo a los Gupta",
+   "pin": [
+    1.8,
+    1.2
+   ]
+  },
+  {
+   "id": "china",
+   "nombre": "China",
+   "estado": "pronto",
+   "lat": 30,
+   "lon": 134,
+   "color": "#C2403A",
+   "frase": "Dinastías, Confucio y la Gran Muralla",
+   "pin": [
+    1.6,
+    4.4
+   ]
+  },
+  {
+   "id": "america",
+   "nombre": "América",
+   "estado": "pronto",
+   "lat": -2,
+   "lon": -138,
+   "color": "#2F9C57",
+   "frase": "Olmecas, mayas y Nazca",
+   "pin": [
+    -1.4,
+    1.6
+   ]
+  }
+ ],
+ "egipto": {
+  "nombre": "Egipto",
+  "niveles": [
+   {
+    "id": "nilo",
+    "nombre": "El gran Nilo",
+    "reino": "Nilo",
+    "juego": "Verdad o mito",
+    "estado": "hecho",
+    "estrellas": 3,
+    "x": 0.5,
+    "z": -3,
+    "texto": "Sin este río no habría Egipto. Cada año se desbordaba y dejaba la tierra lista para sembrar."
+   },
+   {
+    "id": "abusimbel",
+    "nombre": "Abu Simbel",
+    "reino": "Monumentos",
+    "juego": "Adivina la imagen",
+    "estado": "hecho",
+    "estrellas": 2,
+    "x": -1.4,
+    "z": -15.5,
+    "texto": "Cuatro Ramsés gigantes vigilan la entrada. En los años 60 cortaron el templo en bloques y lo subieron a un sitio más alto."
+   },
+   {
+    "id": "karnak",
+    "nombre": "Templo de Karnak",
+    "reino": "Dioses",
+    "juego": "Empareja",
+    "estado": "ahora",
+    "estrellas": 0,
+    "x": 1.4,
+    "z": -31.5,
+    "texto": "La casa de Amón, el dios más poderoso. Entra entre los carneros y descubre quién es quién."
+   },
+   {
+    "id": "momias",
+    "nombre": "Valle de los Reyes",
+    "reino": "Momias",
+    "juego": "Trivial",
+    "estado": "bloqueado",
+    "estrellas": 0,
+    "x": -1.6,
+    "z": -50,
+    "texto": "Tumbas escondidas en la montaña para despistar a los ladrones. ¿Sabes quién duerme aquí?"
+   },
+   {
+    "id": "jeroglificos",
+    "nombre": "El muro del escriba",
+    "reino": "Jeroglíficos",
+    "juego": "Intruso",
+    "estado": "bloqueado",
+    "estrellas": 0,
+    "x": 1.2,
+    "z": -64,
+    "texto": "Un ojo, un pájaro, una ola… Aprende a leer los dibujos que hablan."
+   },
+   {
+    "id": "aldea",
+    "nombre": "La aldea",
+    "reino": "Vida diaria",
+    "juego": "¿Más o menos?",
+    "estado": "bloqueado",
+    "estrellas": 0,
+    "x": 0.8,
+    "z": -78,
+    "texto": "Pan, cerveza, gatos y mucho trabajo. Así era un día normal hace 3.300 años."
+   },
+   {
+    "id": "zoser",
+    "nombre": "La primera pirámide",
+    "reino": "Faraones",
+    "juego": "Ordena",
+    "estado": "bloqueado",
+    "estrellas": 0,
+    "x": -1.2,
+    "z": -94,
+    "texto": "Imhotep apiló seis escalones y cambió la historia. Todo empezó aquí, en Saqqara."
+   },
+   {
+    "id": "guiza",
+    "nombre": "Las pirámides",
+    "reino": "Faraones",
+    "juego": "Trivial",
+    "estado": "bloqueado",
+    "estrellas": 0,
+    "x": 1.8,
+    "z": -109,
+    "texto": "La de Keops fue lo más alto hecho por el ser humano durante casi 4.000 años."
+   },
+   {
+    "id": "esfinge",
+    "nombre": "La Esfinge",
+    "reino": "Monumentos",
+    "juego": "Pistas",
+    "estado": "bloqueado",
+    "estrellas": 0,
+    "x": -1.2,
+    "z": -124,
+    "texto": "Cuerpo de león y cara de faraón. Lleva unos 4.500 años callada: resuelve sus enigmas para pasar."
+   },
+   {
+    "id": "cleopatra",
+    "nombre": "Cleopatra",
+    "reino": "Faraones",
+    "juego": "Batalla final",
+    "estado": "bloqueado",
+    "estrellas": 0,
+    "x": 0.4,
+    "z": -140,
+    "texto": "Alejandría, su faro y la última reina de Egipto. Aquí se decide la conquista."
+   }
+  ]
+ }
+}
