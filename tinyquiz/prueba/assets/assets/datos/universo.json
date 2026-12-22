@@ -1,0 +1,38 @@
+{
+ "galaxias": [
+  {"id": "tiempo", "nombre": "Tiempo", "frase": "Historia, mitos y dinosaurios", "color": "#F2A93B", "color2": "#F46F5B", "abierto": true, "sistemas": ["Historia", "Mitos", "Dinos"]},
+  {"id": "arte", "nombre": "Arte", "frase": "Cuadros, estatuas y edificios", "color": "#F06FA8", "color2": "#FFB35C", "sistemas": ["Pintura", "Escultura", "Arquitectura", "Museos", "Moda y foto"]},
+  {"id": "letras", "nombre": "Letras", "frase": "Libros, cómics y grandes historias", "color": "#4C8DF0", "color2": "#7FD6F2", "sistemas": ["Libros", "Cómic"]},
+  {"id": "ideas", "nombre": "Ideas", "frase": "Pensar, creer y vivir juntos", "color": "#FFD24A", "color2": "#FF9B6B", "sistemas": ["Filosofía", "Religiones", "Sociedad"]},
+  {"id": "ciencia", "nombre": "Ciencia", "frase": "Física, química y la Tierra", "color": "#2FC4B2", "color2": "#62A8FF", "sistemas": ["Física", "Química", "Tierra"]},
+  {"id": "vida", "nombre": "Vida", "frase": "Animales, plantas y tu cuerpo", "color": "#6CCB55", "color2": "#C9E265", "sistemas": ["Animales", "Plantas", "Cuerpo", "Genes", "Ecología"]},
+  {"id": "cosmos", "nombre": "Cosmos", "frase": "Estrellas, planetas y cohetes", "color": "#6C8CF5", "color2": "#8FE0F5", "sistemas": ["Sistema Solar", "Estrellas", "Galaxias", "Exoplanetas", "Exploración"]},
+  {"id": "ingenio", "nombre": "Ingenio", "frase": "Mates, lógica e inventos", "color": "#F28A3C", "color2": "#FFD86B", "sistemas": ["Mates", "Lógica", "Inventos", "Tecnología"]},
+  {"id": "viajes", "nombre": "Viajes", "frase": "Países, idiomas y cocinas", "color": "#35B7E8", "color2": "#8BE3A2", "sistemas": ["Geografía", "Idiomas", "Cocina"]},
+  {"id": "pantalla", "nombre": "Pantalla", "frase": "Cine, series y videojuegos", "color": "#EC5B62", "color2": "#FFB0A0", "sistemas": ["Cine", "Series", "Videojuegos", "Animación"]},
+  {"id": "ritmo", "nombre": "Ritmo", "frase": "Música de ayer y de hoy", "color": "#F277C0", "color2": "#8FB6FF", "sistemas": ["Música"]},
+  {"id": "deporte", "nombre": "Deporte", "frase": "Mundiales, récords y leyendas", "color": "#3DBE74", "color2": "#F6E27A", "sistemas": ["Fútbol", "Basket", "Raqueta", "Motor", "Olimpiadas", "Más deportes"]}
+ ],
+ "sistemas": [
+  {"id": "historia", "nombre": "Historia", "frase": "De las cavernas a hoy", "color": "#F6A63C", "color2": "#FFE08A", "abierto": true, "planetas": ["#C9945A", "#3E9BDC", "#6DB65B", "#2FB3A8", "#E0604A", "#FFCB3D"]},
+  {"id": "mitos", "nombre": "Mitos", "frase": "Dioses, héroes y monstruos", "color": "#5E8BF2", "color2": "#BFE3FF", "planetas": ["#FBF3E4", "#7FB2E8", "#F2A93B", "#E0604A", "#3FA65A", "#F48FB6"]},
+  {"id": "dinos", "nombre": "Dinos", "frase": "Gigantes de hace millones de años", "color": "#6CC24F", "color2": "#D9F08A", "planetas": ["#C9704A", "#5FB45A", "#3E8FD0", "#D9C08A"]}
+ ],
+ "planetas": [
+  {"id": "prehistoria", "nombre": "Prehistoria", "frase": "Fuego, mamuts y pinturas en la cueva", "color": "#C07C48"},
+  {"id": "antiguedad", "nombre": "Antigüedad", "frase": "Egipto, Grecia, Roma y compañía", "color": "#3E8FDC", "abierto": true},
+  {"id": "media", "nombre": "Edad Media", "frase": "Castillos, vikingos y samuráis", "color": "#5EA84C"},
+  {"id": "moderna", "nombre": "Edad Moderna", "frase": "Galeones, genios e imperios", "color": "#2A9F9A"},
+  {"id": "contemporanea", "nombre": "Contemporánea", "frase": "Fábricas, rascacielos y cohetes", "color": "#DB5B4B"},
+  {"id": "grandes", "nombre": "Grandes", "frase": "La gente que cambió la historia", "color": "#E2A62B"}
+ ],
+ "reinos": [
+  {"id": "nilo", "nombre": "Nilo", "frase": "El gran viaje: un poco de todo Egipto", "color": "#2F8FD8", "abierto": true, "x": 0, "z": 0},
+  {"id": "faraones", "nombre": "Faraones", "frase": "De Narmer a Cleopatra", "color": "#E2A62B", "x": 0, "z": -10.6},
+  {"id": "vida", "nombre": "Vida diaria", "frase": "Pan, gatos y mercados", "color": "#D9825A", "x": 9.2, "z": -5.3},
+  {"id": "jeroglificos", "nombre": "Jeroglíficos", "frase": "Los dibujos que hablan", "color": "#2FB3A8", "x": 9.2, "z": 5.3},
+  {"id": "momias", "nombre": "Momias", "frase": "Tumbas, tesoros y vendas", "color": "#7C93B8", "x": 0, "z": 10.6},
+  {"id": "dioses", "nombre": "Dioses", "frase": "Ra, Anubis, Isis y los demás", "color": "#F2694F", "x": -9.2, "z": 5.3},
+  {"id": "monumentos", "nombre": "Monumentos", "frase": "Pirámides, templos y colosos", "color": "#C98450", "x": -9.2, "z": -5.3}
+ ]
+}
