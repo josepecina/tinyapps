@@ -1,108 +1,3327 @@
 {
- "nilo": {"tipo": "verdad", "preguntas": [
-  ["El Nilo desemboca en el mar Mediterráneo", true, "Antes de llegar se abre en un delta con forma de abanico, al norte de Egipto."],
-  ["El Nilo corre de norte a sur", false, "Al revés: va de sur a norte. Por eso el «Alto Egipto» está abajo en el mapa."],
-  ["Los egipcios llamaban a su país «la tierra negra»", true, "Kemet, por el barro oscuro y fértil que dejaba el río."],
-  ["El Nilo se desbordaba todos los inviernos", false, "La crecida llegaba en verano, por las lluvias de las montañas de Etiopía."],
-  ["Con una planta del Nilo se hacía algo parecido al papel", true, "El papiro: se cortaba en tiras, se prensaba y se secaba."],
-  ["En el Nilo no hay cocodrilos", false, "Sí hay, y grandes. Hasta tenían su propio dios: Sobek."],
-  ["El año egipcio tenía tres estaciones", true, "Inundación, siembra y cosecha. El río mandaba en el calendario."],
-  ["El Nilo solo pasa por Egipto", false, "Su cuenca toca once países, desde el corazón de África."],
-  ["Los egipcios tenían un dios de la crecida", true, "Se llamaba Hapi y traía el barro que hacía crecer las cosechas."],
-  ["Medían la altura del río con escaleras de piedra", true, "Son los nilómetros: según la altura del agua se sabía si habría buena cosecha."],
-  ["Hoy el Nilo sigue inundando los campos de Egipto cada año", false, "La gran presa de Asuán controla el agua desde 1970."],
-  ["Para subir el río, los barcos usaban el viento", true, "La corriente va al norte y el viento suele soplar hacia el sur: ida y vuelta gratis."],
-  ["El Nilo Azul nace en Etiopía", true, "Sale del lago Tana y se une al Nilo Blanco en Jartum, Sudán."],
-  ["La mayoría de los egipcios vivía en medio del desierto", false, "Casi todos vivían pegados al río, donde había agua y tierra buena."]]},
- "abusimbel": {"tipo": "imagen", "preguntas": [
-  ["o_abusimbel", "Abu Simbel", ["Karnak", "La Esfinge", "Petra"], "El templo que Ramsés II mandó excavar en la roca, en Nubia."],
-  ["o_esfinge", "La Esfinge", ["Un león de Babilonia", "Anubis", "Un carnero de Karnak"], "Cuerpo de león y cabeza de faraón, tallada en la propia roca."],
-  ["o_escalonada", "Pirámide de Zoser", ["Gran Pirámide", "Templo de Karnak", "Pirámide maya"], "La primera de todas: seis escalones de piedra en Saqqara."],
-  ["o_obelisco", "Un obelisco", ["Una columna", "Un faro", "Un tótem"], "Una aguja de una sola piedra dedicada al Sol."],
-  ["o_faro", "El Faro de Alejandría", ["Un obelisco", "La Torre de Babel", "Abu Simbel"], "Una de las siete maravillas del mundo antiguo."],
-  ["o_momia", "Un sarcófago", ["Un trono", "Una vasija", "Un obelisco"], "La caja con forma de persona donde descansaba la momia."],
-  ["o_barca", "Un velero del Nilo", ["Un galeón", "Un drakkar", "Una góndola"], "Con la vela subían el río; de vuelta, los llevaba la corriente."],
-  ["o_ankh", "El anj", ["El ojo de Horus", "Un cetro", "Una llave romana"], "El símbolo de la vida. Lo llevan casi todos los dioses."],
-  ["o_faraon", "Un faraón", ["Un escriba", "Un gladiador", "Un sacerdote griego"], "El pañuelo a rayas se llama nemes y solo lo llevaba el rey."],
-  ["o_escarabajo", "Un escarabajo sagrado", ["Una araña", "Una tortuga", "Un cangrejo"], "Empuja su bola como el Sol cruza el cielo: era un amuleto de suerte."],
-  ["o_papiro", "Papiro", ["Trigo", "Bambú", "Lino"], "La planta con la que hacían papel, sandalias y hasta barcas."],
-  ["o_karnak", "Templo de Karnak", ["Abu Simbel", "Partenón", "Coliseo"], "La casa de Amón: fue creciendo durante unos 2.000 años."],
-  ["o_piramide", "Una pirámide", ["Un zigurat", "Un obelisco", "Una mastaba"], "Tumba de un faraón, con sus cuatro caras lisas."],
-  ["o_gato", "Una estatua de gato", ["Anubis", "Una leona", "Un perro de guardia"], "Para la diosa Bastet. Los gatos eran muy queridos en Egipto."]]},
- "karnak": {"tipo": "empareja", "rondas": [
-  {"titulo": "¿Quién es quién?", "parejas": [["@o_anubis", "Anubis"], ["@o_halcon", "Horus"], ["@o_gato", "Bastet"], ["@o_cocodrilo", "Sobek"], ["@o_thot", "Thot"], ["@o_escarabajo", "Jepri"], ["@o_hipo", "Tueris"]]},
-  {"titulo": "¿De qué se ocupa cada dios?", "parejas": [["Ra", "El Sol"], ["Osiris", "El más allá"], ["Isis", "La magia"], ["Thot", "La escritura"], ["Anubis", "Las momias"], ["Bastet", "El hogar"], ["Maat", "La justicia"], ["Hathor", "La música y el amor"]]}]},
- "momias": {"tipo": "trivial", "preguntas": [
-  ["¿Quién encontró la tumba de Tutankamón?", "Howard Carter", ["Napoleón", "Champollion", "Indiana Jones"], "Fue en 1922, tras años buscando. Estaba casi intacta."],
-  ["¿Qué órgano dejaban dentro de la momia?", "El corazón", ["El cerebro", "El estómago", "Los pulmones"], "Creían que ahí vivían los pensamientos y los recuerdos."],
-  ["¿Cómo se llaman los vasos donde guardaban los órganos?", "Canopos", ["Ánforas", "Ushebtis", "Papiros"], "Eran cuatro, y cada uno tenía su propio dios protector."],
-  ["¿Con qué secaban el cuerpo?", "Natrón, una sal", ["Arena caliente", "Miel", "Vino"], "Una sal natural que se recogía en lagos secos."],
-  ["¿Cuánto se tardaba en hacer una momia?", "Unos 70 días", ["Un día", "Una semana", "Un año"], "Unos 40 para secar y el resto para vendar y rezar."],
-  ["¿Contra qué se pesaba el corazón del muerto?", "Una pluma", ["Una moneda", "Un escarabajo", "Una piedra"], "La pluma de Maat. Si pesaba más, un monstruo se lo comía."],
-  ["¿Junto a qué ciudad está el Valle de los Reyes?", "Luxor", ["El Cairo", "Alejandría", "Asuán"], "Luxor es la antigua Tebas, capital del Imperio Nuevo."],
-  ["¿Qué eran los ushebtis?", "Figuritas que trabajaban por ti", ["Vendas mágicas", "Guardias del faraón", "Barcos de papiro"], "En el más allá también había que trabajar… mejor que lo hicieran ellos."],
-  ["¿De qué es la famosa máscara de Tutankamón?", "De oro", ["De piedra", "De madera", "De bronce"], "Más de diez kilos de oro con piedras de colores."],
-  ["¿Por qué excavaron las tumbas en la montaña?", "Para esconderlas de los ladrones", ["Porque hacía más fresco", "Para ver el río", "Porque faltaba piedra"], "Las pirámides se veían desde muy lejos: era fácil saber dónde robar."],
-  ["¿A qué ciudad viajó la momia de Ramsés II en 1976 para que la curaran?", "París", ["Nueva York", "Roma", "Madrid"], "Tenía hongos. La recibieron con honores de jefe de Estado."],
-  ["¿Qué dios con cabeza de chacal cuidaba de las momias?", "Anubis", ["Ra", "Horus", "Sobek"], "Los sacerdotes que hacían momias actuaban en su nombre."]]},
- "jeroglificos": {"tipo": "intruso", "preguntas": [
-  ["¿Cuál no es una escritura egipcia?", "Cuneiforme", ["Jeroglífica", "Hierática", "Demótica"], "La cuneiforme es de Mesopotamia: se marcaba en barro."],
-  ["¿Cuál no está en la piedra Rosetta?", "Latín", ["Jeroglífico", "Demótico", "Griego"], "El mismo texto en tres escrituras: así se pudo descifrar."],
-  ["¿Qué no usaba un escriba?", "Imprenta", ["Papiro", "Paleta de tinta", "Pincel de junco"], "Faltaban unos 3.000 años para la imprenta europea."],
-  ["¿Quién no es un dios egipcio?", "Zeus", ["Ra", "Isis", "Osiris"], "Zeus manda en el Olimpo, en Grecia."],
-  ["¿Quién no fue faraón?", "Julio César", ["Keops", "Ramsés II", "Tutankamón"], "César fue romano… aunque visitó a Cleopatra."],
-  ["¿Qué monumento no es egipcio?", "Partenón", ["Karnak", "Abu Simbel", "La Esfinge"], "El Partenón está en Atenas."],
-  ["¿Qué animal no era sagrado en Egipto?", "Canguro", ["Gato", "Ibis", "Cocodrilo"], "Los canguros viven en Australia y Nueva Guinea."],
-  ["¿Qué ciudad no es de Egipto?", "Babilonia", ["Menfis", "Tebas", "Alejandría"], "Babilonia estaba en Mesopotamia, el Irak de hoy."],
-  ["¿Qué no podían cultivar?", "Patatas", ["Trigo", "Cebada", "Lino"], "Las patatas son de América: llegaron miles de años después."],
-  ["¿Quién no reinó en Egipto?", "Juana de Arco", ["Hatshepsut", "Nefertiti", "Cleopatra"], "Juana de Arco fue una heroína de la Francia medieval."],
-  ["¿Qué no es un amuleto egipcio?", "Herradura", ["Anj", "Ojo de Horus", "Escarabajo"], "La herradura de la suerte es una costumbre europea."],
-  ["¿Quién no tenía nada que ver con los jeroglíficos?", "Cristóbal Colón", ["Champollion", "Los escribas", "Los sacerdotes"], "Champollion los descifró en 1822."]]},
- "aldea": {"tipo": "masmenos", "preguntas": [
-  ["¿Cuántos días tenía una semana egipcia?", "7", true, "10", "Semanas de diez días. ¡El lunes tardaba más en volver!"],
-  ["¿Cuántos días tenía cada mes?", "31", false, "30", "Doce meses de 30 días y cinco días de fiesta al final."],
-  ["¿Cuántos años duró el antiguo Egipto?", "1.000", true, "Unos 3.000", "Cleopatra vivió más cerca de la llegada a la Luna que de la Gran Pirámide."],
-  ["¿Cuántos bloques tiene la Gran Pirámide?", "1 millón", true, "Unos 2,3 millones", "Colocaban uno cada pocos minutos durante unos 20 años."],
-  ["¿Cuánto mide la Esfinge de largo?", "50 m", true, "73 m", "Casi como un campo de fútbol a lo ancho… y de una sola roca."],
-  ["¿Qué altura tenía la Gran Pirámide?", "200 m", false, "146 m", "Hoy mide unos 138 m: ha perdido la punta y la cubierta."],
-  ["¿Cuántos años reinó Ramsés II?", "40", true, "66", "Vivió unos 90 años y tuvo cerca de cien hijos."],
-  ["¿A qué edad murió Tutankamón?", "25", false, "Unos 18", "Subió al trono con ocho o nueve años."],
-  ["¿Cuántos kilómetros mide el Nilo?", "5.000", true, "Unos 6.650", "Compite con el Amazonas por ser el más largo del mundo."],
-  ["¿Cuántos jeroglíficos se usaban normalmente?", "100", true, "Unos 700", "Un escriba tardaba años en aprenderlos."],
-  ["¿Cuántas pirámides se conocen en Egipto?", "50", true, "Más de 100", "Guiza tiene las famosas, pero hay muchas más."],
-  ["¿Cuánto miden los colosos de Abu Simbel?", "10 m", true, "Unos 20 m", "Como un edificio de seis pisos… ¡sentados!"],
-  ["¿Cuánto pesa la piedra Rosetta?", "2.000 kg", false, "Unos 760 kg", "Está en el Museo Británico, en Londres."]]},
- "zoser": {"tipo": "ordena", "preguntas": [
-  ["De más antiguo a más nuevo", ["Pirámide de Zoser", "Gran Pirámide", "Tumba de Tutankamón", "Faro de Alejandría"], "Entre la primera y el faro pasaron más de 2.300 años."],
-  ["¿Quién reinó antes?", ["Narmer", "Keops", "Ramsés II", "Cleopatra"], "Narmer unió Egipto hacia el 3100 a. C.; Cleopatra murió en el 30 a. C."],
-  ["De más bajo a más alto", ["La Esfinge", "Pirámide de Micerino", "Pirámide de Kefrén", "Gran Pirámide"], "20 m, 65 m, 143 m y 146 m cuando estaban nuevas."],
-  ["Cómo se hacía una momia", ["Lavar el cuerpo", "Sacar los órganos", "Secar con natrón", "Envolver en vendas"], "Y entre venda y venda, amuletos."],
-  ["Bajando por el Nilo, de sur a norte", ["Abu Simbel", "Karnak", "Saqqara", "Alejandría"], "Es justo el viaje que estás haciendo en el mapa."],
-  ["El año del campesino", ["El río crece", "El agua baja y deja barro", "Se siembra", "Se cosecha"], "Durante la crecida muchos trabajaban en las obras del faraón."],
-  ["Las épocas de Egipto", ["Imperio Antiguo", "Imperio Medio", "Imperio Nuevo", "Los Ptolomeos"], "Los Ptolomeos eran griegos: la última fue Cleopatra."]]},
- "guiza": {"tipo": "trivial", "preguntas": [
-  ["¿Para qué faraón se hizo la pirámide más grande?", "Keops", ["Ramsés II", "Tutankamón", "Zoser"], "Su nombre egipcio era Jufu."],
-  ["¿Para qué servían las pirámides?", "Eran tumbas", ["Eran graneros", "Eran palacios", "Eran relojes de sol"], "La casa eterna del faraón, con todo lo que iba a necesitar."],
-  ["¿Qué maravilla del mundo antiguo sigue en pie?", "La Gran Pirámide", ["El Coloso de Rodas", "El Faro de Alejandría", "Los Jardines de Babilonia"], "Es la más antigua de las siete y la única que queda."],
-  ["¿Quién construyó las pirámides?", "Trabajadores egipcios", ["Extraterrestres", "Soldados romanos", "Los griegos"], "Se ha encontrado su pueblo, con panaderías y hasta médicos."],
-  ["¿De qué piedra están hechas sobre todo?", "Caliza", ["Mármol", "Pizarra", "Lava"], "El granito, más duro, se guardaba para las cámaras de dentro."],
-  ["¿Hacia dónde miran sus cuatro caras?", "Norte, sur, este y oeste", ["Todas al Nilo", "A la Luna", "A Alejandría"], "Con un error pequeñísimo. Se guiaban por las estrellas."],
-  ["¿Qué apareció enterrado junto a la Gran Pirámide?", "Un barco entero", ["Un dragón", "Una biblioteca", "Un teatro"], "Desmontado en más de 1.200 piezas. Mide unos 43 metros."],
-  ["¿Cuántas pirámides grandes hay en Guiza?", "Tres", ["Una", "Siete", "Doce"], "Keops, Kefrén y Micerino: abuelo, padre e hijo."],
-  ["¿Qué gran ciudad está hoy al lado?", "El Cairo", ["Luxor", "Trípoli", "Bagdad"], "Los últimos edificios llegan casi hasta la Esfinge."],
-  ["¿Cómo se llama la punta de una pirámide?", "Piramidión", ["Faraonio", "Capitel", "Obelisco"], "A veces iba cubierta de metal brillante para reflejar el Sol."],
-  ["¿Cuánto tiempo fue la Gran Pirámide lo más alto del mundo?", "Más de 3.800 años", ["Unos 100 años", "Unos 500 años", "Nunca lo fue"], "La superó la torre de la catedral de Lincoln, en Inglaterra."]]},
- "esfinge": {"tipo": "pistas", "preguntas": [
-  ["Cleopatra", ["Nefertiti", "Isis", "Hatshepsut"], ["Hablaba muchos idiomas", "Fue amiga de Julio César", "Fue la última reina de Egipto"], "Los Ptolomeos hablaban griego; ella, además, aprendió egipcio."],
-  ["Tutankamón", ["Ramsés II", "Keops", "Akenatón"], ["Subió al trono siendo un niño", "Murió muy joven", "Su máscara de oro es famosísima"], "Su tumba se encontró casi intacta en 1922."],
-  ["Hatshepsut", ["Cleopatra", "Nefertiti", "Bastet"], ["Mandó un viaje al lejano país de Punt", "Se hacía retratar con barba postiza", "Fue mujer y faraón"], "Reinó unos veinte años de paz y grandes obras."],
-  ["Ramsés II", ["Zoser", "Tutankamón", "Narmer"], ["Tuvo cerca de cien hijos", "Firmó la paz con los hititas", "Está sentado cuatro veces en Abu Simbel"], "Su tratado con los hititas es de los más antiguos que se conservan."],
-  ["Imhotep", ["Keops", "Champollion", "Anubis"], ["No fue rey, pero lo adoraron como a un dios", "Era sabio y médico", "Diseñó la primera pirámide"], "Es uno de los primeros arquitectos con nombre de la historia."],
-  ["Akenatón", ["Ramsés II", "Keops", "Osiris"], ["Fundó una capital nueva en el desierto", "Estuvo casado con Nefertiti", "Quiso que solo se adorara al Sol"], "Cuando murió, Egipto volvió a sus dioses de siempre."],
-  ["Nefertiti", ["Cleopatra", "Isis", "Hathor"], ["Su nombre significa «la bella ha llegado»", "Fue la gran esposa de Akenatón", "Su busto de colores está en Berlín"], "El busto se encontró en 1912 en el taller de un escultor."],
-  ["La piedra Rosetta", ["El Libro de los Muertos", "La Esfinge", "Un obelisco"], ["La encontraron soldados de Napoleón", "Está en Londres", "Tiene el mismo texto en tres escrituras"], "Gracias a ella se volvieron a leer los jeroglíficos."],
-  ["El papiro", ["El lino", "La cerveza", "El natrón"], ["Crece en la orilla del río", "Servía para hacer sandalias y barcas", "En él escribían los escribas"], "De su nombre viene la palabra «papel»."],
-  ["El Faro de Alejandría", ["La Gran Pirámide", "Karnak", "El Coliseo"], ["Se veía a decenas de kilómetros", "Lo derribaron los terremotos", "Guiaba a los barcos"], "Estaba en la isla de Faros: de ahí viene la palabra «faro»."],
-  ["Anubis", ["Horus", "Sobek", "Thot"], ["Vigilaba los cementerios", "Acompañaba a los muertos", "Tiene cabeza de chacal"], "Los chacales rondaban las tumbas: mejor tenerlos de tu parte."]]},
- "cleopatra": {"tipo": "final"}
+"nilo":{
+"tipo":"verdad",
+"preguntas":[
+[
+"El Nilo desemboca en el mar Mediterráneo",
+true,
+"Antes de llegar se abre en un delta con forma de abanico, al norte de Egipto."
+],
+[
+"El Nilo corre de norte a sur",
+false,
+"Al revés: va de sur a norte. Por eso el «Alto Egipto» está abajo en el mapa."
+],
+[
+"Los egipcios llamaban a su país «la tierra negra»",
+true,
+"Kemet, por el barro oscuro y fértil que dejaba el río."
+],
+[
+"El Nilo se desbordaba todos los inviernos",
+false,
+"La crecida llegaba en verano, por las lluvias de las montañas de Etiopía."
+],
+[
+"Con una planta del Nilo se hacía algo parecido al papel",
+true,
+"El papiro: se cortaba en tiras, se prensaba y se secaba."
+],
+[
+"En el Nilo no hay cocodrilos",
+false,
+"Sí hay, y grandes. Hasta tenían su propio dios: Sobek."
+],
+[
+"El año egipcio tenía tres estaciones",
+true,
+"Inundación, siembra y cosecha. El río mandaba en el calendario."
+],
+[
+"El Nilo solo pasa por Egipto",
+false,
+"Su cuenca toca once países, desde el corazón de África."
+],
+[
+"Los egipcios tenían un dios de la crecida",
+true,
+"Se llamaba Hapi y traía el barro que hacía crecer las cosechas."
+],
+[
+"Medían la altura del río con escaleras de piedra",
+true,
+"Son los nilómetros: según la altura del agua se sabía si habría buena cosecha."
+],
+[
+"Hoy el Nilo sigue inundando los campos de Egipto cada año",
+false,
+"La gran presa de Asuán controla el agua desde 1970."
+],
+[
+"Para subir el río, los barcos usaban el viento",
+true,
+"La corriente va al norte y el viento suele soplar hacia el sur: ida y vuelta gratis."
+],
+[
+"El Nilo Azul nace en Etiopía",
+true,
+"Sale del lago Tana y se une al Nilo Blanco en Jartum, Sudán."
+],
+[
+"La mayoría de los egipcios vivía en medio del desierto",
+false,
+"Casi todos vivían pegados al río, donde había agua y tierra buena."
+],
+[
+"El Nilo Blanco y el Nilo Azul se juntan en Jartum",
+true,
+"La capital de Sudán creció justo donde se abrazan los dos ríos."
+],
+[
+"Heródoto llamó a Egipto «un regalo del Nilo»",
+true,
+"El historiador griego lo visitó hace casi 2.500 años y le impresionó cuánto dependía del río."
+],
+[
+"Los faraones viajaban por el Nilo en camello",
+false,
+"Viajaban en barco. El camello tardó muchísimo en ser común en Egipto."
+],
+[
+"El lago Nasser es un lago artificial",
+true,
+"Se formó al construir la gran presa de Asuán, en los años 60 y 70."
+],
+[
+"El limo es la sal que dejaba el río",
+false,
+"Es un barro muy fino y oscuro, lleno de alimento para las plantas."
+],
+[
+"Los hipopótamos daban miedo a los barqueros del Nilo",
+true,
+"Volcaban barcas y destrozaban cosechas. Eran de lo más peligroso del río."
+],
+[
+"Hoy quedan hipopótamos salvajes en el Nilo egipcio",
+false,
+"Desaparecieron de Egipto hace unos doscientos años. Quedan más al sur, en África."
+],
+[
+"El delta del Nilo tiene forma de triángulo",
+true,
+"Los griegos le pusieron el nombre de su letra delta, que se dibuja como un triángulo."
+],
+[
+"El Alto Egipto está en el norte",
+false,
+"Está en el sur, río arriba. «Alto» es porque el terreno está más alto."
+],
+[
+"Los egipcios regaban con un palo largo y un cubo llamado shaduf",
+true,
+"Un contrapeso ayudaba a subir el agua. En algunos sitios aún se usa."
+],
+[
+"El dios Hapi se representaba con la piel azul o verde",
+true,
+"Como el agua y las plantas que traía la crecida."
+],
+[
+"El Nilo pasa por El Cairo",
+true,
+"La ciudad está justo antes de que el río se abra en el delta."
+],
+[
+"Si el Nilo crecía demasiado, mejor cosecha",
+false,
+"Una crecida enorme se llevaba casas y diques. Lo bueno era el punto medio."
+],
+[
+"Con papiro se hacían barcas ligeras",
+true,
+"Ataban haces de tallos. Servían para pescar y cazar en las orillas."
+],
+[
+"Los egipcios nunca comían pescado",
+false,
+"Era comida de todos los días, aunque algunos sacerdotes no lo probaban."
+],
+[
+"El Nilo desemboca en el mar Rojo",
+false,
+"Acaba en el Mediterráneo. El mar Rojo queda al este."
+],
+[
+"Las piedras de los templos viajaban en barco",
+true,
+"Bajaban flotando desde las canteras de Asuán, sobre todo durante la crecida."
+],
+[
+"La flor de loto era un símbolo egipcio",
+true,
+"Se cierra de noche y se abre de día: les recordaba al Sol y a volver a nacer."
+],
+[
+"El cocodrilo se consideraba un animal sagrado",
+true,
+"En honor a Sobek se momificaron miles de cocodrilos."
+],
+[
+"El Nilo es un río corto pero muy ancho",
+false,
+"Es uno de los dos ríos más largos del mundo: unos 6.650 kilómetros."
+],
+[
+"Las cataratas del Nilo son tramos con rocas y rápidos",
+true,
+"No son grandes saltos de agua, pero cortaban el paso a los barcos."
+],
+[
+"El calendario egipcio tenía 365 días",
+true,
+"Doce meses de treinta días y cinco días de fiesta al final."
+],
+[
+"Una estrella avisaba de que venía la crecida",
+true,
+"Sirio volvía a verse al amanecer justo por esas fechas."
+],
+[
+"La primera gran presa de Asuán la hicieron los faraones",
+false,
+"Las presas de Asuán son modernas: la primera es de 1902."
+],
+[
+"Los egipcios cobraban impuestos según la crecida",
+true,
+"Si el nilómetro marcaba buena altura, habría más grano, y más impuestos."
+],
+[
+"En el Antiguo Egipto se cultivaba maíz",
+false,
+"El maíz llegó de América miles de años después. Ellos cultivaban trigo y cebada."
+],
+[
+"El Nilo cruza el desierto del Sáhara",
+true,
+"Es un hilo verde en mitad de la arena. Desde el espacio se ve clarísimo."
+],
+[
+"El Nilo se congela algunos inviernos",
+false,
+"En Egipto hace demasiado calor para eso."
+],
+[
+"Los barcos egipcios llevaban ojos pintados",
+true,
+"Creían que así la barca veía por dónde iba y estaba protegida."
+],
+[
+"En el Nilo se hacían batallas entre faraones y piratas",
+true,
+"Ramsés III derrotó en el delta a los llamados Pueblos del Mar."
+],
+[
+"Casi todos los egipcios de hoy viven cerca del Nilo",
+true,
+"Más de nueve de cada diez, en una franja muy pequeña del país."
+],
+[
+"El lino para la ropa crecía junto al río",
+true,
+"Con sus tallos hacían desde telas finísimas hasta cuerdas."
+],
+[
+"Los egipcios creían que el Sol viajaba en barca",
+true,
+"Ra cruzaba el cielo de día en una y el más allá de noche en otra."
+],
+[
+"El Nilo nace en las pirámides",
+false,
+"Nace miles de kilómetros al sur, en el centro y el este de África."
+],
+[
+"Los niños egipcios aprendían a nadar en el río",
+true,
+"Nadar era habitual, y hasta hay cucharas talladas con forma de nadadora."
+],
+[
+"El Mediterráneo era para ellos «el Gran Verde»",
+true,
+"Así llamaban a las grandes masas de agua, sobre todo al mar."
+]
+]
+},
+"abusimbel":{
+"tipo":"imagen",
+"preguntas":[
+[
+"f_abusimbel",
+"Abu Simbel",
+[
+"Karnak",
+"La Esfinge",
+"Petra"
+],
+"El templo que Ramsés II mandó excavar en la roca, en Nubia."
+],
+[
+"f_esfinge",
+"La Esfinge",
+[
+"Un león de Babilonia",
+"Anubis",
+"Un carnero de Karnak"
+],
+"Cuerpo de león y cabeza de faraón, tallada en la propia roca."
+],
+[
+"f_escalonada",
+"Pirámide de Zoser",
+[
+"Gran Pirámide",
+"Templo de Karnak",
+"Pirámide maya"
+],
+"La primera de todas: seis escalones de piedra en Saqqara."
+],
+[
+"f_obelisco",
+"Un obelisco",
+[
+"Una columna",
+"Un faro",
+"Un tótem"
+],
+"Una aguja de una sola piedra dedicada al Sol."
+],
+[
+"f_faro",
+"El Faro de Alejandría",
+[
+"Un obelisco",
+"La Torre de Babel",
+"Abu Simbel"
+],
+"Una de las siete maravillas del mundo antiguo."
+],
+[
+"f_momia",
+"Un sarcófago",
+[
+"Un trono",
+"Una vasija",
+"Un obelisco"
+],
+"La caja con forma de persona donde descansaba la momia."
+],
+[
+"f_barca",
+"Un velero del Nilo",
+[
+"Un galeón",
+"Un drakkar",
+"Una góndola"
+],
+"Con la vela subían el río; de vuelta, los llevaba la corriente."
+],
+[
+"f_ankh",
+"El anj",
+[
+"El ojo de Horus",
+"Un cetro",
+"Una llave romana"
+],
+"El símbolo de la vida. Lo llevan casi todos los dioses."
+],
+[
+"f_faraon",
+"Un faraón",
+[
+"Un escriba",
+"Un gladiador",
+"Un sacerdote griego"
+],
+"El pañuelo a rayas se llama nemes y solo lo llevaba el rey."
+],
+[
+"f_escarabajo",
+"Un escarabajo sagrado",
+[
+"Una araña",
+"Una tortuga",
+"Un cangrejo"
+],
+"Empuja su bola como el Sol cruza el cielo: era un amuleto de suerte."
+],
+[
+"f_papiro",
+"Papiro",
+[
+"Trigo",
+"Bambú",
+"Lino"
+],
+"La planta con la que hacían papel, sandalias y hasta barcas."
+],
+[
+"f_karnak",
+"Templo de Karnak",
+[
+"Abu Simbel",
+"Partenón",
+"Coliseo"
+],
+"La casa de Amón: fue creciendo durante unos 2.000 años."
+],
+[
+"f_piramide",
+"Una pirámide",
+[
+"Un zigurat",
+"Un obelisco",
+"Una mastaba"
+],
+"Tumba de un faraón, con sus cuatro caras lisas."
+],
+[
+"f_gato",
+"Una estatua de gato",
+[
+"Anubis",
+"Una leona",
+"Un perro de guardia"
+],
+"Para la diosa Bastet. Los gatos eran muy queridos en Egipto."
+],
+[
+"f_anubis",
+"Anubis",
+[
+"Bastet",
+"Un perro guardián",
+"Sobek"
+],
+"El chacal que cuidaba de las tumbas y de las momias."
+],
+[
+"f_halcon",
+"Horus",
+[
+"Thot",
+"Un búho",
+"Ra de noche"
+],
+"El dios halcón. Lleva la corona doble de Egipto."
+],
+[
+"f_camello",
+"Un dromedario",
+[
+"Un caballo",
+"Una llama",
+"Un buey"
+],
+"Con una sola joroba. Llegó tarde: los de las pirámides usaban burros."
+],
+[
+"f_cocodrilo",
+"Un cocodrilo del Nilo",
+[
+"Un hipopótamo",
+"Una iguana",
+"Un pez gato"
+],
+"Puede pasar de cinco metros. Era el animal de Sobek."
+],
+[
+"f_hipo",
+"Un hipopótamo",
+[
+"Un rinoceronte",
+"Un elefante",
+"Un manatí"
+],
+"Tueris, la diosa que protegía a las madres, tenía su forma."
+],
+[
+"f_jarra",
+"Una vasija de barro",
+[
+"Un vaso canopo",
+"Un tambor",
+"Una lámpara"
+],
+"Para agua, vino, aceite o cerveza: había una en cada rincón."
+],
+[
+"f_thot",
+"Un ibis",
+[
+"Un flamenco",
+"Un buitre",
+"Una garza"
+],
+"El ave del dios Thot, el de la escritura."
+],
+[
+"f_palacio",
+"Un palacio",
+[
+"Una pirámide",
+"Una mastaba",
+"Un mercado"
+],
+"El faraón tenía varios. «Faraón» viene de «casa grande»."
+],
+[
+"f_casa",
+"Una casa de adobe",
+[
+"Un templo",
+"Una tumba",
+"Un granero romano"
+],
+"De barro y paja: fresca de día y calentita de noche."
+],
+[
+"f_valle",
+"Una tumba del Valle de los Reyes",
+[
+"Un templo griego",
+"Una mina de oro",
+"Una pirámide"
+],
+"Excavadas en la montaña para esconderlas de los ladrones."
+],
+[
+"f_escriba",
+"Jeroglíficos",
+[
+"Letras griegas",
+"Números romanos",
+"Escritura cuneiforme"
+],
+"Más de setecientos dibujos que suenan o significan cosas."
+],
+[
+"f_palmera",
+"Una palmera datilera",
+[
+"Un cocotero",
+"Un papiro",
+"Un olivo"
+],
+"Daba dátiles, sombra, cuerdas y techos."
+],
+[
+"f_nenufar",
+"Una flor de loto",
+[
+"Una rosa",
+"Un cactus",
+"Un girasol"
+],
+"Se abre con el Sol: por eso significaba renacer."
+],
+[
+"f_coloso",
+"Un coloso sentado",
+[
+"Un obelisco",
+"Un sarcófago",
+"Un gigante griego"
+],
+"Estatuas enormes del faraón para que nadie olvidara quién mandaba."
+],
+[
+"f_columna",
+"Una columna de papiro",
+[
+"Un faro",
+"Una columna griega",
+"Una chimenea"
+],
+"La parte de arriba se abre como la planta del papiro."
+],
+[
+"f_trigal",
+"Un campo de trigo",
+[
+"Un campo de maíz",
+"Papiros",
+"Un arrozal"
+],
+"Con el trigo hacían pan, y con la cebada, cerveza."
+],
+[
+"f_jaima",
+"Una jaima",
+[
+"Una casa de adobe",
+"Una pirámide",
+"Una barca"
+],
+"La tienda de los viajeros del desierto."
+],
+[
+"f_oasis",
+"Un oasis",
+[
+"Un delta",
+"Una isla",
+"Un puerto"
+],
+"Agua en mitad del desierto: parada obligatoria de las caravanas."
+],
+[
+"f_ruinas",
+"Las ruinas de un templo",
+[
+"Una pirámide nueva",
+"Un puente",
+"Un mercado"
+],
+"El desierto las ha conservado de maravilla."
+],
+[
+"f_ojohorus",
+"El ojo de Horus",
+[
+"El ojo de Ra",
+"El anj",
+"Un antifaz"
+],
+"Protegía y curaba. Se pintaba hasta en los barcos."
+],
+[
+"f_cobra",
+"La cobra del faraón",
+[
+"Una anguila",
+"El dragón de Set",
+"Una víbora romana"
+],
+"El uraeus: iba en la frente del rey para defenderlo."
+],
+[
+"f_canopos",
+"Vasos canopos",
+[
+"Juguetes",
+"Botes de especias",
+"Macetas"
+],
+"Guardaban los órganos de la momia. Cada tapa, un protector."
+],
+[
+"f_pesaje",
+"La balanza del juicio",
+[
+"Una báscula de mercado",
+"Un columpio",
+"Un reloj de sol"
+],
+"En un lado el corazón, en el otro la pluma de Maat."
+],
+[
+"f_mascara",
+"Una máscara funeraria",
+[
+"Un casco de guerra",
+"Un espejo",
+"Un escudo"
+],
+"Así el espíritu reconocía su cuerpo. La de Tutankamón pesa 10 kilos."
+],
+[
+"f_senet",
+"El senet",
+[
+"El ajedrez",
+"El parchís",
+"Un piano"
+],
+"Un juego de mesa de hace 5.000 años. Tutankamón tenía varios."
+],
+[
+"f_trono",
+"Un trono",
+[
+"Una cama",
+"Un altar",
+"Un carro"
+],
+"Con patas de león, para que se notara la fuerza del rey."
+],
+[
+"f_cayado",
+"El cayado y el flagelo",
+[
+"Un arco y una flecha",
+"Dos remos",
+"Un cetro romano"
+],
+"El faraón cuida como un pastor y manda como un jefe."
+],
+[
+"f_carro",
+"Un carro de guerra",
+[
+"Una carretilla",
+"Un trineo",
+"Una silla"
+],
+"Ligero y rápido, tirado por dos caballos."
+],
+[
+"f_pan",
+"Pan y cerveza",
+[
+"Fruta y vino",
+"Queso y leche",
+"Pescado y sal"
+],
+"La comida de todos los días, y también el sueldo."
+],
+[
+"f_dyed",
+"El pilar dyed",
+[
+"Un anj",
+"Una columna rota",
+"Una antorcha"
+],
+"Representa la espalda de Osiris: estabilidad."
+],
+[
+"f_espejo",
+"Un espejo de bronce",
+[
+"Una raqueta",
+"Un abanico",
+"Una pala"
+],
+"Se pulía el metal hasta que reflejaba la cara."
+],
+[
+"f_cartucho",
+"Un cartucho con el nombre del rey",
+[
+"Un escudo",
+"Una lápida romana",
+"Un sello de correos"
+],
+"El óvalo protegía el nombre del faraón."
+],
+[
+"f_abanico",
+"Un abanico de plumas",
+[
+"Un remo",
+"Una escoba",
+"Un sombrero"
+],
+"Llevarlo al lado del faraón era un gran honor."
+],
+[
+"f_shaduf",
+"Un shaduf",
+[
+"Una catapulta",
+"Una grúa",
+"Un pozo romano"
+],
+"Con el contrapeso, subir agua costaba mucho menos."
+],
+[
+"f_collar",
+"Un collar usej",
+[
+"Un arcoíris",
+"Un arco",
+"Un cinturón"
+],
+"Ancho y de colores: lo llevaban ricos, dioses y momias."
+],
+[
+"f_rollo",
+"Un rollo de papiro",
+[
+"Una alfombra",
+"Una vela de barco",
+"Un mapa de piedra"
+],
+"El más largo que se conserva mide más de 40 metros."
+],
+[
+"f_sandalias",
+"Unas sandalias",
+[
+"Unos remos",
+"Unas cucharas",
+"Unas máscaras"
+],
+"De papiro o de cuero. Las de Tutankamón llevaban enemigos pintados en la suela."
+]
+]
+},
+"karnak":{
+"tipo":"empareja",
+"rondas":[
+{
+"titulo":"¿Quién es quién?",
+"parejas":[
+[
+"@f_anubis",
+"Anubis"
+],
+[
+"@f_halcon",
+"Horus"
+],
+[
+"@f_gato",
+"Bastet"
+],
+[
+"@f_cocodrilo",
+"Sobek"
+],
+[
+"@f_thot",
+"Thot"
+],
+[
+"@f_escarabajo",
+"Jepri"
+],
+[
+"@f_hipo",
+"Tueris"
+],
+[
+"@f_mascara",
+"Tutankamón"
+]
+]
+},
+{
+"titulo":"¿De qué se ocupa cada dios?",
+"parejas":[
+[
+"Ra",
+"El Sol"
+],
+[
+"Osiris",
+"El más allá"
+],
+[
+"Isis",
+"La magia"
+],
+[
+"Thot",
+"La escritura"
+],
+[
+"Anubis",
+"Las momias"
+],
+[
+"Bastet",
+"El hogar"
+],
+[
+"Maat",
+"La justicia"
+],
+[
+"Hathor",
+"La música y el amor"
+]
+]
+},
+{
+"titulo":"Une cada cosa con su nombre",
+"parejas":[
+[
+"@f_ankh",
+"Anj"
+],
+[
+"@f_ojohorus",
+"Ojo de Horus"
+],
+[
+"@f_dyed",
+"Pilar dyed"
+],
+[
+"@f_cartucho",
+"Cartucho"
+],
+[
+"@f_canopos",
+"Vasos canopos"
+],
+[
+"@f_senet",
+"Senet"
+],
+[
+"@f_shaduf",
+"Shaduf"
+],
+[
+"@f_cayado",
+"Cayado"
+]
+]
+},
+{
+"titulo":"¿Qué hizo cada faraón?",
+"parejas":[
+[
+"Keops",
+"La Gran Pirámide"
+],
+[
+"Zoser",
+"La pirámide escalonada"
+],
+[
+"Ramsés II",
+"Abu Simbel"
+],
+[
+"Akenatón",
+"Un solo dios"
+],
+[
+"Narmer",
+"Unir el país"
+],
+[
+"Hatshepsut",
+"Viaje a Punt"
+],
+[
+"Cleopatra",
+"Aliarse con Roma"
+],
+[
+"Tutmosis III",
+"Ganar batallas"
+]
+]
+},
+{
+"titulo":"¿Para qué servía?",
+"parejas":[
+[
+"Papiro",
+"Escribir"
+],
+[
+"Natrón",
+"Secar momias"
+],
+[
+"Nilómetro",
+"Medir el río"
+],
+[
+"Lino",
+"Hacer ropa"
+],
+[
+"Kohl",
+"Pintar los ojos"
+],
+[
+"Incienso",
+"Perfumar templos"
+],
+[
+"Sistro",
+"Hacer música"
+],
+[
+"Cebada",
+"Hacer cerveza"
+]
+]
+},
+{
+"titulo":"¿Dónde está?",
+"parejas":[
+[
+"La Esfinge",
+"Guiza"
+],
+[
+"Karnak",
+"Luxor"
+],
+[
+"Zoser",
+"Saqqara"
+],
+[
+"El Faro",
+"Alejandría"
+],
+[
+"La gran presa",
+"Asuán"
+],
+[
+"Ramsés gigantes",
+"Abu Simbel"
+]
+]
+},
+{
+"titulo":"¿Quién es de su familia?",
+"parejas":[
+[
+"Horus",
+"Hijo de Isis"
+],
+[
+"Set",
+"Hermano de Osiris"
+],
+[
+"Nefertiti",
+"Mujer de Akenatón"
+],
+[
+"Nefertari",
+"Mujer de Ramsés II"
+],
+[
+"Keops",
+"Hijo de Snefru"
+],
+[
+"Cesarión",
+"Hijo de Cleopatra"
+]
+]
+}
+]
+},
+"momias":{
+"tipo":"trivial",
+"preguntas":[
+[
+"¿Quién encontró la tumba de Tutankamón?",
+"Howard Carter",
+[
+"Napoleón",
+"Champollion",
+"Indiana Jones"
+],
+"Fue en 1922, tras años buscando. Estaba casi intacta."
+],
+[
+"¿Qué órgano dejaban dentro de la momia?",
+"El corazón",
+[
+"El cerebro",
+"El estómago",
+"Los pulmones"
+],
+"Creían que ahí vivían los pensamientos y los recuerdos."
+],
+[
+"¿Cómo se llaman los vasos donde guardaban los órganos?",
+"Canopos",
+[
+"Ánforas",
+"Ushebtis",
+"Papiros"
+],
+"Eran cuatro, y cada uno tenía su propio dios protector."
+],
+[
+"¿Con qué secaban el cuerpo?",
+"Natrón, una sal",
+[
+"Arena caliente",
+"Miel",
+"Vino"
+],
+"Una sal natural que se recogía en lagos secos."
+],
+[
+"¿Cuánto se tardaba en hacer una momia?",
+"Unos 70 días",
+[
+"Un día",
+"Una semana",
+"Un año"
+],
+"Unos 40 para secar y el resto para vendar y rezar."
+],
+[
+"¿Contra qué se pesaba el corazón del muerto?",
+"Una pluma",
+[
+"Una moneda",
+"Un escarabajo",
+"Una piedra"
+],
+"La pluma de Maat. Si pesaba más, un monstruo se lo comía."
+],
+[
+"¿Junto a qué ciudad está el Valle de los Reyes?",
+"Luxor",
+[
+"El Cairo",
+"Alejandría",
+"Asuán"
+],
+"Luxor es la antigua Tebas, capital del Imperio Nuevo."
+],
+[
+"¿Qué eran los ushebtis?",
+"Figuritas que trabajaban por ti",
+[
+"Vendas mágicas",
+"Guardias del faraón",
+"Barcos de papiro"
+],
+"En el más allá también había que trabajar… mejor que lo hicieran ellos."
+],
+[
+"¿De qué es la famosa máscara de Tutankamón?",
+"De oro",
+[
+"De piedra",
+"De madera",
+"De bronce"
+],
+"Más de diez kilos de oro con piedras de colores."
+],
+[
+"¿Por qué excavaron las tumbas en la montaña?",
+"Para esconderlas de los ladrones",
+[
+"Porque hacía más fresco",
+"Para ver el río",
+"Porque faltaba piedra"
+],
+"Las pirámides se veían desde muy lejos: era fácil saber dónde robar."
+],
+[
+"¿A qué ciudad viajó la momia de Ramsés II en 1976 para que la curaran?",
+"París",
+[
+"Nueva York",
+"Roma",
+"Madrid"
+],
+"Tenía hongos. La recibieron con honores de jefe de Estado."
+],
+[
+"¿Qué dios con cabeza de chacal cuidaba de las momias?",
+"Anubis",
+[
+"Ra",
+"Horus",
+"Sobek"
+],
+"Los sacerdotes que hacían momias actuaban en su nombre."
+],
+[
+"¿Qué llevaban muchas momias entre las vendas?",
+"Amuletos",
+[
+"Monedas",
+"Semillas de maíz",
+"Cartas"
+],
+"Pequeñas figuras que protegían a la persona en el más allá."
+],
+[
+"¿Con qué tela se vendaban las momias?",
+"Lino",
+[
+"Seda",
+"Algodón",
+"Lana"
+],
+"A veces se gastaban cientos de metros en una sola persona."
+],
+[
+"¿Qué animal tiene cementerios enteros de momias en Egipto?",
+"El gato",
+[
+"El camello",
+"El elefante",
+"La jirafa"
+],
+"Se ofrecían por miles a la diosa Bastet."
+],
+[
+"¿Cómo se llama la caja donde iba la momia?",
+"Sarcófago",
+[
+"Obelisco",
+"Mastaba",
+"Cartucho"
+],
+"Los de los faraones iban unos dentro de otros, como muñecas rusas."
+],
+[
+"¿Qué libro ayudaba al muerto a pasar las pruebas del más allá?",
+"El Libro de los Muertos",
+[
+"El Libro del Nilo",
+"Las Mil y una Noches",
+"La Ilíada"
+],
+"Era una colección de hechizos escritos en papiro."
+],
+[
+"¿Qué dios juzgaba a los muertos?",
+"Osiris",
+[
+"Ra",
+"Sobek",
+"Hapi"
+],
+"Presidía el juicio en el que se pesaba el corazón."
+],
+[
+"¿Qué hacían con el cerebro?",
+"Lo sacaban y lo tiraban",
+[
+"Lo guardaban en un vaso",
+"Lo dejaban en su sitio",
+"Lo cubrían de oro"
+],
+"Pensaban que se pensaba con el corazón."
+],
+[
+"¿Cuántos vasos canopos había en un juego?",
+"Cuatro",
+[
+"Dos",
+"Siete",
+"Doce"
+],
+"Uno para el hígado, otro para los pulmones, otro para el estómago y otro para los intestinos."
+],
+[
+"¿Qué comía el monstruo Ammit?",
+"Los corazones culpables",
+[
+"A los ladrones",
+"Las momias de gato",
+"El pan de los dioses"
+],
+"Era mitad cocodrilo, león e hipopótamo."
+],
+[
+"¿Qué ceremonia devolvía los sentidos a la momia?",
+"La apertura de la boca",
+[
+"La fiesta del loto",
+"El baile de Hathor",
+"La cena de Ra"
+],
+"Así podría volver a comer, hablar y respirar en el más allá."
+],
+[
+"¿De qué época son la mayoría de las tumbas del Valle de los Reyes?",
+"Imperio Nuevo",
+[
+"Imperio Antiguo",
+"Época romana",
+"Prehistoria"
+],
+"Se usó unos quinientos años, después de la época de las pirámides."
+],
+[
+"¿Cuántas tumbas y cámaras se conocen en el Valle de los Reyes?",
+"Más de 60",
+[
+"Exactamente 7",
+"Unas 20",
+"Más de 1.000"
+],
+"La de Tutankamón es la número 62."
+],
+[
+"¿Qué faraona se construyó un templo en Deir el-Bahari?",
+"Hatshepsut",
+[
+"Cleopatra",
+"Nefertiti",
+"Nefertari"
+],
+"Está pegado a la montaña, muy cerca del Valle de los Reyes."
+],
+[
+"¿Dónde está hoy la máscara de Tutankamón?",
+"En Egipto",
+[
+"En Londres",
+"En París",
+"En Nueva York"
+],
+"Es la pieza más famosa de sus museos."
+],
+[
+"¿Quién pagó la búsqueda de la tumba de Tutankamón?",
+"Lord Carnarvon",
+[
+"Napoleón",
+"La reina Victoria",
+"Agatha Christie"
+],
+"Era un noble inglés apasionado por Egipto."
+],
+[
+"¿Qué pintaban en las paredes de las tumbas?",
+"La vida y el viaje al más allá",
+[
+"Solo números",
+"Mapas de Roma",
+"Nada: eran lisas"
+],
+"Querían que nada de aquello le faltase al difunto."
+],
+[
+"¿Cómo se llama la tumba con forma de banco de adobe?",
+"Mastaba",
+[
+"Zigurat",
+"Obelisco",
+"Estupa"
+],
+"«Mastaba» significa banco en árabe. De ahí salieron las pirámides."
+],
+[
+"¿Qué ponían en la tumba por si el muerto tenía hambre?",
+"Pan, carne y cerveza",
+[
+"Chocolate",
+"Patatas",
+"Nada"
+],
+"Y si se acababa, para eso estaban las comidas pintadas en la pared."
+],
+[
+"¿Quién era la diosa con una pluma en la cabeza?",
+"Maat",
+[
+"Isis",
+"Bastet",
+"Sejmet"
+],
+"Representaba la verdad y el equilibrio del mundo."
+],
+[
+"¿Qué era el «Ka»?",
+"La fuerza vital de la persona",
+[
+"Un tipo de barco",
+"Un vaso de aceite",
+"El nombre del desierto"
+],
+"Necesitaba comida y un cuerpo al que volver."
+],
+[
+"¿Qué faraón tiene una de las momias mejor conservadas?",
+"Ramsés II",
+[
+"Narmer",
+"Keops",
+"Cleopatra"
+],
+"Se le ve hasta el pelo, teñido de rojizo."
+],
+[
+"¿Han encontrado la tumba de Cleopatra?",
+"No, sigue perdida",
+[
+"Sí, en Guiza",
+"Sí, en Roma",
+"Sí, en Karnak"
+],
+"Es uno de los grandes misterios de la arqueología."
+],
+[
+"¿Qué escondían los sacerdotes para salvarlas de los ladrones?",
+"Las momias de los faraones",
+[
+"Los obeliscos",
+"Los barcos",
+"Los caballos"
+],
+"Juntaron a decenas en un escondite de Deir el-Bahari."
+],
+[
+"¿Qué gran barco se encontró junto a la pirámide de Keops?",
+"Uno de madera de cedro",
+[
+"Uno de papiro",
+"Uno romano",
+"Uno de oro"
+],
+"Mide más de 43 metros y estaba desmontado en más de mil piezas."
+],
+[
+"¿Cuántos días tenía que secarse el cuerpo, más o menos?",
+"40",
+[
+"2",
+"7",
+"365"
+],
+"Todo el proceso duraba unos setenta."
+],
+[
+"¿Qué es una falsa puerta en una tumba?",
+"Un paso para el espíritu",
+[
+"Una trampa",
+"Un error",
+"La puerta de los ladrones"
+],
+"El difunto podía cruzarla para recoger sus ofrendas."
+],
+[
+"¿Qué diosa protegía con sus alas a los muertos?",
+"Isis",
+[
+"Sejmet",
+"Tueris",
+"Serket"
+],
+"También fue quien reunió el cuerpo de Osiris."
+],
+[
+"¿Cómo se llamaba el pueblo de los artesanos de las tumbas?",
+"Deir el-Medina",
+[
+"Alejandría",
+"Menfis",
+"Abu Simbel"
+],
+"Dejaron miles de notas: cuentas, quejas y hasta excusas para faltar al trabajo."
+]
+]
+},
+"jeroglificos":{
+"tipo":"intruso",
+"preguntas":[
+[
+"¿Cuál no es una escritura egipcia?",
+"Cuneiforme",
+[
+"Jeroglífica",
+"Hierática",
+"Demótica"
+],
+"La cuneiforme es de Mesopotamia: se marcaba en barro."
+],
+[
+"¿Cuál no está en la piedra Rosetta?",
+"Latín",
+[
+"Jeroglífico",
+"Demótico",
+"Griego"
+],
+"El mismo texto en tres escrituras: así se pudo descifrar."
+],
+[
+"¿Qué no usaba un escriba?",
+"Imprenta",
+[
+"Papiro",
+"Paleta de tinta",
+"Pincel de junco"
+],
+"Faltaban unos 3.000 años para la imprenta europea."
+],
+[
+"¿Quién no es un dios egipcio?",
+"Zeus",
+[
+"Ra",
+"Isis",
+"Osiris"
+],
+"Zeus manda en el Olimpo, en Grecia."
+],
+[
+"¿Quién no fue faraón?",
+"Julio César",
+[
+"Keops",
+"Ramsés II",
+"Tutankamón"
+],
+"César fue romano… aunque visitó a Cleopatra."
+],
+[
+"¿Qué monumento no es egipcio?",
+"Partenón",
+[
+"Karnak",
+"Abu Simbel",
+"La Esfinge"
+],
+"El Partenón está en Atenas."
+],
+[
+"¿Qué animal no era sagrado en Egipto?",
+"Canguro",
+[
+"Gato",
+"Ibis",
+"Cocodrilo"
+],
+"Los canguros viven en Australia y Nueva Guinea."
+],
+[
+"¿Qué ciudad no es de Egipto?",
+"Babilonia",
+[
+"Menfis",
+"Tebas",
+"Alejandría"
+],
+"Babilonia estaba en Mesopotamia, el Irak de hoy."
+],
+[
+"¿Qué no podían cultivar?",
+"Patatas",
+[
+"Trigo",
+"Cebada",
+"Lino"
+],
+"Las patatas son de América: llegaron miles de años después."
+],
+[
+"¿Quién no reinó en Egipto?",
+"Juana de Arco",
+[
+"Hatshepsut",
+"Nefertiti",
+"Cleopatra"
+],
+"Juana de Arco fue una heroína de la Francia medieval."
+],
+[
+"¿Qué no es un amuleto egipcio?",
+"Herradura",
+[
+"Anj",
+"Ojo de Horus",
+"Escarabajo"
+],
+"La herradura de la suerte es una costumbre europea."
+],
+[
+"¿Quién no tenía nada que ver con los jeroglíficos?",
+"Cristóbal Colón",
+[
+"Champollion",
+"Los escribas",
+"Los sacerdotes"
+],
+"Champollion los descifró en 1822."
+],
+[
+"¿Cuál no se usaba para escribir en Egipto?",
+"Papel de arroz",
+[
+"Papiro",
+"Trozos de cerámica",
+"Paredes de piedra"
+],
+"Los trozos de cerámica, llamados óstracos, eran su papel de sucio."
+],
+[
+"¿Cuál de estos dioses no tiene cabeza de ave?",
+"Anubis",
+[
+"Horus",
+"Thot",
+"Ra"
+],
+"Anubis la tiene de chacal."
+],
+[
+"¿Cuál no es una corona egipcia?",
+"La de laurel",
+[
+"La blanca",
+"La roja",
+"La doble"
+],
+"La de laurel es de griegos y romanos."
+],
+[
+"¿Qué animal no aparece en los jeroglíficos?",
+"El canguro",
+[
+"El búho",
+"La víbora",
+"El león"
+],
+"Los canguros viven en Australia: nadie en Egipto los conocía."
+],
+[
+"¿Quién no es de la familia de Osiris?",
+"Zeus",
+[
+"Isis",
+"Horus",
+"Set"
+],
+"Zeus es griego."
+],
+[
+"¿Cuál no es una reina de Egipto?",
+"Boudica",
+[
+"Nefertari",
+"Hatshepsut",
+"Cleopatra"
+],
+"Boudica luchó contra los romanos en Britania."
+],
+[
+"¿Qué no se guardaba en un vaso canopo?",
+"El corazón",
+[
+"El hígado",
+"Los pulmones",
+"El estómago"
+],
+"El corazón se quedaba dentro: hacía falta para el juicio."
+],
+[
+"¿Cuál no es un templo egipcio?",
+"El Partenón",
+[
+"Luxor",
+"Karnak",
+"Edfu"
+],
+"El Partenón está en Atenas."
+],
+[
+"¿Cuál no es un símbolo de poder del faraón?",
+"El tridente",
+[
+"El cayado",
+"El flagelo",
+"La cobra"
+],
+"El tridente es de Poseidón."
+],
+[
+"¿Qué no comían los egipcios?",
+"Tomates",
+[
+"Cebollas",
+"Lentejas",
+"Dátiles"
+],
+"El tomate vino de América."
+],
+[
+"¿Qué no bebían los egipcios?",
+"Café",
+[
+"Cerveza",
+"Vino",
+"Leche"
+],
+"El café tardó miles de años en llegar."
+],
+[
+"¿Cuál no es una pirámide egipcia?",
+"La de Kukulcán",
+[
+"La de Zoser",
+"La roja",
+"La de Micerino"
+],
+"Es maya y está en Chichén Itzá, México."
+],
+[
+"¿Qué oficio no existía en el Antiguo Egipto?",
+"Impresor",
+[
+"Escriba",
+"Panadero",
+"Barquero"
+],
+"La imprenta es muchísimo más moderna."
+],
+[
+"¿Quién no descubrió nada en Egipto?",
+"Cristóbal Colón",
+[
+"Howard Carter",
+"Champollion",
+"Belzoni"
+],
+"Colón nunca trabajó allí."
+],
+[
+"¿Qué material no usaban?",
+"Plástico",
+[
+"Cobre",
+"Lino",
+"Fayenza"
+],
+"La fayenza es esa cerámica azul turquesa tan suya."
+],
+[
+"¿Cuál no es una estación egipcia?",
+"Otoño",
+[
+"Inundación",
+"Siembra",
+"Cosecha"
+],
+"Solo tenían tres, y mandaba el río."
+],
+[
+"¿Qué país no toca Egipto?",
+"Grecia",
+[
+"Libia",
+"Sudán",
+"Israel"
+],
+"Entre Egipto y Grecia está el Mediterráneo."
+],
+[
+"¿Qué mar no baña Egipto?",
+"El mar Negro",
+[
+"El Mediterráneo",
+"El mar Rojo",
+"El golfo de Suez"
+],
+"Egipto tiene costa al norte y al este."
+],
+[
+"¿Cuál no es un dios con forma de animal?",
+"Atón",
+[
+"Sobek",
+"Bastet",
+"Jepri"
+],
+"Atón era el disco del Sol, con rayos acabados en manos."
+],
+[
+"¿Qué juguete no tenía un niño egipcio?",
+"Una cometa de plástico",
+[
+"Una pelota de trapo",
+"Una muñeca",
+"Una peonza"
+],
+"Se han encontrado juguetes en muchas casas y tumbas."
+],
+[
+"¿Qué no hay en la Esfinge?",
+"Cola de serpiente",
+[
+"Cuerpo de león",
+"Cabeza humana",
+"Nemes"
+],
+"Quien tiene cola de serpiente es la quimera griega."
+],
+[
+"¿Qué arma no usaban?",
+"Ballesta",
+[
+"Arco",
+"Lanza",
+"Maza"
+],
+"La ballesta llegó a esta zona mucho después."
+],
+[
+"¿Qué instrumento no tocaban?",
+"El piano",
+[
+"El arpa",
+"El sistro",
+"La flauta"
+],
+"El piano tiene unos 300 años."
+],
+[
+"¿Quién no fue pareja de Cleopatra?",
+"Alejandro Magno",
+[
+"Julio César",
+"Marco Antonio",
+"Tolomeo XIII"
+],
+"Alejandro murió casi 300 años antes."
+],
+[
+"¿Cuál no es una letra ni un signo egipcio?",
+"La arroba",
+[
+"El ojo",
+"La ola",
+"La pluma"
+],
+"La ola sonaba «n» y la pluma, «i»."
+],
+[
+"¿Qué mueble no tenían?",
+"El sofá cama",
+[
+"El taburete",
+"La cama",
+"El cofre"
+],
+"Dormían con un reposacabezas en vez de almohada."
+],
+[
+"¿Qué no era sagrado para ellos?",
+"El tenedor",
+[
+"El escarabajo",
+"El ibis",
+"El loto"
+],
+"Comían con las manos."
+],
+[
+"¿Qué no se importaba de fuera?",
+"Barro del Nilo",
+[
+"Madera de cedro",
+"Incienso",
+"Lapislázuli"
+],
+"El barro les sobraba. El cedro venía del Líbano."
+]
+]
+},
+"aldea":{
+"tipo":"masmenos",
+"preguntas":[
+[
+"¿Cuántos días tenía una semana egipcia?",
+"7",
+true,
+"10",
+"Semanas de diez días. ¡El lunes tardaba más en volver!"
+],
+[
+"¿Cuántos días tenía cada mes?",
+"31",
+false,
+"30",
+"Doce meses de 30 días y cinco días de fiesta al final."
+],
+[
+"¿Cuántos años duró el antiguo Egipto?",
+"1.000",
+true,
+"Unos 3.000",
+"Cleopatra vivió más cerca de la llegada a la Luna que de la Gran Pirámide."
+],
+[
+"¿Cuántos bloques tiene la Gran Pirámide?",
+"1 millón",
+true,
+"Unos 2,3 millones",
+"Colocaban uno cada pocos minutos durante unos 20 años."
+],
+[
+"¿Cuánto mide la Esfinge de largo?",
+"50 m",
+true,
+"73 m",
+"Casi como un campo de fútbol a lo ancho… y de una sola roca."
+],
+[
+"¿Qué altura tenía la Gran Pirámide?",
+"200 m",
+false,
+"146 m",
+"Hoy mide unos 138 m: ha perdido la punta y la cubierta."
+],
+[
+"¿Cuántos años reinó Ramsés II?",
+"40",
+true,
+"66",
+"Vivió unos 90 años y tuvo cerca de cien hijos."
+],
+[
+"¿A qué edad murió Tutankamón?",
+"25",
+false,
+"Unos 18",
+"Subió al trono con ocho o nueve años."
+],
+[
+"¿Cuántos kilómetros mide el Nilo?",
+"5.000",
+true,
+"Unos 6.650",
+"Compite con el Amazonas por ser el más largo del mundo."
+],
+[
+"¿Cuántos jeroglíficos se usaban normalmente?",
+"100",
+true,
+"Unos 700",
+"Un escriba tardaba años en aprenderlos."
+],
+[
+"¿Cuántas pirámides se conocen en Egipto?",
+"50",
+true,
+"Más de 100",
+"Guiza tiene las famosas, pero hay muchas más."
+],
+[
+"¿Cuánto miden los colosos de Abu Simbel?",
+"10 m",
+true,
+"Unos 20 m",
+"Como un edificio de seis pisos… ¡sentados!"
+],
+[
+"¿Cuánto pesa la piedra Rosetta?",
+"2.000 kg",
+false,
+"Unos 760 kg",
+"Está en el Museo Británico, en Londres."
+],
+[
+"¿Cuántas letras tiene el alfabeto egipcio de sonidos sueltos?",
+"50",
+false,
+"Unas 24",
+"Además había cientos de signos para sílabas e ideas."
+],
+[
+"¿Cuántos años tiene la Esfinge, más o menos?",
+"2.000",
+true,
+"4.500",
+"Cuando nació Cleopatra ya era viejísima."
+],
+[
+"¿Cuántos metros mide el barco de Keops?",
+"20",
+true,
+"Unos 43",
+"Casi como media piscina olímpica."
+],
+[
+"¿Cuántos kilos pesa la máscara de Tutankamón?",
+"30",
+false,
+"Unos 10",
+"Es de oro macizo con piedras de colores."
+],
+[
+"¿Cuántas columnas tiene la gran sala de Karnak?",
+"60",
+true,
+"134",
+"Las del centro son tan gordas que hacen falta varias personas para abrazarlas."
+],
+[
+"¿Cuántos metros mide el obelisco sin acabar de Asuán?",
+"20",
+true,
+"Unos 42",
+"Se agrietó mientras lo tallaban y allí se quedó."
+],
+[
+"¿Cuántos años duró, más o menos, construir la Gran Pirámide?",
+"100",
+false,
+"Unos 20",
+"Eso contaba Heródoto, y los estudios de hoy le dan bastante la razón."
+],
+[
+"¿Cuántos objetos había en la tumba de Tutankamón?",
+"1.000",
+true,
+"Más de 5.000",
+"Tardaron unos diez años en sacarlos y anotarlos."
+],
+[
+"¿Cuántos kilómetros cuadrados ocupa Egipto?",
+"500.000",
+true,
+"1 millón",
+"Casi todo es desierto."
+],
+[
+"¿Cuántos escalones grandes tiene la pirámide de Zoser?",
+"4",
+true,
+"6",
+"Es la primera gran construcción de piedra del mundo."
+],
+[
+"¿Cuántas habitaciones tenía una casa normal de Deir el-Medina?",
+"10",
+false,
+"Unas 4",
+"Una detrás de otra, con la cocina al fondo."
+],
+[
+"¿Cuántos bloques del templo de Abu Simbel cortaron para moverlo?",
+"300",
+true,
+"Más de 1.000",
+"Algunos pesaban 30 toneladas."
+],
+[
+"¿Cuántos metros subieron el templo de Abu Simbel?",
+"20",
+true,
+"Unos 65",
+"Así lo salvaron de quedar bajo el lago."
+],
+[
+"¿Cuántos años reinó Tutankamón?",
+"20",
+false,
+"Unos 9 o 10",
+"Reinó poco, pero su tumba lo hizo eterno."
+],
+[
+"¿Cuántos hijos se calcula que tuvo Ramsés II?",
+"30",
+true,
+"Unos 100",
+"Hizo una tumba gigante solo para ellos."
+],
+[
+"¿En qué año se descifraron los jeroglíficos?",
+"1750",
+true,
+"1822",
+"Lo consiguió el francés Champollion."
+],
+[
+"¿En qué año encontraron la tumba de Tutankamón?",
+"1950",
+false,
+"1922",
+"Howard Carter llevaba años buscándola."
+],
+[
+"¿Cuántos metros mide la pirámide de Micerino?",
+"100",
+false,
+"Unos 65",
+"Es la pequeña de las tres de Guiza."
+],
+[
+"¿Cuántos países comparten la cuenca del Nilo?",
+"5",
+true,
+"11",
+"Desde Tanzania hasta Egipto."
+],
+[
+"¿Cuántos grados se alcanzan en verano en Asuán?",
+"30",
+true,
+"Más de 40",
+"Es una de las ciudades más secas del mundo."
+],
+[
+"¿Cuántos años vivió Ramsés II, más o menos?",
+"50",
+true,
+"Unos 90",
+"Muchos egipcios nacieron y murieron con el mismo faraón."
+],
+[
+"¿Cuántos meses tenía cada estación egipcia?",
+"6",
+false,
+"4",
+"Tres estaciones de cuatro meses."
+],
+[
+"¿Cuántas veces cabe España en Egipto?",
+"5",
+false,
+"Unas 2",
+"Egipto es el doble de grande."
+],
+[
+"¿Cuántas personas tiraban para mover una estatua gigante?",
+"50",
+true,
+"Más de 150",
+"Hay una pintura con 172 hombres y un trineo."
+],
+[
+"¿Cuántos kilómetros hay de Asuán a El Cairo, en línea recta?",
+"200",
+true,
+"Unos 700",
+"Por el río, un viaje de varios días."
+],
+[
+"¿Cuántos años separan a Cleopatra de la Gran Pirámide?",
+"500",
+true,
+"Unos 2.500",
+"Cleopatra vivió más cerca de nosotros que de Keops."
+],
+[
+"¿Cuántos siglos estuvo en pie el Faro de Alejandría, más o menos?",
+"5",
+true,
+"Unos 15",
+"Lo tiraron varios terremotos."
+]
+]
+},
+"zoser":{
+"tipo":"ordena",
+"preguntas":[
+[
+"De más antiguo a más nuevo",
+[
+"Pirámide de Zoser",
+"Gran Pirámide",
+"Tumba de Tutankamón",
+"Faro de Alejandría"
+],
+"Entre la primera y el faro pasaron más de 2.300 años."
+],
+[
+"¿Quién reinó antes?",
+[
+"Narmer",
+"Keops",
+"Ramsés II",
+"Cleopatra"
+],
+"Narmer unió Egipto hacia el 3100 a. C.; Cleopatra murió en el 30 a. C."
+],
+[
+"De más bajo a más alto",
+[
+"La Esfinge",
+"Pirámide de Micerino",
+"Pirámide de Kefrén",
+"Gran Pirámide"
+],
+"20 m, 65 m, 143 m y 146 m cuando estaban nuevas."
+],
+[
+"Cómo se hacía una momia",
+[
+"Lavar el cuerpo",
+"Sacar los órganos",
+"Secar con natrón",
+"Envolver en vendas"
+],
+"Y entre venda y venda, amuletos."
+],
+[
+"Bajando por el Nilo, de sur a norte",
+[
+"Abu Simbel",
+"Karnak",
+"Saqqara",
+"Alejandría"
+],
+"Es justo el viaje que estás haciendo en el mapa."
+],
+[
+"El año del campesino",
+[
+"El río crece",
+"El agua baja y deja barro",
+"Se siembra",
+"Se cosecha"
+],
+"Durante la crecida muchos trabajaban en las obras del faraón."
+],
+[
+"Las épocas de Egipto",
+[
+"Imperio Antiguo",
+"Imperio Medio",
+"Imperio Nuevo",
+"Los Ptolomeos"
+],
+"Los Ptolomeos eran griegos: la última fue Cleopatra."
+],
+[
+"De más pequeño a más grande",
+[
+"Escarabajo",
+"Gato",
+"Camello",
+"Hipopótamo"
+],
+"Un hipopótamo adulto pesa como un coche grande."
+],
+[
+"De menos a más altura",
+[
+"La Esfinge",
+"Un obelisco de Luxor",
+"La pirámide de Micerino",
+"La pirámide de Keops"
+],
+"La Esfinge mide 20 metros de alto; Keops, 146 cuando era nueva."
+],
+[
+"Quién llegó antes al poder en Egipto",
+[
+"Narmer",
+"Los persas",
+"Alejandro Magno",
+"Los romanos"
+],
+"Entre Narmer y Roma pasaron unos tres mil años."
+],
+[
+"Cuatro pirámides, de vieja a nueva",
+[
+"Zoser",
+"Keops",
+"Kefrén",
+"Micerino"
+],
+"Kefrén fue hijo de Keops, y Micerino, su nieto."
+],
+[
+"Cómo se hacía el papiro",
+[
+"Cortar los tallos",
+"Hacer tiras",
+"Prensarlas",
+"Secar y pulir"
+],
+"No hacía falta pegamento: la propia savia unía las tiras."
+],
+[
+"Cómo se hacía el pan",
+[
+"Segar el trigo",
+"Moler el grano",
+"Amasar",
+"Hornear"
+],
+"Se colaba tanta arena que les gastaba los dientes."
+],
+[
+"De quien menos mandaba a quien más",
+[
+"Campesino",
+"Escriba",
+"Visir",
+"Faraón"
+],
+"El visir era como un primer ministro."
+],
+[
+"De norte a sur",
+[
+"Alejandría",
+"El Cairo",
+"Luxor",
+"Abu Simbel"
+],
+"El río hace el camino contrario."
+],
+[
+"El día del dios Ra",
+[
+"Amanecer",
+"Mediodía",
+"Atardecer",
+"Viaje por el más allá"
+],
+"De noche luchaba contra la serpiente Apofis."
+],
+[
+"De menos a más años reinando",
+[
+"Tutankamón",
+"Akenatón",
+"Tutmosis III",
+"Ramsés II"
+],
+"Unos 9, 17, 54 y 66 años."
+],
+[
+"Inventos, de más antiguo a más nuevo",
+[
+"Jeroglíficos",
+"Pirámides",
+"Monedas",
+"Imprenta"
+],
+"Las monedas llegaron a Egipto muy tarde: antes pagaban con grano."
+],
+[
+"Las aventuras de la piedra Rosetta",
+[
+"Se escribe el texto",
+"Acaba en un muro",
+"La encuentra un soldado",
+"Champollion la descifra"
+],
+"Estuvo siglos metida en una pared."
+],
+[
+"De más cerca a más lejos del Nilo",
+[
+"La barca",
+"El campo de trigo",
+"La aldea",
+"El desierto"
+],
+"Las casas se hacían donde no llegaba la crecida."
+],
+[
+"Cómo se levantaba un obelisco",
+[
+"Tallarlo en la cantera",
+"Subirlo a un barco",
+"Arrastrarlo al templo",
+"Ponerlo de pie"
+],
+"Se tallaba de una sola pieza."
+],
+[
+"De más ligero a más pesado",
+[
+"Una pluma",
+"Un gato",
+"La piedra Rosetta",
+"Un bloque de Keops"
+],
+"La piedra Rosetta pesa unos 760 kilos."
+],
+[
+"La historia de Osiris",
+[
+"Reina en Egipto",
+"Set lo mata",
+"Isis lo recompone",
+"Reina en el más allá"
+],
+"Por eso era el dios de volver a la vida."
+],
+[
+"La vida de Cleopatra",
+[
+"Nace en Alejandría",
+"Conoce a Julio César",
+"Se une a Marco Antonio",
+"Egipto pasa a Roma"
+],
+"Fue la última reina de los Ptolomeos."
+],
+[
+"De más viejo a más joven",
+[
+"La Esfinge",
+"Abu Simbel",
+"El Faro de Alejandría",
+"La presa de Asuán"
+],
+"De la Esfinge a la presa van unos 4.500 años."
+],
+[
+"Cómo se hacía una estatua",
+[
+"Marcar la piedra",
+"Golpear con piedra dura",
+"Pulir con arena",
+"Pintar"
+],
+"Casi todas estaban pintadas de colores vivos."
+],
+[
+"De más pequeño a más grande",
+[
+"Una aldea",
+"Una ciudad",
+"Una provincia",
+"El país"
+],
+"Las provincias se llamaban nomos y había 42."
+],
+[
+"El Nilo, de principio a fin",
+[
+"Lago Victoria",
+"Jartum",
+"Asuán",
+"El delta"
+],
+"Más de seis mil kilómetros de viaje."
+],
+[
+"El juicio del corazón",
+[
+"Entra en la sala",
+"Se pesa el corazón",
+"Thot lo apunta",
+"Osiris decide"
+],
+"Si pesaba más que la pluma, se lo comía Ammit."
+],
+[
+"Una crecida perfecta",
+[
+"Llueve en Etiopía",
+"Sube el río",
+"Se cubren los campos",
+"Queda el barro negro"
+],
+"Y entonces, a sembrar."
+]
+]
+},
+"guiza":{
+"tipo":"trivial",
+"preguntas":[
+[
+"¿Para qué faraón se hizo la pirámide más grande?",
+"Keops",
+[
+"Ramsés II",
+"Tutankamón",
+"Zoser"
+],
+"Su nombre egipcio era Jufu."
+],
+[
+"¿Para qué servían las pirámides?",
+"Eran tumbas",
+[
+"Eran graneros",
+"Eran palacios",
+"Eran relojes de sol"
+],
+"La casa eterna del faraón, con todo lo que iba a necesitar."
+],
+[
+"¿Qué maravilla del mundo antiguo sigue en pie?",
+"La Gran Pirámide",
+[
+"El Coloso de Rodas",
+"El Faro de Alejandría",
+"Los Jardines de Babilonia"
+],
+"Es la más antigua de las siete y la única que queda."
+],
+[
+"¿Quién construyó las pirámides?",
+"Trabajadores egipcios",
+[
+"Extraterrestres",
+"Soldados romanos",
+"Los griegos"
+],
+"Se ha encontrado su pueblo, con panaderías y hasta médicos."
+],
+[
+"¿De qué piedra están hechas sobre todo?",
+"Caliza",
+[
+"Mármol",
+"Pizarra",
+"Lava"
+],
+"El granito, más duro, se guardaba para las cámaras de dentro."
+],
+[
+"¿Hacia dónde miran sus cuatro caras?",
+"Norte, sur, este y oeste",
+[
+"Todas al Nilo",
+"A la Luna",
+"A Alejandría"
+],
+"Con un error pequeñísimo. Se guiaban por las estrellas."
+],
+[
+"¿Qué apareció enterrado junto a la Gran Pirámide?",
+"Un barco entero",
+[
+"Un dragón",
+"Una biblioteca",
+"Un teatro"
+],
+"Desmontado en más de 1.200 piezas. Mide unos 43 metros."
+],
+[
+"¿Cuántas pirámides grandes hay en Guiza?",
+"Tres",
+[
+"Una",
+"Siete",
+"Doce"
+],
+"Keops, Kefrén y Micerino: abuelo, padre e hijo."
+],
+[
+"¿Qué gran ciudad está hoy al lado?",
+"El Cairo",
+[
+"Luxor",
+"Trípoli",
+"Bagdad"
+],
+"Los últimos edificios llegan casi hasta la Esfinge."
+],
+[
+"¿Cómo se llama la punta de una pirámide?",
+"Piramidión",
+[
+"Faraonio",
+"Capitel",
+"Obelisco"
+],
+"A veces iba cubierta de metal brillante para reflejar el Sol."
+],
+[
+"¿Cuánto tiempo fue la Gran Pirámide lo más alto del mundo?",
+"Más de 3.800 años",
+[
+"Unos 100 años",
+"Unos 500 años",
+"Nunca lo fue"
+],
+"La superó la torre de la catedral de Lincoln, en Inglaterra."
+],
+[
+"¿De quién era hijo Kefrén?",
+"De Keops",
+[
+"De Zoser",
+"De Ramsés II",
+"De Narmer"
+],
+"Su pirámide parece más alta porque está en un terreno más elevado."
+],
+[
+"¿Cuál es la más pequeña de las tres grandes?",
+"La de Micerino",
+[
+"La de Keops",
+"La de Kefrén",
+"La de Zoser"
+],
+"Mide unos 65 metros, menos de la mitad que la de Keops."
+],
+[
+"¿Qué cubría las pirámides cuando eran nuevas?",
+"Piedra blanca y pulida",
+[
+"Oro macizo",
+"Pintura roja",
+"Azulejos azules"
+],
+"Brillaban al sol. A la de Kefrén aún le queda un trozo arriba."
+],
+[
+"¿Cómo está construida la Gran Pirámide?",
+"Casi toda de bloques macizos",
+[
+"Hueca como un palacio",
+"De ladrillo",
+"De arena prensada"
+],
+"Dentro solo hay unos pocos pasillos y cámaras."
+],
+[
+"¿Quién diseñó la primera pirámide?",
+"Imhotep",
+[
+"Keops",
+"Champollion",
+"Tutmosis III"
+],
+"Fue arquitecto, médico y sacerdote. Lo acabaron adorando como a un dios."
+],
+[
+"¿Quién era el padre de Keops?",
+"Snefru",
+[
+"Zoser",
+"Ramsés I",
+"Akenatón"
+],
+"Mandó hacer tres grandes pirámides antes de que su hijo hiciera la suya."
+],
+[
+"¿Qué le pasa a la pirámide acodada?",
+"Cambia de inclinación a mitad",
+[
+"Está al revés",
+"Es redonda",
+"Está bajo el agua"
+],
+"Quizá empezaba a agrietarse y corrigieron el ángulo sobre la marcha."
+],
+[
+"¿Con qué movían los bloques por la arena?",
+"Con trineos",
+[
+"Con camiones de madera",
+"Con elefantes",
+"Con globos"
+],
+"Mojaban la arena de delante para que resbalaran mejor."
+],
+[
+"¿Cuánto pesa de media un bloque de la Gran Pirámide?",
+"Unas 2,5 toneladas",
+[
+"Unos 25 kilos",
+"200 toneladas",
+"Lo que un gato"
+],
+"Más o menos como un hipopótamo grande."
+],
+[
+"¿Qué construyó Zoser en Saqqara?",
+"Una pirámide escalonada",
+[
+"Un faro",
+"Un obelisco",
+"Un puente"
+],
+"Son seis terrazas, una encima de otra."
+],
+[
+"¿Dónde dormían los trabajadores de las pirámides?",
+"En un pueblo al lado",
+[
+"En barcos",
+"Dentro de la pirámide",
+"En cuevas del Sinaí"
+],
+"Los arqueólogos han encontrado sus casas, panaderías y cementerios."
+],
+[
+"¿Qué hay en la cámara del rey de la Gran Pirámide?",
+"Un sarcófago vacío",
+[
+"Un tesoro",
+"La momia de Keops",
+"Un trono de oro"
+],
+"La saquearon hace miles de años."
+],
+[
+"¿Cuántos lados tiene la base de una pirámide egipcia?",
+"Cuatro",
+[
+"Tres",
+"Cinco",
+"Seis"
+],
+"Y casi perfectos: en la de Keops apenas se llevan unos centímetros."
+],
+[
+"¿En qué orilla del Nilo están las pirámides de Guiza?",
+"En la oeste",
+[
+"En la este",
+"En una isla",
+"En las dos"
+],
+"Por donde se pone el Sol: el lado de los muertos."
+],
+[
+"¿Qué edificio superó por fin en altura a la Gran Pirámide?",
+"Una catedral",
+[
+"La torre Eiffel",
+"El Coliseo",
+"El Big Ben"
+],
+"La de Lincoln, en Inglaterra, hacia el año 1300."
+],
+[
+"¿De dónde venía el granito rosa de las cámaras?",
+"De Asuán",
+[
+"De Grecia",
+"De Alejandría",
+"De Roma"
+],
+"Está a unos 800 kilómetros. Viajó por el Nilo."
+],
+[
+"¿Cuándo trabajaban muchos campesinos en las pirámides?",
+"Durante la crecida",
+[
+"En la cosecha",
+"Solo de noche",
+"Nunca"
+],
+"Con los campos inundados había menos trabajo en casa."
+],
+[
+"¿Quién fue la «reina» que gobernó como faraón y llevaba barba postiza?",
+"Hatshepsut",
+[
+"Nefertiti",
+"Isis",
+"Berenice"
+],
+"La barba era un símbolo del cargo, como la corona."
+],
+[
+"¿Cómo se llamaba la corona doble?",
+"Pschent",
+[
+"Nemes",
+"Uraeus",
+"Anj"
+],
+"Juntaba la blanca del Alto Egipto y la roja del Bajo."
+],
+[
+"¿Quién unificó Egipto por primera vez?",
+"Narmer",
+[
+"Ramsés II",
+"Alejandro Magno",
+"Tolomeo"
+],
+"Hace unos 5.100 años. Se le ve en una famosa paleta de piedra."
+],
+[
+"¿Qué faraón cambió a todos los dioses por uno solo?",
+"Akenatón",
+[
+"Keops",
+"Seti I",
+"Zoser"
+],
+"Adoraba a Atón, el disco del Sol."
+],
+[
+"¿Cómo se llama el pañuelo a rayas del faraón?",
+"Nemes",
+[
+"Turbante",
+"Pschent",
+"Toga"
+],
+"Es el de la máscara de Tutankamón y el de la Esfinge."
+],
+[
+"¿Quién conquistó Egipto y fundó Alejandría?",
+"Alejandro Magno",
+[
+"Julio César",
+"Napoleón",
+"Jerjes"
+],
+"Llegó en el año 332 antes de Cristo."
+],
+[
+"¿Qué llevaba el faraón en la frente?",
+"Una cobra",
+[
+"Un águila romana",
+"Una estrella",
+"Un sol de plata"
+],
+"El uraeus: escupía fuego a sus enemigos, o eso decían."
+],
+[
+"¿Cuántas dinastías de faraones se cuentan?",
+"Unas 30",
+[
+"3",
+"12",
+"100"
+],
+"Las ordenó un sacerdote llamado Manetón."
+],
+[
+"¿Qué significaba al principio la palabra «faraón»?",
+"Casa grande",
+[
+"Hijo del Nilo",
+"Hombre de oro",
+"León"
+],
+"Se refería al palacio, y acabó siendo el nombre del rey."
+],
+[
+"¿Quién fue el padre de Tutankamón, casi seguro?",
+"Akenatón",
+[
+"Ramsés II",
+"Keops",
+"Tutmosis III"
+],
+"Las pruebas de ADN apuntan a él."
+],
+[
+"¿Quién heredó el trono siendo un niño de unos nueve años?",
+"Tutankamón",
+[
+"Keops",
+"Narmer",
+"Ramsés II"
+],
+"Murió con unos 18 o 19."
+]
+]
+},
+"esfinge":{
+"tipo":"pistas",
+"preguntas":[
+[
+"Cleopatra",
+[
+"Nefertiti",
+"Isis",
+"Hatshepsut"
+],
+[
+"Hablaba muchos idiomas",
+"Fue amiga de Julio César",
+"Fue la última reina de Egipto"
+],
+"Los Ptolomeos hablaban griego; ella, además, aprendió egipcio."
+],
+[
+"Tutankamón",
+[
+"Ramsés II",
+"Keops",
+"Akenatón"
+],
+[
+"Subió al trono siendo un niño",
+"Murió muy joven",
+"Su máscara de oro es famosísima"
+],
+"Su tumba se encontró casi intacta en 1922."
+],
+[
+"Hatshepsut",
+[
+"Cleopatra",
+"Nefertiti",
+"Bastet"
+],
+[
+"Mandó un viaje al lejano país de Punt",
+"Se hacía retratar con barba postiza",
+"Fue mujer y faraón"
+],
+"Reinó unos veinte años de paz y grandes obras."
+],
+[
+"Ramsés II",
+[
+"Zoser",
+"Tutankamón",
+"Narmer"
+],
+[
+"Tuvo cerca de cien hijos",
+"Firmó la paz con los hititas",
+"Está sentado cuatro veces en Abu Simbel"
+],
+"Su tratado con los hititas es de los más antiguos que se conservan."
+],
+[
+"Imhotep",
+[
+"Keops",
+"Champollion",
+"Anubis"
+],
+[
+"No fue rey, pero lo adoraron como a un dios",
+"Era sabio y médico",
+"Diseñó la primera pirámide"
+],
+"Es uno de los primeros arquitectos con nombre de la historia."
+],
+[
+"Akenatón",
+[
+"Ramsés II",
+"Keops",
+"Osiris"
+],
+[
+"Fundó una capital nueva en el desierto",
+"Estuvo casado con Nefertiti",
+"Quiso que solo se adorara al Sol"
+],
+"Cuando murió, Egipto volvió a sus dioses de siempre."
+],
+[
+"Nefertiti",
+[
+"Cleopatra",
+"Isis",
+"Hathor"
+],
+[
+"Su nombre significa «la bella ha llegado»",
+"Fue la gran esposa de Akenatón",
+"Su busto de colores está en Berlín"
+],
+"El busto se encontró en 1912 en el taller de un escultor."
+],
+[
+"La piedra Rosetta",
+[
+"El Libro de los Muertos",
+"La Esfinge",
+"Un obelisco"
+],
+[
+"La encontraron soldados de Napoleón",
+"Está en Londres",
+"Tiene el mismo texto en tres escrituras"
+],
+"Gracias a ella se volvieron a leer los jeroglíficos."
+],
+[
+"El papiro",
+[
+"El lino",
+"La cerveza",
+"El natrón"
+],
+[
+"Crece en la orilla del río",
+"Servía para hacer sandalias y barcas",
+"En él escribían los escribas"
+],
+"De su nombre viene la palabra «papel»."
+],
+[
+"El Faro de Alejandría",
+[
+"La Gran Pirámide",
+"Karnak",
+"El Coliseo"
+],
+[
+"Se veía a decenas de kilómetros",
+"Lo derribaron los terremotos",
+"Guiaba a los barcos"
+],
+"Estaba en la isla de Faros: de ahí viene la palabra «faro»."
+],
+[
+"Anubis",
+[
+"Horus",
+"Sobek",
+"Thot"
+],
+[
+"Vigilaba los cementerios",
+"Acompañaba a los muertos",
+"Tiene cabeza de chacal"
+],
+"Los chacales rondaban las tumbas: mejor tenerlos de tu parte."
+],
+[
+"Keops",
+[
+"Zoser",
+"Ramsés II",
+"Tutankamón"
+],
+[
+"Su nombre egipcio era Jufu",
+"Solo queda una figurita suya, muy pequeña",
+"Mandó hacer la Gran Pirámide"
+],
+"Del dueño de la pirámide más grande solo se conserva una estatuilla de 7 centímetros."
+],
+[
+"Osiris",
+[
+"Ra",
+"Horus",
+"Set"
+],
+[
+"Se le pinta con la piel verde",
+"Su hermano lo mató",
+"Juzga a los muertos"
+],
+"Fue el primer rey de Egipto, según el mito."
+],
+[
+"Isis",
+[
+"Bastet",
+"Maat",
+"Cleopatra"
+],
+[
+"Dominaba la magia",
+"Protegía con sus alas",
+"Era la madre de Horus"
+],
+"Su culto llegó hasta Roma."
+],
+[
+"Horus",
+[
+"Thot",
+"Anubis",
+"Ra"
+],
+[
+"Perdió un ojo peleando con su tío",
+"Protegía al faraón",
+"Tenía cabeza de halcón"
+],
+"Su ojo se convirtió en un amuleto muy querido."
+],
+[
+"Sobek",
+[
+"Anubis",
+"Tueris",
+"Jepri"
+],
+[
+"Vivía en el agua",
+"Le criaban animales con joyas",
+"Tenía cabeza de cocodrilo"
+],
+"En su templo cuidaban cocodrilos de verdad."
+],
+[
+"Thot",
+[
+"Horus",
+"Osiris",
+"Sobek"
+],
+[
+"Inventó la escritura, decían",
+"Apuntaba el resultado del juicio",
+"Tenía cabeza de ibis"
+],
+"Era el dios de los escribas y de la Luna."
+],
+[
+"Bastet",
+[
+"Sejmet",
+"Isis",
+"Hathor"
+],
+[
+"Protegía la casa",
+"Su ciudad era Bubastis",
+"Era una diosa gata"
+],
+"Sus fiestas eran de las más alegres de Egipto."
+],
+[
+"Ra",
+[
+"Osiris",
+"Atón",
+"Hapi"
+],
+[
+"Viajaba en barca",
+"Cada noche luchaba con una serpiente",
+"Era el dios del Sol"
+],
+"Con Amón formó a Amón-Ra, el más poderoso."
+],
+[
+"La Esfinge",
+[
+"La Gran Pirámide",
+"Abu Simbel",
+"Un coloso"
+],
+[
+"Pasó siglos enterrada hasta el cuello",
+"Le falta la nariz",
+"Tiene cuerpo de león"
+],
+"La nariz ya no estaba cuando llegó Napoleón."
+],
+[
+"La Gran Pirámide",
+[
+"Karnak",
+"La Esfinge",
+"El Faro de Alejandría"
+],
+[
+"Tiene unos 2,3 millones de bloques",
+"Es la única maravilla antigua en pie",
+"Está en Guiza"
+],
+"Fue lo más alto del mundo durante unos 3.800 años."
+],
+[
+"Karnak",
+[
+"Abu Simbel",
+"Guiza",
+"Saqqara"
+],
+[
+"Se fue ampliando durante casi 2.000 años",
+"Tiene una sala con 134 columnas",
+"Era la casa de Amón"
+],
+"Está en Luxor, la antigua Tebas."
+],
+[
+"Abu Simbel",
+[
+"Karnak",
+"Luxor",
+"Edfu"
+],
+[
+"Está casi en Sudán",
+"Lo cambiaron de sitio en los años 60",
+"Tiene cuatro Ramsés gigantes"
+],
+"Dos veces al año el Sol entra hasta el fondo."
+],
+[
+"El Nilo",
+[
+"El mar Rojo",
+"El lago Victoria",
+"El Éufrates"
+],
+[
+"Los egipcios lo llamaban Iteru",
+"Marcaba el calendario",
+"Cruza Egipto de sur a norte"
+],
+"Iteru significa simplemente «el río»."
+],
+[
+"Un escriba",
+[
+"Un sacerdote",
+"Un soldado",
+"Un campesino"
+],
+[
+"Estudiaba desde niño",
+"No pagaba impuestos en trabajo",
+"Se ganaba la vida escribiendo"
+],
+"Muy poca gente sabía leer: era un puesto buenísimo."
+],
+[
+"Champollion",
+[
+"Howard Carter",
+"Napoleón",
+"Heródoto"
+],
+[
+"Hablaba muchísimos idiomas",
+"Era francés",
+"Descifró los jeroglíficos"
+],
+"Dicen que al conseguirlo gritó y se desmayó."
+],
+[
+"Howard Carter",
+[
+"Champollion",
+"Lord Carnarvon",
+"Belzoni"
+],
+[
+"Empezó dibujando tumbas",
+"Dijo que veía «cosas maravillosas»",
+"Encontró a Tutankamón"
+],
+"Fue lo primero que contestó al asomarse."
+],
+[
+"Narmer",
+[
+"Zoser",
+"Ramsés I",
+"Snefru"
+],
+[
+"Aparece en una paleta de piedra",
+"Vivió antes de las pirámides",
+"Unió el Alto y el Bajo Egipto"
+],
+"Con él empieza la historia de los faraones."
+],
+[
+"El natrón",
+[
+"El lino",
+"El incienso",
+"El oro"
+],
+[
+"Se recogía en lagos secos",
+"Servía para lavar",
+"Secaba las momias"
+],
+"Es una especie de sal natural."
+],
+[
+"Un sarcófago",
+[
+"Un vaso canopo",
+"Un obelisco",
+"Un trono"
+],
+[
+"Podía ir dentro de otro igual",
+"Llevaba ojos pintados",
+"Guardaba la momia"
+],
+"En griego significa «que come carne»."
+],
+[
+"Un obelisco",
+[
+"Una columna",
+"Una pirámide",
+"Un faro"
+],
+[
+"Se hacía de una sola piedra",
+"La punta podía llevar oro",
+"Hoy hay varios en Roma"
+],
+"Roma tiene más obeliscos egipcios en pie que Egipto."
+],
+[
+"Hathor",
+[
+"Bastet",
+"Maat",
+"Tueris"
+],
+[
+"Era la diosa de la música",
+"También cuidaba del amor",
+"Llevaba cuernos de vaca"
+],
+"Su templo de Dendera es de los mejor conservados."
+],
+[
+"Set",
+[
+"Osiris",
+"Anubis",
+"Thot"
+],
+[
+"Mandaba en las tormentas",
+"Vivía en el desierto",
+"Mató a su hermano Osiris"
+],
+"El animal de su cabeza no se parece a ninguno conocido."
+],
+[
+"Julio César",
+[
+"Marco Antonio",
+"Alejandro Magno",
+"Augusto"
+],
+[
+"No era egipcio",
+"Tuvo un hijo llamado Cesarión",
+"Fue pareja de Cleopatra"
+],
+"Cleopatra llegó hasta él escondida, según cuentan."
+],
+[
+"El loto",
+[
+"El papiro",
+"El trigo",
+"La palmera"
+],
+[
+"Se abre de día y se cierra de noche",
+"Olía de maravilla en las fiestas",
+"Es una flor del agua"
+],
+"Era el símbolo de volver a nacer."
+],
+[
+"El camello",
+[
+"El caballo",
+"El burro",
+"El buey"
+],
+[
+"Aquí tiene una sola joroba",
+"Los faraones de las pirámides no lo usaban",
+"Aguanta días sin beber"
+],
+"Se hizo común con los persas y los griegos."
+]
+]
+},
+"cleopatra":{
+"tipo":"final"
+}
 }
