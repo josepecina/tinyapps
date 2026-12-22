@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 /* Web Tiny Apps (28 nov, v2). Escala de espacios = la de las apps (GUIA-DISENO §0.3 y §0.15): bloque 16 · misma categoría 12 · padding 16 · bordes ≥ 16.
-   Se comprueba con _comun/qa/qa_espacios.py (13 idiomas × móvil pequeño, móvil, tablet, ordenador) → ESPACIOS_WEB_OK.
+   Se comprueba con _comun/qa/qa_espacios.py (20 idiomas × móvil pequeño, móvil, tablet, ordenador) → ESPACIOS_WEB_OK.
    App nueva = una línea más en APPS (abajo, en el script). Idioma nuevo = i18n.js. */
 :root{--hg:max(14px,calc(clamp(40px,11vw,60px) * .36));--ink:#22324F;--muted:#5A6785;--sh:0 14px 26px rgba(35,105,175,.18);--gap:16px;--same:12px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0}
@@ -119,6 +119,9 @@ footer{margin-top:0;text-align:center;color:var(--muted)}
 @keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
 @keyframes mq{0%,15%{transform:translateX(0)}85%,100%{transform:translateX(var(--mq))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+/* árabe: de derecha a izquierda; las insignias de las tiendas, siempre como las oficiales */
+[dir=rtl] .langmenu{right:auto;left:0}[dir=rtl] ol{padding:0 38px 16px 16px}.badge,.fit{direction:ltr}.langmenu button{text-align:start}[dir=rtl] summary{direction:ltr}[dir=rtl] .what{--whatt:16px}[dir=rtl] .next .what{--whatt:16px}[dir=rtl] .minis{margin-top:16px}[dir=rtl] .fit>span{unicode-bidi:plaintext}
+html[lang=hi] .badge .lb,html[lang=bn] .badge .lb,html[lang=pa] .badge .lb,html[lang=mr] .badge .lb,html[lang=ko] .badge .lb{transform:translateY(1px)}
 </style>
 </head>
 <body>
@@ -199,10 +202,11 @@ footer{margin-top:0;text-align:center;color:var(--muted)}
     return h+'</section>';
   }
   function render(c){
-    cur=c; var t=T[c]; document.documentElement.lang=c;
+    cur=c; var t=T[c]; document.documentElement.lang=c; document.documentElement.dir=c==='ar'?'rtl':'ltr';
     document.getElementById('langbtn').setAttribute('aria-label',t.name); document.getElementById('langflag').innerHTML=flag(c,27,18);
     document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t[e.getAttribute('data-t')]||T.en[e.getAttribute('data-t')];});
-    var sfx=c==='es'?['privacidad','terminos']:c==='en'?['privacy','terms']:['privacy-'+c,'terms-'+c];
+    var LC=['pt','fr','de','it','nl','pl','tr','id','ja','ru','zh'].indexOf(c)>=0; // idiomas con páginas legales propias (el hindi se añade en cuanto se suban los legales de la 9.0; al generar otro con gen_legales.py, igual)
+    var sfx=c==='es'?['privacidad','terminos']:c==='en'||!LC?['privacy','terms']:['privacy-'+c,'terms-'+c];
     document.getElementById('lpriv').href=LEGAL+sfx[0]+'.html'; document.getElementById('lterm').href=LEGAL+sfx[1]+'.html';
     document.getElementById('apps').innerHTML=APPS.map(function(a){return appCard(a,t);}).join('');
     document.getElementById('minis').innerHTML=NEXT.map(function(e){return '<div class="mini"><span class="q">'+e+'</span><svg class="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="3" fill="#8A98B2"/><path d="M8 10V8a4 4 0 0 1 8 0v2" fill="none" stroke="#8A98B2" stroke-width="2.4"/></svg></div>';}).join('');
