@@ -1,0 +1,112 @@
+{
+ "faraones": {
+  "nombre": "Faraones",
+  "ancho": 4,
+  "tono": "#FFC9A6",
+  "senda": "#FFCF66",
+  "roca": 1,
+  "niebla": "#F7C9A2",
+  "niveles": [
+   {
+    "id": "fa_narmer",
+    "nombre": "La paleta de Narmer",
+    "reino": "Faraones",
+    "juego": "Verdad o mito",
+    "x": 0.0,
+    "z": -3,
+    "foto": "f_paleta",
+    "texto": "Hace 5.100 años, un rey juntó dos países y se puso dos coronas a la vez. Empieza la historia."
+   },
+   {
+    "id": "fa_zoser",
+    "nombre": "El patio de Zoser",
+    "reino": "Faraones",
+    "juego": "Ordena",
+    "x": 1.8,
+    "z": -17,
+    "foto": "f_escalonada",
+    "texto": "El rey corría en su patio para demostrar que seguía en forma. Pon en orden sus días."
+   },
+   {
+    "id": "fa_keops",
+    "nombre": "La corte de Keops",
+    "reino": "Faraones",
+    "juego": "¿Más o menos?",
+    "x": -1.6,
+    "z": -32,
+    "foto": "f_piramide",
+    "texto": "Barcos bajo la arena, un sobrino curioso y la obra más grande del mundo."
+   },
+   {
+    "id": "fa_hatshepsut",
+    "nombre": "Las terrazas de Hatshepsut",
+    "reino": "Faraones",
+    "juego": "Trivial",
+    "x": 1.2,
+    "z": -48,
+    "foto": "f_hatshepsut",
+    "texto": "Fue reina, fue faraón y se puso barba postiza. ¿Qué sabes de ella?"
+   },
+   {
+    "id": "fa_akenaton",
+    "nombre": "La ciudad del Sol",
+    "reino": "Faraones",
+    "juego": "El intruso",
+    "x": -1.4,
+    "z": -64,
+    "foto": "f_amarna",
+    "texto": "Akenatón cambió a todos los dioses por uno. Aquí algo no encaja: encuéntralo."
+   },
+   {
+    "id": "fa_tut",
+    "nombre": "El trono de Tutankamón",
+    "reino": "Faraones",
+    "juego": "Verdad o mito",
+    "x": 1.6,
+    "z": -79,
+    "foto": "f_tesoro",
+    "texto": "Mandó con nueve años y durmió 3.200 escondido. Separa la verdad de la leyenda."
+   },
+   {
+    "id": "fa_ramses",
+    "nombre": "Ramsés y su carro",
+    "reino": "Faraones",
+    "juego": "Empareja",
+    "x": -1.2,
+    "z": -95,
+    "foto": "f_abusimbel",
+    "texto": "Un rey con cien hijos, mil estatuas y una batalla que contó a su manera."
+   },
+   {
+    "id": "fa_nubia",
+    "nombre": "Los reyes de Nubia",
+    "reino": "Faraones",
+    "juego": "Trivial",
+    "x": 1.4,
+    "z": -110,
+    "foto": "f_nubia",
+    "texto": "Vinieron del sur, amaban a sus caballos y volvieron a construir pirámides."
+   },
+   {
+    "id": "fa_alejandro",
+    "nombre": "La puerta de Alejandro",
+    "reino": "Faraones",
+    "juego": "Pistas",
+    "x": -1.0,
+    "z": -125,
+    "foto": "f_alejandro",
+    "texto": "Llegó un joven de Macedonia y empezó la última familia de faraones."
+   },
+   {
+    "id": "fa_trono",
+    "nombre": "El trono de Egipto",
+    "reino": "Faraones",
+    "juego": "Batalla final",
+    "x": 0.4,
+    "z": -141,
+    "foto": "f_tronorey",
+    "texto": "Tres mil años de reyes te miran. Demuestra que mereces la corona doble."
+   }
+  ]
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "nilo": [
+  {
+   "id": "rio",
+   "titulo": "El río que lo hizo todo",
+   "foto": "f_barca",
+   "color": "#2F8FD8",
+   "datos": [
+    {
+     "t": "El Nilo corre al revés de lo que parece: va de sur a norte, y acaba en el mar Mediterráneo.",
+     "a": "senala",
+     "f": "f_barca"
+    },
+    {
+     "t": "Cada verano se salía de su sitio y lo inundaba todo. ¡Y la gente se ponía contentísima! Dejaba un barro negro perfecto para sembrar.",
+     "a": "aplaude",
+     "f": "f_trigal"
+    },
+    {
+     "t": "A su país lo llamaban Kemet, «la tierra negra», por ese barro. El desierto era Deshret, «la tierra roja».",
+     "a": "explica",
+     "f": "f_oasis"
+    },
+    {
+     "t": "Para ir al norte se dejaban llevar por la corriente. Para volver al sur subían la vela, porque el viento sopla justo al contrario. ¡Una autopista de ida y vuelta!",
+     "a": "senala_d",
+     "f": "w_barca"
+    },
+    {
+     "t": "Tenían reglas gigantes de piedra, los nilómetros, para medir cuánto subía el agua. Si subía bien, ese año habría pan.",
+     "a": "arriba",
+     "f": "f_columna"
+    },
+    {
+     "t": "El año tenía tres estaciones, y la primera se llamaba «inundación». Las otras dos eran «siembra» y «cosecha».",
+     "a": "explica",
+     "f": "f_trigal"
+    },
+    {
+     "t": "Pescaban, se bañaban… y miraban muy bien antes de meter el pie. ¡Había cocodrilos e hipopótamos!",
+     "a": "asusta",
+     "f": "f_cocodrilo"
+    },
+    {
+     "t": "Hoy ya no se inunda: la gran presa de Asuán guarda el agua desde 1970.",
+     "a": "piensa",
+     "f": "f_barca"
+    }
+   ]
+  },
+  {
+   "id": "momias",
+   "titulo": "Cómo se hacía una momia",
+   "foto": "f_momia",
+   "color": "#7C93B8",
+   "datos": [
+    {
+     "t": "Hacer una momia tardaba unos 70 días. ¡Más de dos meses!",
+     "a": "sorprende",
+     "f": "f_momia"
+    },
+    {
+     "t": "Lo primero, sacar el cerebro… ¡por la nariz! Con un gancho largo. Y lo tiraban: pensaban que no servía para nada.",
+     "a": "asusta",
+     "f": "f_momia"
+    },
+    {
+     "t": "El corazón se quedaba dentro. Creían que con él se pensaba y se recordaba.",
+     "a": "senala",
+     "f": "f_pesaje"
+    },
+    {
+     "t": "El pulmón, el hígado, el estómago y el intestino iban a cuatro botes: los vasos canopos.",
+     "a": "explica",
+     "f": "f_canopos"
+    },
+    {
+     "t": "El truco para secarla era el natrón, una sal que se recogía en lagos secos. La cubrían entera durante unos 40 días.",
+     "a": "arriba",
+     "f": "f_jarra"
+    },
+    {
+     "t": "Luego, vendas y más vendas de lino. ¡Cientos de metros! Y entre una y otra, amuletos de la suerte.",
+     "a": "giro",
+     "f": "f_ankh"
+    },
+    {
+     "t": "Si la momia no pesaba bien, malo: su corazón se ponía en una balanza con una pluma. Si pesaba más, se lo comía Ammit, mitad cocodrilo, mitad león y mitad hipopótamo.",
+     "a": "sorprende",
+     "f": "f_pesaje"
+    },
+    {
+     "t": "También hacían momias de gatos, halcones, monos y hasta cocodrilos. ¡Miles y miles!",
+     "a": "rie",
+     "f": "f_gato"
+    }
+   ]
+  },
+  {
+   "id": "cleopatra",
+   "titulo": "Cleopatra, la última reina",
+   "foto": "f_faro",
+   "color": "#C2558F",
+   "datos": [
+    {
+     "t": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide.",
+     "a": "sorprende",
+     "f": "f_faraon"
+    },
+    {
+     "t": "Su familia era griega. Dicen que ella fue la primera de los suyos que se molestó en aprender egipcio.",
+     "a": "aplaude",
+     "f": "f_cartucho"
+    },
+    {
+     "t": "Hablaba un montón de lenguas y casi nunca necesitaba traductor.",
+     "a": "explica",
+     "f": "f_rollo"
+    },
+    {
+     "t": "Para ver a Julio César sin que la pillaran, cuentan que se coló en el palacio escondida en un saco de tela.",
+     "a": "guina",
+     "f": "f_palacio"
+    },
+    {
+     "t": "Tuvo un hijo con César. Lo llamaban Cesarión, que quiere decir «pequeño César».",
+     "a": "explica",
+     "f": "f_trono"
+    },
+    {
+     "t": "Era Cleopatra… ¡séptima! Antes que ella hubo otras seis en la familia.",
+     "a": "rie",
+     "f": "f_espejo"
+    },
+    {
+     "t": "Vivía en Alejandría, junto a una torre altísima con fuego arriba: el Faro, una de las siete maravillas.",
+     "a": "arriba",
+     "f": "f_faro"
+    },
+    {
+     "t": "Cuando murió, en el año 30 antes de Cristo, se acabaron los faraones. Egipto pasó a ser de Roma.",
+     "a": "triste",
+     "f": "f_coloso"
+    }
+   ]
+  },
+  {
+   "id": "tut",
+   "titulo": "Tutankamón, el niño rey",
+   "foto": "f_mascara",
+   "color": "#E2A62B",
+   "datos": [
+    {
+     "t": "Fue faraón con unos nueve años. ¡Imagínate mandar en un país antes de acabar el cole!",
+     "a": "sorprende",
+     "f": "f_mascara"
+    },
+    {
+     "t": "Murió con unos diecinueve. Fue un rey poco importante… hasta que encontraron su tumba.",
+     "a": "triste",
+     "f": "f_faraon"
+    },
+    {
+     "t": "La descubrió Howard Carter en 1922, tras años buscando. Un escalón bajo la arena dio la pista.",
+     "a": "senala",
+     "f": "f_valle"
+    },
+    {
+     "t": "Miró por un agujerito con una vela. «¿Ve algo?», le preguntaron. «Sí… cosas maravillosas».",
+     "a": "estrella",
+     "f": "f_valle"
+    },
+    {
+     "t": "Dentro había más de 5.000 objetos: camas, carros, juegos, ropa, ¡y hasta calzoncillos de lino!",
+     "a": "rie",
+     "f": "f_carro"
+    },
+    {
+     "t": "Su máscara es de oro macizo: pesa unos diez kilos.",
+     "a": "arriba",
+     "f": "f_mascara"
+    },
+    {
+     "t": "Tenía un puñal hecho con hierro caído del cielo: venía de un meteorito.",
+     "a": "sorprende",
+     "f": "f_trono"
+    },
+    {
+     "t": "Se llevó unos 130 bastones. Los médicos creen que cojeaba de un pie.",
+     "a": "piensa",
+     "f": "f_cayado"
+    }
+   ]
+  },
+  {
+   "id": "piramides",
+   "titulo": "Las pirámides sin mentiras",
+   "foto": "f_piramide",
+   "color": "#C98450",
+   "datos": [
+    {
+     "t": "No las hicieron esclavos con látigos ni extraterrestres. Fueron obreros egipcios que cobraban en pan y cerveza.",
+     "a": "enfada",
+     "f": "f_piramide"
+    },
+    {
+     "t": "La de Keops tiene unos 2,3 millones de bloques. Y muchos pesan como un coche… ¡o como dos!",
+     "a": "sorprende",
+     "f": "f_piramide"
+    },
+    {
+     "t": "Fue lo más alto hecho por el ser humano durante casi 4.000 años.",
+     "a": "arriba",
+     "f": "w_piramide"
+    },
+    {
+     "t": "Antes no eran marrones: estaban forradas de piedra blanca y lisa, y brillaban con el sol.",
+     "a": "estrella",
+     "f": "f_piramide"
+    },
+    {
+     "t": "La primera fue la de Zoser, con seis escalones. La ideó Imhotep, que después acabó siendo ¡un dios!",
+     "a": "senala",
+     "f": "f_escalonada"
+    },
+    {
+     "t": "Para mover las piedras mojaban la arena delante del trineo: así resbala muchísimo mejor.",
+     "a": "guina",
+     "f": "f_jarra"
+    },
+    {
+     "t": "Junto a la Gran Pirámide enterraron un barco entero, desmontado en más de 1.200 piezas.",
+     "a": "explica",
+     "f": "f_barca"
+    },
+    {
+     "t": "Los obreros tenían su pueblo al lado, con panaderías y médicos. Si se rompían un hueso, se lo curaban.",
+     "a": "aplaude",
+     "f": "f_casa"
+    }
+   ]
+  },
+  {
+   "id": "dioses",
+   "titulo": "Dioses con cabeza de animal",
+   "foto": "f_anubis",
+   "color": "#F2694F",
+   "datos": [
+    {
+     "t": "Anubis tiene cabeza de chacal porque los chacales rondaban los cementerios. ¡Mejor tenerlo de amigo!",
+     "a": "guina",
+     "f": "f_anubis"
+    },
+    {
+     "t": "Ra era el Sol. De día cruzaba el cielo en barca y de noche viajaba por debajo del mundo.",
+     "a": "arriba",
+     "f": "w_barca"
+    },
+    {
+     "t": "Bastet, la gata, cuidaba de la casa. Cuando moría el gato, la familia se afeitaba las cejas.",
+     "a": "triste",
+     "f": "f_gato"
+    },
+    {
+     "t": "Sobek era un cocodrilo. En su templo vivía uno de verdad, con joyas de oro puestas.",
+     "a": "asusta",
+     "f": "f_cocodrilo"
+    },
+    {
+     "t": "Thot, con cabeza de ibis, inventó la escritura. Era el dios de los empollones.",
+     "a": "rie",
+     "f": "f_thot"
+    },
+    {
+     "t": "A Horus le arrancaron un ojo y se lo curaron. Por eso el ojo de Horus da buena suerte.",
+     "a": "senala",
+     "f": "f_ojohorus"
+    },
+    {
+     "t": "Jepri era un escarabajo que empujaba el Sol cada mañana, como los de verdad empujan su bolita de caca.",
+     "a": "cosquillas",
+     "f": "f_escarabajo"
+    },
+    {
+     "t": "Tueris parecía una hipopótama con cara de pocos amigos, pero protegía a los bebés.",
+     "a": "aplaude",
+     "f": "f_hipo"
+    }
+   ]
+  },
+  {
+   "id": "jeroglificos",
+   "titulo": "Los dibujos que hablan",
+   "foto": "f_cartucho",
+   "color": "#2FB3A8",
+   "datos": [
+    {
+     "t": "Los jeroglíficos no son solo dibujos: muchos son sonidos, como nuestras letras. Una ola de agua suena «n».",
+     "a": "explica",
+     "f": "f_cartucho"
+    },
+    {
+     "t": "Había más de 700. ¡Y tú quejándote del abecedario!",
+     "a": "rie",
+     "f": "f_escriba"
+    },
+    {
+     "t": "Se leen hacia donde miran las caras. Si los pájaros miran a la izquierda, empiezas por la izquierda.",
+     "a": "senala_d",
+     "f": "f_ankh"
+    },
+    {
+     "t": "El nombre del faraón va dentro de un óvalo que lo protege: se llama cartucho.",
+     "a": "senala",
+     "f": "f_cartucho"
+    },
+    {
+     "t": "Durante más de mil años nadie supo leerlos. Eran un misterio total.",
+     "a": "piensa",
+     "f": "f_obelisco"
+    },
+    {
+     "t": "La llave fue la piedra Rosetta: el mismo texto en tres escrituras, y una era griego.",
+     "a": "arriba",
+     "f": "f_rollo"
+    },
+    {
+     "t": "Champollion lo consiguió en 1822. Cuentan que gritó «¡Lo tengo!» y se desmayó.",
+     "a": "marea",
+     "f": "f_escriba"
+    },
+    {
+     "t": "Los escribas estudiaban desde los cinco años o así, pero luego no pagaban impuestos ni cargaban piedras.",
+     "a": "guina",
+     "f": "w_escriba"
+    }
+   ]
+  },
+  {
+   "id": "aldea",
+   "titulo": "Un día en la aldea",
+   "foto": "f_casa",
+   "color": "#D9825A",
+   "datos": [
+    {
+     "t": "Para desayunar, pan y cerveza. ¡También los niños! Era espesa, floja y más segura que el agua del río.",
+     "a": "sorprende",
+     "f": "f_pan"
+    },
+    {
+     "t": "El pan llevaba arena sin querer. Por eso tenían los dientes gastadísimos.",
+     "a": "triste",
+     "f": "f_pan"
+    },
+    {
+     "t": "Dormían en la azotea en verano, porque dentro no había quien parase de calor.",
+     "a": "duerme",
+     "f": "f_casa"
+    },
+    {
+     "t": "Hombres y mujeres se pintaban los ojos de negro. Quedaba bonito y ayudaba contra el sol.",
+     "a": "guina",
+     "f": "f_espejo"
+    },
+    {
+     "t": "Los niños iban con la cabeza afeitada, menos un mechón a un lado. Así nada de piojos.",
+     "a": "rie",
+     "f": "f_abanico"
+    },
+    {
+     "t": "Su juego favorito era el senet, un tablero de treinta casillas. Tutankamón se llevó varios a la tumba.",
+     "a": "explica",
+     "f": "f_senet"
+    },
+    {
+     "t": "La primera huelga que conocemos la hicieron ellos, hace unos 3.100 años: no les llegaba la comida y se sentaron.",
+     "a": "sienta",
+     "f": "f_columna"
+    },
+    {
+     "t": "Usaban almohadas de madera o de piedra. Frescas sí que eran… ¡pero blanditas, no!",
+     "a": "cosquillas",
+     "f": "f_jaima"
+    }
+   ]
+  }
+ ],
+ "faraones": [
+  {
+   "id": "narmer",
+   "titulo": "El primer faraón",
+   "foto": "f_paleta",
+   "color": "#C96F42",
+   "datos": [
+    {
+     "t": "Antes de los faraones había dos países: el Alto y el Bajo Egipto. Y se llevaban regular.",
+     "a": "explica",
+     "f": "f_ruinas"
+    },
+    {
+     "t": "Hace unos 5.100 años, el rey Narmer los juntó. Es el primero de una lista de tres mil años.",
+     "a": "senala",
+     "f": "f_paleta"
+    },
+    {
+     "t": "Lo contó en una paleta de piedra para mezclar maquillaje. ¡Un tebeo de batallas en un tocador!",
+     "a": "rie",
+     "f": "f_paleta"
+    },
+    {
+     "t": "Por un lado lleva la corona blanca, la del sur. Por el otro, la roja, la del norte.",
+     "a": "arriba",
+     "f": "f_corona"
+    },
+    {
+     "t": "Las dos juntas forman la corona doble. Nadie ha encontrado nunca una de verdad.",
+     "a": "piensa",
+     "f": "f_corona"
+    },
+    {
+     "t": "El rey llevaba una cobra en la frente. Decían que escupía fuego a los enemigos.",
+     "a": "asusta",
+     "f": "f_cobra"
+    },
+    {
+     "t": "El cayado era para guiar a su gente, como un pastor. El látigo, para espantar lo malo.",
+     "a": "senala_d",
+     "f": "f_cayado"
+    },
+    {
+     "t": "La palabra «faraón» quería decir «casa grande». ¡Como llamar «palacio» a tu rey!",
+     "a": "sorprende",
+     "f": "f_palacio"
+    }
+   ]
+  },
+  {
+   "id": "hatshepsut",
+   "titulo": "La reina con barba",
+   "foto": "f_hatshepsut",
+   "color": "#2FB3A8",
+   "datos": [
+    {
+     "t": "Hatshepsut tenía que cuidar el trono de un rey niño… y acabó sentándose ella.",
+     "a": "guina",
+     "f": "f_trono"
+    },
+    {
+     "t": "En sus estatuas lleva barba postiza. No quería engañar a nadie: era el traje de faraón.",
+     "a": "rie",
+     "f": "f_faraon"
+    },
+    {
+     "t": "En vez de guerras, prefirió viajes. Mandó cinco barcos a un país lejano: Punt.",
+     "a": "senala",
+     "f": "f_barca"
+    },
+    {
+     "t": "Volvieron con oro, monos y hasta árboles enteros, con sus raíces en cestos.",
+     "a": "sorprende",
+     "f": "f_palmera"
+    },
+    {
+     "t": "Su templo tiene tres terrazas y parece moderno, pero cumple 3.500 años.",
+     "a": "arriba",
+     "f": "f_hatshepsut"
+    },
+    {
+     "t": "Puso en Karnak un obelisco de casi 30 metros. De una sola piedra. ¡Y sigue en pie!",
+     "a": "aplaude",
+     "f": "f_obelisco"
+    },
+    {
+     "t": "Después de morir borraron su nombre de los muros. Durante siglos nadie supo de ella.",
+     "a": "triste",
+     "f": "f_cartucho"
+    },
+    {
+     "t": "En 2007 una muela guardada en una caja ayudó a los expertos a señalar cuál era su momia.",
+     "a": "piensa",
+     "f": "f_momia"
+    }
+   ]
+  },
+  {
+   "id": "akenaton",
+   "titulo": "El rey que solo quería al Sol",
+   "foto": "f_amarna",
+   "color": "#E2A62B",
+   "datos": [
+    {
+     "t": "Egipto tenía cientos de dioses. Un día, un rey dijo: «Me quedo con uno». Era Akenatón.",
+     "a": "sorprende",
+     "f": "f_amarna"
+    },
+    {
+     "t": "Su dios era Atón: el disco del Sol, con rayos que acaban en manitas.",
+     "a": "arriba",
+     "f": "f_amarna"
+    },
+    {
+     "t": "Se cambió el nombre y se llevó la capital a un desierto vacío. ¡Mudanza para miles!",
+     "a": "marea",
+     "f": "f_jaima"
+    },
+    {
+     "t": "Sus templos no tenían techo. Si tu dios es el Sol, ¿para qué taparlo?",
+     "a": "guina",
+     "f": "f_columna"
+    },
+    {
+     "t": "Lo dibujaban con barriga y jugando con sus hijas. Nunca se había visto a un rey así.",
+     "a": "rie",
+     "f": "f_abanico"
+    },
+    {
+     "t": "Su mujer era Nefertiti. Su busto de colores está en Berlín, y le falta un ojo.",
+     "a": "senala",
+     "f": "f_espejo"
+    },
+    {
+     "t": "Cuando murió, abandonaron su ciudad y volvieron los dioses de siempre.",
+     "a": "triste",
+     "f": "f_ruinas"
+    },
+    {
+     "t": "Tutankamón era casi seguro su hijo. Los estudios de ADN apuntan a eso.",
+     "a": "explica",
+     "f": "f_mascara"
+    }
+   ]
+  },
+  {
+   "id": "ramses",
+   "titulo": "Ramsés, el que se hizo grande",
+   "foto": "f_abusimbel",
+   "color": "#F2694F",
+   "datos": [
+    {
+     "t": "Reinó 66 años. Mucha gente nació, creció y murió sin conocer otro rey.",
+     "a": "sorprende",
+     "f": "f_coloso"
+    },
+    {
+     "t": "Tuvo unos cien hijos. ¡Imagínate acordarse de los cumpleaños!",
+     "a": "marea",
+     "f": "f_faraon"
+    },
+    {
+     "t": "En Abu Simbel se hizo cuatro estatuas de 20 metros. A él mismo. Cuatro veces.",
+     "a": "rie",
+     "f": "f_abusimbel"
+    },
+    {
+     "t": "Dos veces al año, el Sol entra hasta el fondo del templo y le ilumina la cara.",
+     "a": "arriba",
+     "f": "f_abusimbel"
+    },
+    {
+     "t": "En la batalla de Qadesh casi pierde. Al volver, mandó grabar que había ganado él solo.",
+     "a": "guina",
+     "f": "f_carro"
+    },
+    {
+     "t": "Quince años después firmó la paz con los hititas: uno de los tratados más antiguos que tenemos.",
+     "a": "aplaude",
+     "f": "f_rollo"
+    },
+    {
+     "t": "A veces borraba el nombre de otro rey en una estatua… y ponía el suyo.",
+     "a": "enfada",
+     "f": "f_cartucho"
+    },
+    {
+     "t": "En 1976 su momia viajó a París para curarse de unos hongos. La recibieron como a un rey.",
+     "a": "estrella",
+     "f": "f_momia"
+    }
+   ]
+  }
+ ]
+}
