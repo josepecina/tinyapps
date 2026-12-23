@@ -1,0 +1,446 @@
+{
+"prehistoria": [
+{
+"id": "piedra",
+"nombre": "Piedra",
+"frase": "Cuevas, fuego y cazadores",
+"color": "#C98450",
+"estado": "pronto",
+"lat": 10,
+"lon": 0,
+"pin": [
+0.0,
+4.5
+],
+"r": 34.0
+},
+{
+"id": "neolitico",
+"nombre": "Neolítico",
+"frase": "Las primeras aldeas y cosechas",
+"color": "#8DB36A",
+"estado": "pronto",
+"lat": 22,
+"lon": 96,
+"pin": [
+0.0,
+4.5
+],
+"r": 31.28
+},
+{
+"id": "metales",
+"nombre": "Metales",
+"frase": "Cobre, bronce y hierro",
+"color": "#E8A52A",
+"estado": "pronto",
+"lat": 8,
+"lon": -98,
+"pin": [
+0.0,
+5.0
+],
+"r": 31.28
+},
+{
+"id": "viaje",
+"nombre": "Viaje humano",
+"frase": "De África al mundo entero",
+"color": "#4FA9DE",
+"estado": "pronto",
+"lat": 4,
+"lon": 178,
+"pin": [
+2.5,
+4.5
+],
+"r": 34.0
+}
+],
+"media": [
+{
+"id": "europa",
+"nombre": "Europa",
+"frase": "Castillos, vikingos y caballeros",
+"color": "#4C8DF0",
+"estado": "pronto",
+"lat": 8,
+"lon": 0,
+"pin": [
+-1.5,
+4.5
+],
+"r": 23.1
+},
+{
+"id": "bizancio",
+"nombre": "Bizancio",
+"frase": "Constantinopla y sus cúpulas",
+"color": "#E8A52A",
+"estado": "pronto",
+"lat": 46,
+"lon": 40,
+"pin": [
+0.0,
+4.5
+],
+"r": 18.700000000000003
+},
+{
+"id": "islam",
+"nombre": "Islam",
+"frase": "Bagdad, Al-Ándalus y sus sabios",
+"color": "#27B9A9",
+"estado": "pronto",
+"lat": -6,
+"lon": 58,
+"pin": [
+1.0,
+4.0
+],
+"r": 22.0
+},
+{
+"id": "mongoles",
+"nombre": "Mongoles",
+"frase": "Gengis Kan y sus jinetes",
+"color": "#D39A5E",
+"estado": "pronto",
+"lat": 42,
+"lon": 104,
+"pin": [
+-1.5,
+4.5
+],
+"r": 22.0
+},
+{
+"id": "china_m",
+"nombre": "China",
+"frase": "Grandes inventos y grandes barcos",
+"color": "#EE5148",
+"estado": "pronto",
+"lat": -4,
+"lon": 116,
+"pin": [
+0.0,
+3.5
+],
+"r": 22.0
+},
+{
+"id": "japon",
+"nombre": "Japón y Corea",
+"frase": "Samuráis, shogunes y reyes",
+"color": "#F0628E",
+"estado": "pronto",
+"lat": 28,
+"lon": 164,
+"pin": [
+0.0,
+2.5
+],
+"r": 18.700000000000003
+},
+{
+"id": "asiasur",
+"nombre": "Asia sur",
+"frase": "Angkor y los reinos de la selva",
+"color": "#56C365",
+"estado": "pronto",
+"lat": -40,
+"lon": 84,
+"pin": [
+0.0,
+5.0
+],
+"r": 19.8
+},
+{
+"id": "africa_m",
+"nombre": "África",
+"frase": "El oro de Mali y Gran Zimbabue",
+"color": "#F2A93B",
+"estado": "pronto",
+"lat": -34,
+"lon": 8,
+"pin": [
+0.0,
+6.5
+],
+"r": 22.0
+},
+{
+"id": "america_m",
+"nombre": "América",
+"frase": "Mexicas, incas y pueblos del norte",
+"color": "#2FB3C4",
+"estado": "pronto",
+"lat": 6,
+"lon": -92,
+"pin": [
+0.0,
+4.5
+],
+"r": 25.3
+}
+],
+"moderna": [
+{
+"id": "exploracion",
+"nombre": "Exploración",
+"frase": "Navegantes que cruzan el mundo",
+"color": "#4490F4",
+"estado": "pronto",
+"lat": 6,
+"lon": 0,
+"pin": [
+0.0,
+4.5
+],
+"r": 27.94
+},
+{
+"id": "renacimiento",
+"nombre": "Renacimiento",
+"frase": "Leonardo, Florencia y la imprenta",
+"color": "#E2704A",
+"estado": "pronto",
+"lat": 34,
+"lon": 66,
+"pin": [
+0.0,
+4.5
+],
+"r": 25.4
+},
+{
+"id": "fe",
+"nombre": "Religiones en guerra",
+"frase": "Lutero, reformas y batallas",
+"color": "#8F5F2E",
+"estado": "pronto",
+"lat": -20,
+"lon": 72,
+"pin": [
+0.5,
+4.5
+],
+"r": 24.13
+},
+{
+"id": "imperios",
+"nombre": "Imperios",
+"frase": "Otomanos, mogoles, zares y shogunes",
+"color": "#27B9A9",
+"estado": "pronto",
+"lat": 14,
+"lon": 142,
+"pin": [
+0.0,
+4.5
+],
+"r": 29.21
+},
+{
+"id": "reyes",
+"nombre": "Reyes",
+"frase": "Versalles y el Rey Sol",
+"color": "#F2A93B",
+"estado": "pronto",
+"lat": 30,
+"lon": -122,
+"pin": [
+-4.5,
+4.5
+],
+"r": 26.67
+},
+{
+"id": "ilustracion",
+"nombre": "Ilustración",
+"frase": "La razón, la ciencia y las ideas",
+"color": "#8E72EE",
+"estado": "pronto",
+"lat": -4,
+"lon": -66,
+"pin": [
+0.0,
+4.5
+],
+"r": 26.67
+}
+],
+"contemporanea": [
+{
+"id": "revoluciones",
+"nombre": "Revoluciones",
+"frase": "Libertad en América y en Francia",
+"color": "#4490F4",
+"estado": "pronto",
+"lat": 6,
+"lon": 0,
+"pin": [
+1.0,
+4.5
+],
+"r": 25.62
+},
+{
+"id": "siglo19",
+"nombre": "Siglo XIX",
+"frase": "Vapor, fábricas y nuevos países",
+"color": "#B9643F",
+"estado": "pronto",
+"lat": 34,
+"lon": 58,
+"pin": [
+-4.0,
+4.0
+],
+"r": 24.4
+},
+{
+"id": "guerra1",
+"nombre": "I Guerra",
+"frase": "Trincheras, biplanos y una paz difícil",
+"color": "#A97B4E",
+"estado": "pronto",
+"lat": -18,
+"lon": 62,
+"pin": [
+0.5,
+5.0
+],
+"r": 23.18
+},
+{
+"id": "entreguerras",
+"nombre": "Entreguerras",
+"frase": "Jazz, el crac del 29 y dictaduras",
+"color": "#F2A93B",
+"estado": "pronto",
+"lat": 20,
+"lon": 120,
+"pin": [
+0.0,
+4.5
+],
+"r": 23.18
+},
+{
+"id": "guerra2",
+"nombre": "II Guerra",
+"frase": "El conflicto más grande y su memoria",
+"color": "#6B7F99",
+"estado": "pronto",
+"lat": -10,
+"lon": 176,
+"pin": [
+0.0,
+4.0
+],
+"r": 24.4
+},
+{
+"id": "guerrafria",
+"nombre": "Guerra Fría",
+"frase": "Dos bloques, un muro y la Luna",
+"color": "#EE5148",
+"estado": "pronto",
+"lat": 34,
+"lon": -118,
+"pin": [
+-3.5,
+3.0
+],
+"r": 24.4
+},
+{
+"id": "hoy",
+"nombre": "Hoy",
+"frase": "Internet, ciudades y siglo XXI",
+"color": "#27B9A9",
+"estado": "pronto",
+"lat": -2,
+"lon": -64,
+"pin": [
+0.0,
+2.5
+],
+"r": 26.84
+}
+],
+"grandes": [
+{
+"id": "lideres",
+"nombre": "Líderes",
+"frase": "Los que cambiaron el rumbo",
+"color": "#F2A93B",
+"estado": "pronto",
+"lat": 8,
+"lon": 0,
+"pin": [
+0.0,
+4.5
+],
+"r": 31.28
+},
+{
+"id": "exploradores",
+"nombre": "Exploradores",
+"frase": "Polos, cumbres y el espacio",
+"color": "#4FA9DE",
+"estado": "pronto",
+"lat": 24,
+"lon": 80,
+"pin": [
+0.0,
+4.5
+],
+"r": 29.92
+},
+{
+"id": "mujeres",
+"nombre": "Mujeres",
+"frase": "Curie, Hipatia, Ada y muchas más",
+"color": "#8E72EE",
+"estado": "pronto",
+"lat": 4,
+"lon": 152,
+"pin": [
+0.0,
+4.5
+],
+"r": 29.92
+},
+{
+"id": "revolucionarios",
+"nombre": "Revolucionarios",
+"frase": "Voces que no se callaron",
+"color": "#EE5148",
+"estado": "pronto",
+"lat": 26,
+"lon": -136,
+"pin": [
+0.0,
+4.5
+],
+"r": 29.92
+},
+{
+"id": "inventores",
+"nombre": "Inventores",
+"frase": "Bombillas, ruedas y locuras geniales",
+"color": "#27B9A9",
+"estado": "pronto",
+"lat": 6,
+"lon": -70,
+"pin": [
+0.0,
+4.5
+],
+"r": 29.92
+}
+]
+}
