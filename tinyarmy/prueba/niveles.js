@@ -1,4 +1,4 @@
-// TinyArmy P6 · niveles: 1–30 a mano (solo arqueros hasta el 24; guerreros desde el 25) + generador infinito + sala de pruebas con todas las tropas.
+// TinyArmy P7 · niveles: 1–30 a mano (solo arqueros hasta el 24; guerreros desde el 25) + niveles clave salteados + generador infinito + sala de pruebas con todas las tropas.
 import { ARQUERO as A, GUERRERO as G, ESCUDERO as E, LANCERO as LN, CABALLO as C, HONDERO as H, ANTORCHA as T, TROPAS, ELEM, rng } from './sim.js';
 import { AJUSTE } from './ajuste.js';
 export const BIOMAS = { pradera: 'Pradera', otono: 'Bosque de otoño', desierto: 'Desierto', montana: 'Montaña', nieve: 'Nieve' };
@@ -12,49 +12,62 @@ const CHICO = [1, 2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8, 9, 10, 10, 
 export const tam = (n) => CHICO[n - 1] || Math.round(6 + 94 * Math.pow(Math.max(0, n - 1) / 2999, .6)); export const tamTropa = (t, n) => Math.max(1, Math.round(tam(n) * TROPAS[t].n));
 const e = (t, x, z, o = {}) => ({ t, x, z, ...o });
 // d = escuadrones que te dan · r = escuadrones rivales · h = lo listo que es (0–1)
-// Cada cosa nueva se repite 2–3 niveles en sitios distintos antes de mezclarla con otra.
+// REGLA (Jose 23 dic): UNA sola cosa nueva cada vez y varias batallas con ella (en sitios distintos) antes de la siguiente. nu = lo que se estrena.
 const MANO = [
   { tit: 'Uno contra uno', sal: 10, d: 1, r: 1, h: 0, plan: 'goteo', el: [], tiempo: 90 },
   { tit: 'Dos contra dos', sal: 11, d: 1, r: 1, h: 0, plan: 'goteo', el: [], tiempo: 100 },
   { tit: 'Ida y vuelta', sal: 13, d: 1, r: 2, h: .05, plan: 'goteo', el: [], tiempo: 150 },
   { tit: 'Dos escuadrones', sal: 16.5, d: 2, r: 2, h: .1, plan: 'goteo', el: [], tiempo: 150 },
+  { tit: 'Tres por barba', sal: 18, d: 2, r: 3, h: .1, plan: 'goteo', el: [], tiempo: 160 },
   { tit: 'El muro de tierra', d: 2, r: 3, h: .12, plan: 'ataca', el: [e('trinchera', 0, 6)], tiempo: 150 },
   { tit: 'Ahora el muro es suyo', d: 3, r: 2, h: .15, plan: 'aguanta', el: [e('trinchera', 0, -7)], tiempo: 160 },
   { tit: 'Un muro a cada lado', d: 3, r: 3, h: .18, plan: 'ataca', el: [e('trinchera', -7.5, 5), e('trinchera', 7.5, -5)], tiempo: 160 },
-  { tit: 'La colina', d: 3, r: 3, h: .2, plan: 'ataca', el: [e('colina', 0, 1, { r: 4, h: 2 })], tiempo: 160 },
-  { tit: 'Tres lomas', d: 3, r: 4, h: .22, plan: 'ataca', el: [e('colina', -8, 4, { r: 2.6, h: 1.2 }), e('colina', 8, 3, { r: 3, h: 1.6 }), e('colina', 1, -6, { r: 4.4, rz: 3, h: 1.9 })], tiempo: 170 },
-  { tit: 'El primer capitán', modo: 'jefe', d: 4, r: 3, h: .25, plan: 'ataca', jefe: 1, el: [e('trinchera', -5, 6), e('colina', 7, 0, { r: 3.4, h: 1.8 })], tiempo: 180 },
-  { tit: 'Un minuto', modo: 'expres', d: 3, r: 3, h: .25, plan: 'todos', el: [e('trinchera', 0, 2)], tiempo: 60, bio: 'otono' },
-  { tit: 'Hierba alta', d: 3, r: 4, h: .25, plan: 'ataca', el: [e('hierba', -7, 3), e('hierba', 7, 3)], tiempo: 170, bio: 'otono' },
-  { tit: 'Emboscada en el bosque', d: 4, r: 5, h: .28, plan: 'goteo', el: [e('hierba', 0, 4), e('colina', -9, -3, { r: 2.8, h: 1.4 }), e('trinchera', 7, 8)], tiempo: 180, bio: 'otono' },
-  { tit: 'Tu muralla', modo: 'defensa', d: 3, r: 4, h: .25, ol: [2, 20, 22, 40], muroYo: 1, el: [], tiempo: 120, bio: 'otono' },
-  { tit: 'Aguanta la puerta', modo: 'defensa', d: 4, r: 6, h: .3, ol: [2, 3, 24, 26, 46, 48], muroYo: 1, el: [e('colina', -8, 3, { r: 3.6, rz: 2.6, h: 1.6 })], tiempo: 140, bio: 'otono' },
-  { tit: 'Flechas de fuego', d: 4, r: 4, h: .3, plan: 'ataca', el: [e('brasero', 0, 7)], tiempo: 170, bio: 'desierto' },
-  { tit: 'Quema los parapetos', d: 4, r: 4, h: .32, plan: 'aguanta', el: [e('brasero', -6, 4), e('mantelete', -5, -7), e('mantelete', 1, -8), e('mantelete', 7, -7)], tiempo: 180, bio: 'desierto' },
-  { tit: 'Barriles de brea', d: 4, r: 5, h: .24, plan: 'ataca', el: [e('barril', -5, 0), e('barril', 1, -2), e('barril', 7, 1), e('trinchera', 0, 9)], tiempo: 170, bio: 'desierto' },
-  { tit: 'El río', d: 4, r: 5, h: .36, plan: 'ataca', el: [e('rio', 0, 0), e('mantelete', -6, 5), e('mantelete', 6, 5)], tiempo: 170, bio: 'pradera' },
-  { tit: 'El capitán del desierto', modo: 'jefe', d: 5, r: 5, h: .38, plan: 'ataca', jefe: 1.1, el: [e('brasero', 7, 7), e('trinchera', -5, 7), e('colina', 0, -4, { r: 4.6, rz: 3.2, h: 2.2 }), e('barril', -8, -4)], tiempo: 200, bio: 'desierto' },
-  { tit: 'Los prisioneros', modo: 'rescate', d: 3, r: 5, h: .35, plan: 'aguanta', el: [e('jaula', -8, 1, { k: 1.6 }), e('hierba', -7, 8), e('trinchera', 6, -6)], tiempo: 180, bio: 'montana' },
-  { tit: 'El tambor de guerra', d: 4, r: 6, h: .4, plan: 'ataca', el: [e('tambor', 0, 5), e('trinchera', 8, 1)], tiempo: 180, bio: 'montana' },
-  { tit: 'Todo cuesta arriba', d: 5, r: 5, h: .4, plan: 'aguanta', pend: -3.6, el: [e('cesta', -7, 3), e('mantelete', 4, 5), e('mantelete', -2, -7)], tiempo: 190, bio: 'montana' },
-  { tit: 'Rodeados', modo: 'emboscada', d: 5, r: 7, h: .38, plan: 'goteo', W: 17, el: [e('trinchera', 0, -7), e('trinchera', 0, 7), e('cesta', 7, 0), e('colina', -9, 0, { r: 3, h: 1.6 })], tiempo: 180, bio: 'montana' },
-  { tit: 'Llegan los guerreros', d: 5, r: 5, h: .35, plan: 'ataca', td: [G, A, A, G, A], tr: [A], tipos: [A, G], el: [e('colina', 0, 5, { r: 3.8, h: 1.8 })], tiempo: 180, bio: 'pradera' },
-  { tit: 'Ahora los tienen ellos', d: 5, r: 6, h: .38, plan: 'ataca', td: [A, G, A, A, G], tr: [G, A, A], tipos: [A, G], el: [e('trinchera', 0, 6), e('hierba', 9, 0)], tiempo: 180, bio: 'pradera' },
-  { tit: 'Primera nevada', d: 5, r: 6, h: .42, plan: 'ataca', td: [G, A, A, G, A], tr: [G, A], tipos: [A, G], el: [e('colina', -8, 1, { r: 3, h: 1.5 }), e('colina', 8, -1, { r: 3, h: 1.5 }), e('trinchera', 0, 8)], tiempo: 190, bio: 'nieve' },
-  { tit: 'Al asalto', modo: 'asalto', d: 6, r: 5, h: .4, plan: 'goteo', muroRival: 1, rm: 2, td: [G, A, A, G, A, A], tr: [A, A, G], tipos: [A, G], el: [e('brasero', 0, -8), e('mantelete', -7, -7), e('mantelete', 7, -7)], tiempo: 220, bio: 'nieve' },
-  { tit: 'La bandera helada', modo: 'bandera', d: 6, r: 7, h: .45, plan: 'ataca', td: [G, A, A, G, A, A], tr: [G, A, A], tipos: [A, G], el: [e('bandera', 0, 0), e('trinchera', 0, 6), e('tambor', -9, 7), e('barril', 7, -4)], tiempo: 190, bio: 'nieve' },
-  { tit: 'La gran batalla', modo: 'jefe', d: 7, r: 9, h: .48, plan: 'ataca', jefe: 1.3, jt: G, td: [G, A, A, G, A, A, G], tr: [A, A, G], tipos: [A, G], el: [e('colina', 0, 1, { r: 5, rz: 3.4, h: 2.3 }), e('trinchera', -8, 7), e('brasero', 7, 9), e('hierba', -9, -4), e('barril', 6, -6)], tiempo: 240, bio: 'pradera' },
+  { tit: 'Todos a una', d: 3, r: 4, h: .2, plan: 'goteo', el: [e('trinchera', -5, 9), e('trinchera', 6, 7)], tiempo: 170 },
+  { tit: 'El primer capitán', modo: 'jefe', d: 4, r: 3, h: .22, plan: 'ataca', jefe: 1, el: [e('trinchera', 0, 6)], tiempo: 180 },
+  { tit: 'La colina', d: 3, r: 3, h: .22, plan: 'ataca', el: [e('colina', 0, 1, { r: 4, h: 2 })], tiempo: 160 },
+  { tit: 'Dos lomas', d: 3, r: 4, h: .22, plan: 'ataca', el: [e('colina', -7.5, 3, { r: 3, h: 1.6 }), e('colina', 7.5, -3, { r: 3, h: 1.6 })], tiempo: 170 },
+  { tit: 'El rey de la colina', d: 4, r: 4, h: .25, plan: 'ataca', el: [e('colina', 0, -3, { r: 4.6, rz: 3.2, h: 2.2 }), e('trinchera', 0, 7)], tiempo: 180 },
+  { tit: 'Por los lados', d: 4, r: 3, h: .25, plan: 'aguanta', el: [e('trinchera', -4, -7), e('trinchera', 4, -7)], tiempo: 180 },
+  { tit: 'La vuelta larga', d: 4, r: 4, h: .28, plan: 'aguanta', el: [e('trinchera', 0, -6), e('colina', -9, 0, { r: 3, h: 1.5 })], tiempo: 190 },
+  { tit: 'Un minuto', modo: 'expres', d: 3, r: 3, h: .25, plan: 'todos', el: [e('trinchera', 0, 2)], tiempo: 60 },
+  { tit: 'Hierba alta', d: 3, r: 4, h: .25, plan: 'ataca', el: [e('hierba', 0, 4)], tiempo: 170 },
+  { tit: 'Emboscada en la hierba', d: 4, r: 5, h: .26, plan: 'goteo', el: [e('hierba', -7, 3), e('hierba', 7, 3)], tiempo: 180 },
+  { tit: 'Hierba y colina', d: 4, r: 5, h: .28, plan: 'ataca', el: [e('hierba', -7, 5), e('colina', 6, -1, { r: 3.6, h: 1.8 })], tiempo: 180 },
+  { tit: 'El capitán de la colina', modo: 'jefe', d: 5, r: 5, h: .3, plan: 'ataca', jefe: 1.1, el: [e('colina', 0, -5, { r: 4.6, rz: 3.2, h: 2.2 }), e('hierba', -7, 5), e('trinchera', 6, 7)], tiempo: 200 },
+  { tit: 'El río', d: 4, r: 5, h: .3, plan: 'ataca', el: [e('rio', 0, 0)], tiempo: 180 },
+  { tit: 'Al otro lado', d: 5, r: 5, h: .32, plan: 'aguanta', el: [e('rio', 0, -1), e('trinchera', -6, 5), e('trinchera', 6, 5)], tiempo: 190 },
+  { tit: 'La cesta de flechas', d: 4, r: 6, h: .32, plan: 'goteo', el: [e('cesta', 0, 6)], tiempo: 180 },
+  { tit: 'Lluvia de flechas', d: 5, r: 6, h: .34, plan: 'ataca', el: [e('cesta', -7, 4), e('trinchera', 5, 6)], tiempo: 180 },
+  { tit: 'Llegan los guerreros', d: 5, r: 5, h: .32, plan: 'ataca', td: [G, A, A, G, A], tr: [A], tipos: [A, G], el: [], tiempo: 180 },
+  { tit: 'Espadas por delante', d: 5, r: 6, h: .34, plan: 'ataca', td: [G, A, A, G, A], tr: [A], tipos: [A, G], el: [e('trinchera', 0, 6)], tiempo: 180 },
+  { tit: 'Ahora los tienen ellos', d: 5, r: 6, h: .36, plan: 'ataca', td: [A, G, A, A, G], tr: [G, A, A], tipos: [A, G], el: [e('trinchera', 0, 7)], tiempo: 180 },
+  { tit: 'Guerreros en la hierba', d: 5, r: 6, h: .38, plan: 'ataca', td: [G, A, A, G, A], tr: [G, A], tipos: [A, G], el: [e('hierba', 0, 3), e('colina', 9, 2, { r: 3, h: 1.5 })], tiempo: 190 },
+  { tit: 'Rodeados', modo: 'emboscada', d: 5, r: 7, h: .36, plan: 'goteo', W: 17, td: [A, G, A, G, A], tr: [A, A, G], tipos: [A, G], el: [e('trinchera', 0, -7), e('trinchera', 0, 7), e('cesta', 7, 0)], tiempo: 180 },
+  { tit: 'La gran batalla', modo: 'jefe', d: 7, r: 9, h: .44, plan: 'ataca', jefe: 1.3, jt: G, td: [G, A, A, G, A, A, G], tr: [A, A, G], tipos: [A, G], el: [e('colina', 0, 1, { r: 5, rz: 3.4, h: 2.3 }), e('trinchera', -8, 7), e('hierba', 8, 6), e('cesta', 7, 10)], tiempo: 240 },
 ];
-export const ULTIMO = MANO.length;
+// niveles CLAVE que ya se pueden jugar aunque falten los de en medio: el estreno de cada cosa, en el número en el que saldrá de verdad
+const AG = { td: [G, A, A, G, A, A], tr: [G, A, A], tipos: [A, G] };
+export const CLAVE = {
+  40: { tit: 'Tu muralla', modo: 'defensa', d: 4, r: 5, h: .3, ol: [2, 4, 24, 26, 46], muroYo: 1, el: [], tiempo: 120, nu: 'Muralla', ...AG }, 48: { tit: 'Aguanta la puerta', modo: 'defensa', d: 5, r: 8, h: .34, ol: [2, 3, 22, 24, 26, 46, 48, 50], muroYo: 1, el: [e('colina', -8, 3, { r: 3.6, rz: 2.6, h: 1.6 })], tiempo: 150, nu: 'Oleadas', ...AG },
+  55: { tit: 'Flechas de fuego', d: 5, r: 5, h: .34, plan: 'ataca', el: [e('brasero', 0, 6)], tiempo: 180, nu: 'Fuego', td: [A], tr: [A], tipos: [A, G] }, 62: { tit: 'Quema los parapetos', d: 5, r: 5, h: .36, plan: 'aguanta', el: [e('brasero', 0, 4), e('mantelete', -6, -7), e('mantelete', 0, -8), e('mantelete', 6, -7)], tiempo: 190, nu: 'Parapetos', ...AG },
+  70: { tit: 'Barriles de brea', d: 5, r: 7, h: .3, plan: 'ataca', el: [e('barril', -5, 0), e('barril', 1, -2), e('barril', 7, 1), e('trinchera', 0, 9)], tiempo: 180, nu: 'Barriles', ...AG }, 80: { tit: 'El tambor de guerra', d: 5, r: 7, h: .4, plan: 'ataca', el: [e('tambor', 0, 4)], tiempo: 190, nu: 'Tambor', ...AG },
+  90: { tit: 'Los prisioneros', modo: 'rescate', d: 4, r: 6, h: .38, plan: 'aguanta', el: [e('jaula', -8, 1, { k: 1.6 }), e('hierba', -6, 8), e('trinchera', 6, -6)], tiempo: 190, nu: 'Rescate', ...AG }, 100: { tit: 'La batalla del 100', modo: 'jefe', d: 9, r: 11, h: .45, plan: 'ataca', jefe: 1.5, jt: G, el: [e('colina', 0, 0, { r: 5, rz: 3.6, h: 2.4 }), e('tambor', -8, 6), e('trinchera', 7, 7), e('barril', 5, -6)], tiempo: 260, W: 17, nu: 'Batalla épica', ...AG },
+  120: { tit: 'Llegan los escuderos', d: 6, r: 7, h: .42, plan: 'ataca', td: [E, A, A, E, A, G], tr: [A, G, A], tipos: [A, G, E], el: [], tiempo: 200, nu: 'Escuderos' }, 140: { tit: 'La bandera', modo: 'bandera', d: 6, r: 7, h: .42, plan: 'ataca', td: [E, A, A, G, A, G], tr: [G, A, A], tipos: [A, G, E], el: [e('bandera', 0, 0), e('trinchera', 0, 7)], tiempo: 200, nu: 'La bandera' },
+  160: { tit: 'Al asalto', modo: 'asalto', d: 7, r: 6, h: .4, plan: 'goteo', muroRival: 1, rm: 2, td: [E, A, A, G, A, A, G], tr: [A, A, G], tipos: [A, G, E], el: [e('brasero', 0, -8), e('mantelete', -7, -7), e('mantelete', 7, -7)], tiempo: 230, nu: 'Asalto' }, 180: { tit: 'Llegan los lanceros', d: 7, r: 8, h: .44, plan: 'ataca', td: [LN, A, A, LN, A, E, G], tr: [G, A, E], tipos: [A, G, E, LN], el: [e('trinchera', 0, 7)], tiempo: 210, nu: 'Lanceros' },
+  200: { tit: 'La batalla del 200', modo: 'jefe', d: 10, r: 12, h: .48, plan: 'ataca', jefe: 1.6, jt: G, td: [E, A, LN, G, A, A, LN], tr: [G, A, E, A], tipos: [A, G, E, LN], el: [e('rio', 0, 0), e('colina', -8, 7, { r: 3.4, h: 1.8 }), e('tambor', 7, 7)], tiempo: 280, W: 18, muroYo: 2, nu: 'Batalla épica' }, 240: { tit: 'Llega la caballería', d: 7, r: 8, h: .46, plan: 'todos', td: [C, A, A, LN, G, C, A], tr: [A, G, A], tipos: [A, G, E, LN, C], el: [], tiempo: 200, nu: 'Caballería' },
+  300: { tit: 'Rey de la Pradera', modo: 'asalto', d: 11, r: 11, h: .5, plan: 'goteo', muroRival: 2, rm: 3, td: [E, A, LN, G, A, A, C], tr: [A, G, A, E], tipos: [A, G, E, LN, C], el: [e('brasero', -5, -7), e('brasero', 5, -7), e('mantelete', 0, -8), e('tambor', 0, 6)], tiempo: 320, W: 18, nu: 'Conquista la región' },
+};
+export const ULTIMO = MANO.length, TOTAL = 300, NUEVO = { 1: 'Atacar', 3: 'Retirada', 4: 'Marcar tropas', 5: 'Aguantar', 6: 'Muro de tierra', 9: 'Reagrupar', 10: 'Capitán', 11: 'Colina', 14: 'Rodear', 16: 'Contrarreloj', 17: 'Hierba alta', 21: 'Río', 23: 'Cesta', 25: 'Guerreros', 29: 'Emboscada' };
+export const jugable = (n) => n <= ULTIMO || !!CLAVE[n];
 function arma(n, m, k = 1) {
   const tm = tam(n), f = (AJUSTE[n] ?? 1) * k, r = [], tipos = m.tr || [A]; const nr = m.r;
   for (let i = 0; i < nr; i++) { const t = tipos[i % tipos.length]; const q = tm * TROPAS[t].n * f * (n < 3 ? 1 : i % 3 === 1 ? .85 : i % 3 === 2 ? 1.12 : 1), c = n < 3 ? tm : Math.max(1, Math.round(q)); r.push({ tipo: t, n: c, k: Math.max(.3, Math.min(1.5, q / c)), idx: i, muro: m.rm ? i < m.rm : false }); }   // k: lo que no cabe en el redondeo se ajusta con la vida
   if (m.jefe) r.push({ tipo: m.jt ?? A, n: 1, jefe: m.jefe, idx: nr }); m.el.forEach((x) => { if (x.t === 'jaula') x.n = Math.max(3, Math.round(tm * (x.k || 1.5))); });
   const td = m.td || [A], dados = Array.from({ length: m.d }, (_, i) => ({ tipo: td[i % td.length], n: Math.max(1, Math.round(tm * TROPAS[td[i % td.length]].n)), idx: i }));
-  return { n, sal: m.sal || 0, tit: m.tit, modo: m.modo || 'batalla', h: m.h, plan: m.plan || 'ataca', oleadas: m.ol || null, W: m.W || 14, elem: m.el, plano: !m.pend && !m.el.some((x) => x.t === 'colina' || x.t === 'rio'), pend: m.pend || 0, bio: m.bio || 'pradera', clima: m.clima || '', lento: m.bio === 'nieve' ? .85 : 1, muroYo: m.muroYo || 0, muroRival: m.muroRival || 0, tiempo: m.tiempo, rival: r, dados, tipos: m.tipos || [A], semilla: n * 7919 + 13, premio: n % 100 === 0 ? 15 : m.modo === 'jefe' ? 3 : 0, epica: n % 100 === 0 };
+  return { n, sal: m.sal || 0, tit: m.tit, modo: m.modo || 'batalla', h: m.h, plan: m.plan || 'ataca', oleadas: m.ol || null, W: m.W || 14, elem: m.el, plano: !m.pend && !m.el.some((x) => x.t === 'colina' || x.t === 'rio'), pend: m.pend || 0, bio: m.bio || 'pradera', clima: m.clima || '', lento: m.bio === 'nieve' ? .85 : 1, muroYo: m.muroYo || 0, muroRival: m.muroRival || 0, tiempo: m.tiempo, rival: r, dados, tipos: m.tipos || [A], semilla: n * 7919 + 13, punt: [.4, .44, .5, .55][n - 1] ?? Math.min(.82, .6 + n * .0022), nu: m.nu || NUEVO[n] || '', premio: n % 100 === 0 ? 15 : m.modo === 'jefe' ? 3 : 0, epica: n % 100 === 0 };
 }
 // ---------- generador: mezcla modo + terreno + piezas simétricas con sentido + tropas. El taller (pruebas/taller.mjs) lo simula con bots y ajusta la fuerza.
-const LLEGAN = [[A, 1], [G, 25], [E, 50], [LN, 75], [C, 100], [H, 150], [T, 200]];                                          // cuándo entra cada tropa: cada 25 al principio, luego más espaciadas
+const LLEGAN = [[A, 1], [G, 25], [E, 120], [LN, 180], [C, 240], [H, 330], [T, 360]];                                          // cuándo entra cada tropa: cada 25 al principio, luego más espaciadas
 const lad = (r) => (r() < .5 ? -1 : 1);
 const PLANT = [
   (r) => [e('trinchera', 0, 5 + r() * 2), e('trinchera', 0, -5 - r() * 2)], (r) => { const k = lad(r); return [e('trinchera', k * 7, 5), e('trinchera', -k * 7, -5)]; }, (r) => [e('trinchera', lad(r) * (2 + r() * 5), 6)], (r) => { const x = 5 + r() * 3; return [e('mantelete', -x, 6), e('mantelete', x, 6), e('mantelete', -x, -6), e('mantelete', x, -6)]; },
@@ -65,11 +78,11 @@ export function generar(n, sem = 0) {
   const r = rng(n * 104729 + sem * 31), el = [], usa = new Set(), ps = [...PLANT].sort(() => r() - .5).slice(0, 2 + (r() < .5 ? 1 : 0)); for (const p of ps) for (const x of p(r)) if (el.every((o) => o.t === 'rio' || x.t === 'rio' ? Math.abs(o.z - x.z) > 4.6 || o.t === x.t : Math.hypot(o.x - x.x, (o.z - x.z) * 1.3) > 6.2)) { el.push(x); usa.add(x.t); }
   const epica = n % 100 === 0, ciclo = ['batalla', 'defensa', 'batalla', 'expres', 'emboscada', 'asalto', 'batalla', 'bandera', 'contrarreloj', 'jefe'], modo = epica ? 'jefe' : ciclo[n % 10], tipos = LLEGAN.filter(([, k]) => n >= k).map(([t]) => t), solo = n % 7 === 0 ? A : n % 14 === 3 ? tipos[(n / 14 | 0) % tipos.length] : null;
   const base = 6 + Math.min(18, Math.floor(Math.pow(n, .55))), h = Math.min(1, .35 + Math.log10(n / 20 + 1) * .4), mezcla = solo !== null ? [solo] : [A, ...tipos.slice(-3).sort(() => r() - .5), tipos[(r() * tipos.length) | 0]];
-  const m = { tit: MODOS[modo].n, modo, d: base + (epica ? 3 : 0), r: base + (epica ? 5 : 1) + (r() * 3 | 0), h, plan: ['ataca', 'aguanta', 'todos', 'goteo', 'espera'][(r() * 5) | 0], el: modo === 'emboscada' ? el.filter((x) => Math.hypot(x.x, x.z) > 5) : modo === 'bandera' ? [e('bandera', 0, 0), ...el.filter((x) => Math.hypot(x.x, x.z) > 4.2 && x.t !== 'rio')] : el, tiempo: { expres: 60, contrarreloj: 120, asalto: 240, defensa: 170 }[modo] || 210, bio: Object.keys(BIOMAS)[Math.floor(n / 10) % 5], pend: r() < .25 ? (r() < .5 ? 3 : -3) : 0, tr: mezcla, td: mezcla, tipos, W: base > 14 ? 18 : 14 };
+  const m = { tit: MODOS[modo].n, modo, d: base + (epica ? 3 : 0), r: base + (epica ? 5 : 1) + (r() * 3 | 0), h, plan: ['ataca', 'aguanta', 'todos', 'goteo', 'espera'][(r() * 5) | 0], el: modo === 'emboscada' ? el.filter((x) => Math.hypot(x.x, x.z) > 5) : modo === 'bandera' ? [e('bandera', 0, 0), ...el.filter((x) => Math.hypot(x.x, x.z) > 4.2 && x.t !== 'rio')] : el, tiempo: { expres: 60, contrarreloj: 120, asalto: 240, defensa: 170 }[modo] || 210, bio: 'pradera', pend: r() < .25 ? (r() < .5 ? 3 : -3) : 0, tr: mezcla, td: mezcla, tipos, W: base > 14 ? 18 : 14 };
   if (modo === 'defensa') { m.muroYo = 1 + Math.min(4, Math.floor(n / 80)); m.r += 3; m.ol = Array.from({ length: m.r }, (_, i) => 2 + Math.floor(i / 3) * 17); } if (modo === 'asalto') { m.muroRival = 1 + Math.min(4, Math.floor(n / 80)); m.rm = 2; if (solo === null) m.td = [...mezcla, n >= 130 ? T : A]; else m.el = [...m.el, e('brasero', 0, -8)]; } if (modo === 'jefe') { m.jefe = epica ? 1.6 : 1.2; m.jt = n % 100 ? A : G; if (epica) { m.muroYo = 1 + Math.min(4, Math.floor(n / 150)); m.tiempo = 300; m.W = 18; m.tit = `La batalla del ${n}`; } }
   return m;
 }
-export function nivel(n, k = 1, sem = 0) { n = Math.max(1, n | 0); return arma(n, n <= ULTIMO ? MANO[n - 1] : generar(n, sem), k); }
+export function nivel(n, k = 1, sem = 0) { n = Math.max(1, n | 0); return arma(n, n <= ULTIMO ? MANO[n - 1] : CLAVE[n] || generar(n, sem), k); }
 // ---------- sala de pruebas: todas las tropas, para probar cómo se ganan unas a otras
 const PRUEBAS = [
   { tit: 'De todo un poco', d: 8, r: 8, td: [A, A, G, E, LN, C, H, G], tr: [A, G, G, E, LN, C, A, H], h: .5, el: [e('trinchera', -6, 2), e('colina', 6, -1)], tiempo: 200 },
@@ -81,3 +94,5 @@ const PRUEBAS = [
 ];
 export const NPRUEBAS = PRUEBAS.length;
 export function prueba(i) { const m = PRUEBAS[i], N = arma(20, { ...m, tipos: [A, G, E, LN, C, H, T] }); const g = (m.grande || 10) / tam(20); N.rival.forEach((x) => { x.n = Math.max(2, Math.round(x.n * g / (AJUSTE[20] || 1))); }); N.dados.forEach((x) => { x.n = Math.max(2, Math.round(x.n * g)); }); N.prueba = i; N.n = 20; N.semilla = 500 + i; N.premio = 0; return N; }
+// ---------- reto del día: el mismo para todos (sale de la fecha). Se juega solo con lo que te dan.
+export function reto(dia) { let h = 7; for (const c of dia) h = (h * 31 + c.charCodeAt(0)) >>> 0; const l = [8, 12, 15, 18, 20, 22, 24, 27, 28, 29, 55, 62, 70, 80, 90], n = l[h % l.length], N = nivel(n, 1.08); N.semilla = h % 99991; N.prueba = 'reto'; N.reto = true; N.tit = 'Reto del día'; N.sub = nivel(n).tit; N.premio = 0; return N; }
