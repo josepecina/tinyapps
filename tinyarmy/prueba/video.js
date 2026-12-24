@@ -1,7 +1,7 @@
-// TinyArmy P7 · el golpe final en vídeo, listo para compartir: graba la moviola en vertical con el logo y la música. Si el móvil no sabe grabar, no se nota: el botón no sale.
+// TinyArmy P8 · el golpe final en vídeo, listo para compartir: graba la moviola en vertical con el logo y la música. Si el móvil no sabe grabar, no se nota: el botón no sale.
 import { cinta, AC } from './sonido.js';
 let R = null, cv = null, x = null, trozos = [], logo = null, texto = '', ultimo = null; const W = 720, H = 1280;
-const TIPO = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+const TIPO = ['video/mp4;codecs=avc1.640028,mp4a.40.2', 'video/mp4;codecs=avc1.42E028,mp4a.40.2', 'video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
 export const puede = () => typeof MediaRecorder !== 'undefined' && !!HTMLCanvasElement.prototype.captureStream;
 export function empieza() { para(true); ultimo = null; if (!puede()) return; try { if (!cv) { cv = document.createElement('canvas'); cv.width = W; cv.height = H; x = cv.getContext('2d'); logo = new Image(); logo.src = 'iconos/nombre.webp'; } texto = ''; trozos = []; const s = cv.captureStream(30); if (cinta && AC) for (const t of cinta.stream.getAudioTracks()) s.addTrack(t); const mt = TIPO.find((t) => MediaRecorder.isTypeSupported(t)); R = new MediaRecorder(s, { mimeType: mt, videoBitsPerSecond: 7e6 }); R.ondataavailable = (e) => e.data.size && trozos.push(e.data); R.onstop = () => { if (!R?.tira && trozos.length) ultimo = new Blob(trozos, { type: (mt || 'video/webm').split(';')[0] }); R = null; dispatchEvent(new Event('video')); }; R.start(400); } catch (e) { R = null; } }
 export const rotulo = (t) => { texto = t; }, activo = () => !!R;
@@ -9,4 +9,8 @@ export function fotograma(gl) { if (!R) return; const a = gl.width / gl.height, 
   if (texto) { x.font = '700 104px Fredoka, sans-serif'; x.textAlign = 'center'; x.lineJoin = 'round'; x.lineWidth = 26; x.strokeStyle = texto === 'Derrota' ? '#8E2F48' : '#A9620C'; x.strokeText(texto, W / 2, 330); x.fillStyle = texto === 'Derrota' ? '#FFD9DF' : '#FFDF6B'; x.fillText(texto, W / 2, 330); } }
 export function para(tira = false) { if (R && R.state !== 'inactive') { R.tira = tira; try { R.stop(); } catch (e) {} } }
 export const hay = () => ultimo;
-export async function comparte() { if (!ultimo) return 'no'; const ext = ultimo.type.includes('mp4') ? 'mp4' : 'webm', f = new File([ultimo], `TinyArmy-golpe-final.${ext}`, { type: ultimo.type }); try { if (navigator.canShare?.({ files: [f] })) { await navigator.share({ files: [f], title: 'TinyArmy' }); return 'ok'; } } catch (e) { return 'no'; } const a = document.createElement('a'); a.href = URL.createObjectURL(ultimo); a.download = f.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); return 'baja'; }
+const archivo = () => new File([ultimo], `TinyArmy-golpe-final.${ultimo.type.includes('mp4') ? 'mp4' : 'webm'}`, { type: ultimo.type }); let url = null, de = null;
+export const enlace = () => { if (!ultimo) return ''; if (de !== ultimo) { if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(ultimo); de = ultimo; } return url; };
+export const sePuede = () => { try { return !!navigator.canShare?.({ files: [archivo()] }); } catch (e) { return false; } };
+export async function comparte() { try { await navigator.share({ files: [archivo()] }); return 'ok'; } catch (e) { return e?.name === 'AbortError' ? 'ok' : 'no'; } }
+export function guarda() { const a = document.createElement('a'); a.href = enlace(); a.download = archivo().name; a.click(); }
