@@ -15,6 +15,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>TinySave Prueba</title>
   <link rel="manifest" href="manifest.json">
+  <link rel="preload" as="script" href="main.dart.js">
   <style>html,body{margin:0;background:#FFFBF5}@media (prefers-color-scheme:dark){html,body{background:#26212C}}
 /* r49 · PANTALLA DE CARGA: la playa del icono, el nombre y una barra que siempre llega al final */
 #carga{position:fixed;inset:0;z-index:9;background:#45C4E8;overflow:hidden;transition:opacity .28s}
@@ -55,6 +56,6 @@
   if ('serviceWorker' in navigator) { navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }); }
   if (window.caches) { caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); }); }
 </script>
-  <script src="flutter_bootstrap.js?v=1798102812" async></script>
+  <script src="flutter_bootstrap.js?v=1798140118" async></script>
 </body>
 </html>
