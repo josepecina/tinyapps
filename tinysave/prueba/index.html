@@ -11,18 +11,50 @@
   <meta name="apple-mobile-web-app-title" content="TinySave Prueba">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <meta name="theme-color" content="#FFD3DF">
+  <meta name="theme-color" content="#1FA6DE">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>TinySave Prueba</title>
   <link rel="manifest" href="manifest.json">
-  <style>html,body{margin:0;background:#FFFBF5}@media (prefers-color-scheme:dark){html,body{background:#26212C}}</style>
+  <style>html,body{margin:0;background:#FFFBF5}@media (prefers-color-scheme:dark){html,body{background:#26212C}}
+/* r49 · PANTALLA DE CARGA: la playa del icono, el nombre y una barra que siempre llega al final */
+#carga{position:fixed;inset:0;z-index:9;background:#45C4E8;overflow:hidden;transition:opacity .28s}
+#carga picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#carga .n{position:absolute;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 10%);width:min(78vw,50vh)}
+#carga .b{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 5.5%);width:clamp(180px,56vw,420px);height:20px;padding:5px;box-sizing:content-box;background:#fff;border-radius:99px;box-shadow:0 3px 0 rgba(64,42,16,.33)}
+#carga .v{height:100%;background:#FFE9B0;border-radius:99px;overflow:hidden}
+#carga i{position:relative;display:block;height:100%;width:20px;min-width:20px;border-radius:99px;background:linear-gradient(#FFD84D,#F2A516)}
+#carga i:before{content:"";position:absolute;left:6px;right:22px;top:3px;height:4px;border-radius:9px;background:rgba(255,255,255,.55)}
+#carga i:after{content:"";position:absolute;right:0;top:0;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,#FFC93A 50%,#E19A0E 52% 62%,#FFC93A 64%)}
+</style>
 </head>
 <body>
+  <div id="carga">
+    <picture><source media="(min-aspect-ratio:92/100)" srcset="carga/carga_ancha.webp"><source media="(min-aspect-ratio:60/100)" srcset="carga/carga_tablet.webp"><img src="carga/carga.webp" alt=""></picture>
+    <img class="n" src="carga/logo_nombre.webp" alt="TinySave">
+    <div class="b"><div class="v"><i></i></div></div>
+  </div>
+  <script>
+  (function () {
+    var c = document.getElementById('carga'), i = c.querySelector('i'), p = 0, end = false, t0 = Date.now(), last = Date.now();
+    // mientras carga se acerca al 90 % sin pararse; cuando la app ya se ve, el resto entero y rápido. Nunca se queda a medias
+    function f() {
+      var n = Date.now(), dt = Math.min(60, n - last); last = n;
+      if (end) p += dt / 320 * (1 - p + .25); else p += (.9 - p) * (1 - Math.exp(-dt / 1700));
+      i.style.width = 'calc(20px + (100% - 20px) * ' + Math.min(1, p) + ')';
+      if (p >= 1) { setTimeout(function () { c.style.opacity = 0; c.style.pointerEvents = 'none'; setTimeout(function () { c.remove(); }, 300); }, 140); return; }
+      requestAnimationFrame(f);
+    }
+    requestAnimationFrame(f);
+    function fin() { end = true; }
+    window.addEventListener('flutter-first-frame', fin);
+    setTimeout(fin, 25000); // por si el aviso no llegara
+  })();
+  </script>
   <script>
   // Quita versiones antiguas guardadas por el navegador (para ver siempre lo último)
   if ('serviceWorker' in navigator) { navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }); }
   if (window.caches) { caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); }); }
 </script>
-  <script src="flutter_bootstrap.js?v=1798039592" async></script>
+  <script src="flutter_bootstrap.js?v=1798100345" async></script>
 </body>
 </html>
