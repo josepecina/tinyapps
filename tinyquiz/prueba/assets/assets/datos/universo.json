@@ -301,7 +301,8 @@
    "frase": "Pan, gatos y mercados",
    "color": "#D9825A",
    "x": 9.2,
-   "z": -5.3
+   "z": -5.3,
+   "abierto": true
   },
   {
    "id": "jeroglificos",
@@ -309,7 +310,8 @@
    "frase": "Los dibujos que hablan",
    "color": "#2FB3A8",
    "x": 9.2,
-   "z": 5.3
+   "z": 5.3,
+   "abierto": true
   },
   {
    "id": "momias",
@@ -317,7 +319,8 @@
    "frase": "Tumbas, tesoros y vendas",
    "color": "#7C93B8",
    "x": 0,
-   "z": 10.6
+   "z": 10.6,
+   "abierto": true
   },
   {
    "id": "dioses",
@@ -325,7 +328,8 @@
    "frase": "Ra, Anubis, Isis y los demás",
    "color": "#F2694F",
    "x": -9.2,
-   "z": 5.3
+   "z": 5.3,
+   "abierto": true
   },
   {
    "id": "monumentos",
@@ -333,7 +337,8 @@
    "frase": "Pirámides, templos y colosos",
    "color": "#C98450",
    "x": -9.2,
-   "z": -5.3
+   "z": -5.3,
+   "abierto": true
   }
  ]
 }

@@ -5,6 +5,7 @@
   "tono": "#FFC9A6",
   "senda": "#FFCF66",
   "roca": 1,
+  "suelo": 1,
   "niebla": "#F7C9A2",
   "niveles": [
    {
@@ -31,51 +32,51 @@
     "id": "fa_keops",
     "nombre": "La corte de Keops",
     "reino": "Faraones",
-    "juego": "¿Más o menos?",
+    "juego": "Balanza",
     "x": -1.6,
     "z": -32,
     "foto": "f_piramide",
-    "texto": "Barcos bajo la arena, un sobrino curioso y la obra más grande del mundo."
+    "texto": "Bloques, barcos y tesoros. Pon dos cosas en la balanza y di cuál pesa más."
    },
    {
     "id": "fa_hatshepsut",
     "nombre": "Las terrazas de Hatshepsut",
     "reino": "Faraones",
-    "juego": "Trivial",
+    "juego": "Línea viva",
     "x": 1.2,
     "z": -48,
     "foto": "f_hatshepsut",
-    "texto": "Fue reina, fue faraón y se puso barba postiza. ¿Qué sabes de ella?"
+    "texto": "Fue reina, fue faraón y mandó barcos a Punt. Cuelga la historia en su cuerda."
    },
    {
     "id": "fa_akenaton",
     "nombre": "La ciudad del Sol",
     "reino": "Faraones",
-    "juego": "El intruso",
+    "juego": "El mentiroso",
     "x": -1.4,
     "z": -64,
     "foto": "f_amarna",
-    "texto": "Akenatón cambió a todos los dioses por uno. Aquí algo no encaja: encuéntralo."
+    "texto": "Akenatón cambió a todos los dioses por uno. Aquí alguien se inventa cosas: píllalo."
    },
    {
     "id": "fa_tut",
     "nombre": "El trono de Tutankamón",
     "reino": "Faraones",
-    "juego": "Verdad o mito",
+    "juego": "Excavación",
     "x": 1.6,
     "z": -79,
     "foto": "f_tesoro",
-    "texto": "Mandó con nueve años y durmió 3.200 escondido. Separa la verdad de la leyenda."
+    "texto": "Mandó con nueve años y durmió 3.200 escondido. Coge la brocha y desentierra su tesoro."
    },
    {
     "id": "fa_ramses",
     "nombre": "Ramsés y su carro",
     "reino": "Faraones",
-    "juego": "Empareja",
+    "juego": "¿Dónde estoy?",
     "x": -1.2,
     "z": -95,
     "foto": "f_abusimbel",
-    "texto": "Un rey con cien hijos, mil estatuas y una batalla que contó a su manera."
+    "texto": "Tenía ciudades y templos por todo Egipto. Sube al carro y clávalos en el mapa."
    },
    {
     "id": "fa_nubia",
@@ -91,11 +92,11 @@
     "id": "fa_alejandro",
     "nombre": "La puerta de Alejandro",
     "reino": "Faraones",
-    "juego": "Pistas",
+    "juego": "La palabra",
     "x": -1.0,
     "z": -125,
     "foto": "f_alejandro",
-    "texto": "Llegó un joven de Macedonia y empezó la última familia de faraones."
+    "texto": "Llegó un joven de Macedonia y todo cambió. Descubre la palabra antes de que caiga la torre."
    },
    {
     "id": "fa_trono",
@@ -106,6 +107,553 @@
     "z": -141,
     "foto": "f_tronorey",
     "texto": "Tres mil años de reyes te miran. Demuestra que mereces la corona doble."
+   }
+  ]
+ },
+ "momias": {
+  "nombre": "Momias",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#F2C24E",
+  "roca": 0,
+  "suelo": 2,
+  "niebla": "#2A2350",
+  "luz": [
+   "#A8A0F0",
+   "#C07848",
+   1.35,
+   "#FFD9A8",
+   1.75,
+   "#2B2558",
+   "#17143A",
+   0.8
+  ],
+  "altas": 0,
+  "niveles": [
+   {
+    "id": "mo_taller",
+    "nombre": "El taller de Anubis",
+    "reino": "Momias",
+    "juego": "Ordena",
+    "x": -1.2,
+    "z": -4,
+    "foto": "f_taller",
+    "texto": "Setenta días, sal, resina y mucha paciencia. Pon en orden lo que hacían aquí."
+   },
+   {
+    "id": "mo_canopos",
+    "nombre": "Los cuatro vasos",
+    "reino": "Momias",
+    "juego": "Memoria",
+    "x": 1.4,
+    "z": -19.5,
+    "foto": "f_canopos4",
+    "texto": "Cada órgano en su vaso y cada vaso con su guardián. ¿Te acuerdas de dónde estaba cada cosa?"
+   },
+   {
+    "id": "mo_vendas",
+    "nombre": "La sala de las vendas",
+    "reino": "Momias",
+    "juego": "Cifras",
+    "x": -1.2,
+    "z": -35,
+    "foto": "f_vendas",
+    "texto": "Metros de lino, kilos de sal y días de espera. Aquí todo se mide: afina."
+   },
+   {
+    "id": "mo_ataudes",
+    "nombre": "Los ataúdes de oro",
+    "reino": "Momias",
+    "juego": "Restaura",
+    "x": 1.4,
+    "z": -50.5,
+    "foto": "f_sarcofagos",
+    "texto": "Uno dentro de otro, como muñecas. La pintura se ha roto: recompón cada imagen."
+   },
+   {
+    "id": "mo_amuletos",
+    "nombre": "El muro de los amuletos",
+    "reino": "Momias",
+    "juego": "Pistas",
+    "x": -1.4,
+    "z": -66,
+    "foto": "f_amuletos",
+    "texto": "Cada uno protegía de una cosa. Con pocas pistas, di qué es."
+   },
+   {
+    "id": "mo_animales",
+    "nombre": "Los animales vendados",
+    "reino": "Momias",
+    "juego": "El mentiroso",
+    "x": 1.4,
+    "z": -81,
+    "foto": "f_animales",
+    "texto": "Gatos, ibis, toros y hasta escarabajos. Uno de los tres se lo inventa."
+   },
+   {
+    "id": "mo_ushebtis",
+    "nombre": "El ejército azul",
+    "reino": "Momias",
+    "juego": "¿Más o menos?",
+    "x": -1.4,
+    "z": -96.5,
+    "foto": "f_ushebtis",
+    "texto": "Muñecos que trabajaban por ti en el más allá. ¿Cuántos? ¿Más o menos?"
+   },
+   {
+    "id": "mo_escaner",
+    "nombre": "La momia en el hospital",
+    "reino": "Momias",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -112,
+    "foto": "f_laboratorio",
+    "texto": "Hoy se miran sin quitar ni una venda. ¿Qué es verdad y qué es de película?"
+   },
+   {
+    "id": "mo_camara",
+    "nombre": "La cámara secreta",
+    "reino": "Momias",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -128.5,
+    "foto": "f_camara",
+    "texto": "Detrás de esta puerta sellada duerme alguien muy importante. Diez pruebas y es tuya."
+   }
+  ]
+ },
+ "dioses": {
+  "nombre": "Dioses",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#FFD25E",
+  "roca": 0,
+  "suelo": 3,
+  "nubes": 1,
+  "niebla": "#FBD9E6",
+  "agua": [
+   "#FFFFFF",
+   "#F2B4D4",
+   "#9CC2F6"
+  ],
+  "niveles": [
+   {
+    "id": "di_ra",
+    "nombre": "La barca de Ra",
+    "reino": "Dioses",
+    "juego": "Trivial",
+    "x": 1.4,
+    "z": -4,
+    "foto": "f_ra",
+    "texto": "Cada mañana el Sol sale en barca. Súbete y demuestra lo que sabes del jefe de todos."
+   },
+   {
+    "id": "di_nut",
+    "nombre": "El arco de Nut",
+    "reino": "Dioses",
+    "juego": "De qué color es",
+    "x": -1.4,
+    "z": -17.4,
+    "foto": "f_nut",
+    "texto": "Ella es el cielo; él, la tierra. Y cada dios tiene su color: moja el pincel."
+   },
+   {
+    "id": "di_osiris",
+    "nombre": "El trono de Osiris",
+    "reino": "Dioses",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -30.8,
+    "foto": "f_osiris",
+    "texto": "Lo engañaron, lo partieron y volvió. Pon su historia en orden."
+   },
+   {
+    "id": "di_isis",
+    "nombre": "Las alas de Isis",
+    "reino": "Dioses",
+    "juego": "Pistas",
+    "x": -1.4,
+    "z": -44.2,
+    "foto": "f_isis",
+    "texto": "La maga más lista de Egipto te da tres pistas. ¿De quién habla?"
+   },
+   {
+    "id": "di_horus",
+    "nombre": "La mirada de Horus",
+    "reino": "Dioses",
+    "juego": "El intruso",
+    "x": 1.4,
+    "z": -57.6,
+    "foto": "f_horus",
+    "texto": "El halcón lo ve todo. ¿Ves tú lo que no encaja?"
+   },
+   {
+    "id": "di_seth",
+    "nombre": "La tormenta de Seth",
+    "reino": "Dioses",
+    "juego": "Verdad o mito",
+    "x": -1.4,
+    "z": -71,
+    "foto": "f_seth",
+    "texto": "El dios del lío mezcla verdades y trolas. Sepáralas entre los rayos."
+   },
+   {
+    "id": "di_hathor",
+    "nombre": "La fiesta de Hathor",
+    "reino": "Dioses",
+    "juego": "Memoria",
+    "x": 1.4,
+    "z": -84.4,
+    "foto": "f_hathor",
+    "texto": "Música, baile y doce cartas boca abajo. Encuentra las parejas."
+   },
+   {
+    "id": "di_sobek",
+    "nombre": "El estanque de Sobek",
+    "reino": "Dioses",
+    "juego": "¿Dónde estoy?",
+    "x": -1.4,
+    "z": -97.8,
+    "foto": "f_sobek",
+    "texto": "Cada dios tenía su casa. Clava la chincheta donde está su templo."
+   },
+   {
+    "id": "di_bastet",
+    "nombre": "Los cojines de Bastet",
+    "reino": "Dioses",
+    "juego": "El mentiroso",
+    "x": 1.4,
+    "z": -111.2,
+    "foto": "f_bastet",
+    "texto": "La gata sabe quién miente. ¿Y tú?"
+   },
+   {
+    "id": "di_thot",
+    "nombre": "La biblioteca de Thot",
+    "reino": "Dioses",
+    "juego": "La palabra",
+    "x": -1.4,
+    "z": -124.6,
+    "foto": "f_thot2",
+    "texto": "El dios que inventó las letras esconde una palabra. Sácala letra a letra."
+   },
+   {
+    "id": "di_juicio",
+    "nombre": "El juicio de Osiris",
+    "reino": "Dioses",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -138,
+    "foto": "f_juicio",
+    "texto": "Tu corazón en un plato y una pluma en el otro. Diez pruebas para pasar."
+   }
+  ]
+ },
+ "jeroglificos": {
+  "nombre": "Jeroglíficos",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#D9543C",
+  "roca": 0,
+  "suelo": 4,
+  "niebla": "#F6DFAE",
+  "agua": [
+   "#5B7FD6",
+   "#2A3F96",
+   "#17235E"
+  ],
+  "niveles": [
+   {
+    "id": "je_rosetta",
+    "nombre": "La piedra Rosetta",
+    "reino": "Jeroglíficos",
+    "juego": "Línea viva",
+    "x": -1.4,
+    "z": -4,
+    "foto": "f_rosetta",
+    "texto": "Una piedra rota abrió la puerta. Cuelga en su cuerda la historia de la escritura."
+   },
+   {
+    "id": "je_letras",
+    "nombre": "El patio de las letras",
+    "reino": "Jeroglíficos",
+    "juego": "Jeroglíficos",
+    "x": 1.4,
+    "z": -20,
+    "foto": "f_letras",
+    "texto": "Un buitre, un pie, una boca… Con la chuleta, ¿sabes leerlo?"
+   },
+   {
+    "id": "je_animales",
+    "nombre": "El zoo escrito",
+    "reino": "Jeroglíficos",
+    "juego": "El intruso",
+    "x": -1.4,
+    "z": -36,
+    "foto": "f_zooescrito",
+    "texto": "Más de cien signos son animales. Tres van juntos y uno se ha colado."
+   },
+   {
+    "id": "je_cartucho",
+    "nombre": "El cartucho del rey",
+    "reino": "Jeroglíficos",
+    "juego": "La palabra",
+    "x": 1.4,
+    "z": -52,
+    "foto": "f_cartuchorey",
+    "texto": "Un nombre escondido dentro de una cuerda. Descúbrelo letra a letra."
+   },
+   {
+    "id": "je_escriba",
+    "nombre": "La mesa del escriba",
+    "reino": "Jeroglíficos",
+    "juego": "Trivial",
+    "x": -1.4,
+    "z": -68,
+    "foto": "f_mesaescriba",
+    "texto": "Tinta negra, tinta roja y mucha espalda. ¿Serías buen escriba?"
+   },
+   {
+    "id": "je_numeros",
+    "nombre": "El jardín de los números",
+    "reino": "Jeroglíficos",
+    "juego": "Cifras",
+    "x": 1.4,
+    "z": -84,
+    "foto": "f_numeros",
+    "texto": "Un loto vale mil y una rana, cien mil. Afina los números."
+   },
+   {
+    "id": "je_champollion",
+    "nombre": "El despacho de Champollion",
+    "reino": "Jeroglíficos",
+    "juego": "El mentiroso",
+    "x": -1.4,
+    "z": -100,
+    "foto": "f_champollion",
+    "texto": "Tardó años y se desmayó al conseguirlo. Dos dicen la verdad y uno se lo inventa."
+   },
+   {
+    "id": "je_casa",
+    "nombre": "La Casa de la Vida",
+    "reino": "Jeroglíficos",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -117,
+    "foto": "f_casavida",
+    "texto": "Aquí se guardaba todo lo que sabía Egipto. Diez pruebas para entrar."
+   }
+  ]
+ },
+ "vida": {
+  "nombre": "Vida diaria",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#EBC58A",
+  "roca": 0,
+  "suelo": 6,
+  "niebla": "#E4F4D8",
+  "niveles": [
+   {
+    "id": "vi_casa",
+    "nombre": "La casa de adobe",
+    "reino": "Vida diaria",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -4,
+    "foto": "f_casavi",
+    "texto": "Se dormía en la azotea y el gato mandaba. ¿Cómo se vivía de verdad?"
+   },
+   {
+    "id": "vi_mercado",
+    "nombre": "El mercado",
+    "reino": "Vida diaria",
+    "juego": "Balanza",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_mercado",
+    "texto": "Sin monedas: todo se cambiaba pesando. ¿Qué pesa más?"
+   },
+   {
+    "id": "vi_pan",
+    "nombre": "Pan y cerveza",
+    "reino": "Vida diaria",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_panaderia",
+    "texto": "Lo que comía todo el mundo, cada día. Pon los pasos en orden."
+   },
+   {
+    "id": "vi_escuela",
+    "nombre": "La escuela",
+    "reino": "Vida diaria",
+    "juego": "Trivial",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_escuela",
+    "texto": "Había que copiar, copiar y copiar. ¿Te sabes la lección?"
+   },
+   {
+    "id": "vi_moda",
+    "nombre": "El tocador",
+    "reino": "Vida diaria",
+    "juego": "De qué color es",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_tocador",
+    "texto": "Ojos negros, lino blanco y collares de mil colores. Elige el bote."
+   },
+   {
+    "id": "vi_juegos",
+    "nombre": "La plaza de los juegos",
+    "reino": "Vida diaria",
+    "juego": "Memoria",
+    "x": -1.4,
+    "z": -76,
+    "foto": "f_plazajuegos",
+    "texto": "Senet, pelotas y un hipopótamo con ruedas. Busca las parejas."
+   },
+   {
+    "id": "vi_medico",
+    "nombre": "La casa del médico",
+    "reino": "Vida diaria",
+    "juego": "El mentiroso",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_medico",
+    "texto": "Miel, ajo y algún conjuro. Uno de estos remedios es mentira."
+   },
+   {
+    "id": "vi_taller",
+    "nombre": "La calle de los artesanos",
+    "reino": "Vida diaria",
+    "juego": "El intruso",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_artesanos",
+    "texto": "Oro, barro, madera y vidrio. ¿Qué sobra en cada taller?"
+   },
+   {
+    "id": "vi_campo",
+    "nombre": "El campo",
+    "reino": "Vida diaria",
+    "juego": "Cifras",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_campo",
+    "texto": "La crecida, la siembra y la cosecha. Calcula a ojo."
+   },
+   {
+    "id": "vi_fiesta",
+    "nombre": "La gran fiesta",
+    "reino": "Vida diaria",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_fiesta",
+    "texto": "Música, flores y la barca del dios por las calles. Diez pruebas y a bailar."
+   }
+  ]
+ },
+ "monumentos": {
+  "nombre": "Monumentos",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#E8A868",
+  "roca": 0,
+  "suelo": 5,
+  "niebla": "#F4EFE0",
+  "niveles": [
+   {
+    "id": "mn_cantera",
+    "nombre": "La cantera",
+    "reino": "Monumentos",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -4,
+    "foto": "f_cantera2",
+    "texto": "Todo empieza aquí: a golpe de piedra contra piedra. Pon la obra en orden."
+   },
+   {
+    "id": "mn_rampa",
+    "nombre": "La pirámide a medias",
+    "reino": "Monumentos",
+    "juego": "¿Más o menos?",
+    "x": -1.4,
+    "z": -19,
+    "foto": "f_rampa",
+    "texto": "Rampas, trineos y mucha cerveza. ¿Cuántos bloques? ¿Más o menos?"
+   },
+   {
+    "id": "mn_esfinge",
+    "nombre": "La Esfinge de colores",
+    "reino": "Monumentos",
+    "juego": "Restaura",
+    "x": 1.4,
+    "z": -34,
+    "foto": "f_esfingecolor",
+    "texto": "Estaba pintada, y le falta la nariz. Recompón los trozos."
+   },
+   {
+    "id": "mn_columnas",
+    "nombre": "El bosque de columnas",
+    "reino": "Monumentos",
+    "juego": "Verdad o mito",
+    "x": -1.4,
+    "z": -49,
+    "foto": "f_bosquecolumnas",
+    "texto": "Cien personas caben encima de una sola columna. ¿O no?"
+   },
+   {
+    "id": "mn_abusimbel",
+    "nombre": "El templo que se mudó",
+    "reino": "Monumentos",
+    "juego": "Línea viva",
+    "x": 1.4,
+    "z": -64,
+    "foto": "f_mudanza",
+    "texto": "Lo cortaron en mil trozos y lo subieron. Cuelga cada monumento en su fecha."
+   },
+   {
+    "id": "mn_obelisco",
+    "nombre": "El obelisco tumbado",
+    "reino": "Monumentos",
+    "juego": "Cifras",
+    "x": -1.4,
+    "z": -79,
+    "foto": "f_obelisco2",
+    "texto": "El más grande se agrietó antes de levantarse. Afina las medidas."
+   },
+   {
+    "id": "mn_faro",
+    "nombre": "El Faro y las maravillas",
+    "reino": "Monumentos",
+    "juego": "Adivina la imagen",
+    "x": 1.4,
+    "z": -94,
+    "foto": "f_maravillas",
+    "texto": "Se veía desde muy lejos. ¿Y tú, lo reconoces de lejos?"
+   },
+   {
+    "id": "mn_museo",
+    "nombre": "El gran museo",
+    "reino": "Monumentos",
+    "juego": "Trivial",
+    "x": -1.4,
+    "z": -109,
+    "foto": "f_museo",
+    "texto": "Hoy todo se cuida aquí, detrás de un cristal. ¿Te sabes la visita?"
+   },
+   {
+    "id": "mn_colosos",
+    "nombre": "Los colosos que cantan",
+    "reino": "Monumentos",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -126,
+    "foto": "f_memnon",
+    "texto": "Dos gigantes sentados que silbaban al amanecer. Diez pruebas delante de ellos."
    }
   ]
  }
