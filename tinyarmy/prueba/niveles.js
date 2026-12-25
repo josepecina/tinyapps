@@ -89,7 +89,7 @@ export const CLAVE = {
   200: { tit: 'La batalla del 200', modo: 'jefe', d: 10, r: 12, h: .48, plan: 'ataca', jefe: 1.6, jt: G, td: [E, A, LN, G, A, A, LN], tr: [G, A, E, A], tipos: [A, G, E, LN], el: [e('rio', 0, 0), e('colina', -8, 7, { r: 3.4, h: 1.8 }), e('tambor', 7, 7)], tiempo: 280, W: 18, muroYo: 2, nu: 'Batalla épica' }, 240: { tit: 'Llega la caballería', d: 7, r: 8, h: .46, plan: 'todos', td: [C, A, A, LN, G, C, A], tr: [A, G, A], tipos: [A, G, E, LN, C], el: [], tiempo: 200, nu: 'Caballería' },
   300: { tit: 'Rey de la Pradera', modo: 'asalto', d: 11, r: 11, h: .5, plan: 'goteo', muroRival: 1, rm: 3, td: [E, A, LN, G, A, A, C], tr: [A, G, A, E], tipos: [A, G, E, LN, C], el: [e('brasero', -5, -7), e('brasero', 5, -7), e('mantelete', 0, -8), e('tambor', 0, 6)], tiempo: 420, W: 18, nu: 'Conquista la región' },
 };
-export const ULTIMO = MANO.length, TOTAL = 300, NUEVO = { 1: 'Atacar', 6: 'Aguantar', 11: 'Retirada', 16: 'Muro de tierra', 21: 'La colina', 25: 'Reagrupar', 28: 'Contrarreloj', 30: 'Rodear', 33: 'Emboscada', 35: 'Hierba alta', 39: 'El río', 41: 'El viento', 43: 'Cesta de flechas', 46: 'Guerreros', 10: 'Capitán' };
+export const ULTIMO = MANO.length, TOTAL = 300, NUEVO = { 1: 'Avanzar', 6: 'Aguantar', 11: 'Retirada', 16: 'Muro de tierra', 21: 'La colina', 25: 'Reagrupar', 28: 'Contrarreloj', 30: 'Rodear', 33: 'Emboscada', 35: 'Hierba alta', 39: 'El río', 41: 'El viento', 43: 'Cesta de flechas', 46: 'Guerreros', 10: 'Capitán' };
 export const jugable = (n) => n <= ULTIMO || !!CLAVE[n];
 function arma(n, m, k = 1) {
   const tm = tam(n), f = (AJUSTE[n] ?? 1) * k, r = [], tipos = m.tr || [A]; const nr = m.r;
