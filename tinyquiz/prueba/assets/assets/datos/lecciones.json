@@ -34,19 +34,19 @@
      "t": "Tenían reglas gigantes de piedra, los nilómetros, para medir cuánto subía el agua. Si subía bien, ese año habría pan.",
      "a": "arriba",
      "f": "f_columna",
-     "p": "nilo/rio@-60:agua"
+     "p": "nilo/puerto:cerca"
     },
     {
      "t": "El año tenía tres estaciones, y la primera se llamaba «inundación». Las otras dos eran «siembra» y «cosecha».",
      "a": "explica",
      "f": "f_trigal",
-     "p": "vida/campo:cerca"
+     "p": "nilo/aldea:alto"
     },
     {
      "t": "Pescaban, se bañaban… y miraban muy bien antes de meter el pie. ¡Había cocodrilos e hipopótamos!",
      "a": "asusta",
      "f": "f_cocodrilo",
-     "p": "nilo/rio@-36:cerca"
+     "p": "nilo/vivo@hipo:cerca"
     },
     {
      "t": "Hoy ya no se inunda: la gran presa de Asuán guarda el agua desde 1970.",
@@ -78,7 +78,7 @@
      "t": "El corazón se quedaba dentro. Creían que con él se pensaba y se recordaba.",
      "a": "senala",
      "f": "f_pesaje",
-     "p": "momias/taller:cerca"
+     "p": "momias/mesa:alto"
     },
     {
      "t": "El pulmón, el hígado, el estómago y el intestino iban a cuatro botes: los vasos canopos.",
@@ -90,7 +90,7 @@
      "t": "El truco para secarla era el natrón, una sal que se recogía en lagos secos. La cubrían entera durante unos 40 días.",
      "a": "arriba",
      "f": "f_jarra",
-     "p": "momias/taller:bajo"
+     "p": "momias/taller:alto"
     },
     {
      "t": "Luego, vendas y más vendas de lino. ¡Cientos de metros! Y entre una y otra, amuletos de la suerte.",
@@ -128,7 +128,7 @@
      "t": "Su familia era griega. Dicen que ella fue la primera de los suyos que se molestó en aprender egipcio.",
      "a": "aplaude",
      "f": "f_cartucho",
-     "p": "nilo/palacio"
+     "p": "nilo/palacio:alto"
     },
     {
      "t": "Hablaba un montón de lenguas y casi nunca necesitaba traductor.",
@@ -146,13 +146,13 @@
      "t": "Tuvo un hijo con César. Lo llamaban Cesarión, que quiere decir «pequeño César».",
      "a": "explica",
      "f": "f_trono",
-     "p": "nilo/palacio:cerca:tarde"
+     "p": "nilo/vivo@gato:cerca"
     },
     {
      "t": "Era Cleopatra… ¡séptima! Antes que ella hubo otras seis en la familia.",
      "a": "rie",
      "f": "f_espejo",
-     "p": "nilo/palacio:gira"
+     "p": "nilo/palmera2:lejos:alto"
     },
     {
      "t": "Vivía en Alejandría, junto a una torre altísima con fuego arriba: el Faro, una de las siete maravillas.",
@@ -164,7 +164,7 @@
      "t": "Cuando murió, en el año 30 antes de Cristo, se acabaron los faraones. Egipto pasó a ser de Roma.",
      "a": "triste",
      "f": "f_coloso",
-     "p": "nilo/palacio:tarde:lejos"
+     "p": "nilo/puerto:tarde:alto"
     }
    ]
   },
@@ -184,13 +184,13 @@
      "t": "Murió con unos diecinueve. Fue un rey poco importante… hasta que encontraron su tumba.",
      "a": "triste",
      "f": "f_faraon",
-     "p": "faraones/tesoro:bajo"
+     "p": "faraones/trono:cerca"
     },
     {
      "t": "La descubrió Howard Carter en 1922, tras años buscando. Un escalón bajo la arena dio la pista.",
      "a": "senala",
      "f": "f_valle",
-     "p": "faraones/tesoro:lejos:alto"
+     "p": "faraones/trono:lejos:alto"
     },
     {
      "t": "Miró por un agujerito con una vela. «¿Ve algo?», le preguntaron. «Sí… cosas maravillosas».",
@@ -202,13 +202,13 @@
      "t": "Dentro había más de 5.000 objetos: camas, carros, juegos, ropa, ¡y hasta calzoncillos de lino!",
      "a": "rie",
      "f": "f_carro",
-     "p": "faraones/tesoro:gira"
+     "p": "faraones/tesoro:lejos:alto"
     },
     {
      "t": "Su máscara es de oro macizo: pesa unos diez kilos.",
      "a": "arriba",
      "f": "f_mascara",
-     "p": "faraones/tesoro:cerca"
+     "p": "faraones/esfinge_m:cerca"
     },
     {
      "t": "Tenía un puñal hecho con hierro caído del cielo: venía de un meteorito.",
@@ -220,7 +220,7 @@
      "t": "Se llevó unos 130 bastones. Los médicos creen que cojeaba de un pie.",
      "a": "piensa",
      "f": "f_cayado",
-     "p": "faraones/tesoro:izq"
+     "p": "faraones/vivo@gato:cerca"
     }
    ]
   },
@@ -234,7 +234,7 @@
      "t": "No las hicieron esclavos con látigos ni extraterrestres. Fueron obreros egipcios que cobraban en pan y cerveza.",
      "a": "enfada",
      "f": "f_piramide",
-     "p": "monumentos/rampa"
+     "p": "monumentos/cantera2:lejos:alto"
     },
     {
      "t": "La de Keops tiene unos 2,3 millones de bloques. Y muchos pesan como un coche… ¡o como dos!",
@@ -252,7 +252,7 @@
      "t": "Antes no eran marrones: estaban forradas de piedra blanca y lisa, y brillaban con el sol.",
      "a": "estrella",
      "f": "f_piramide",
-     "p": "monumentos/rampa:bajo:dia"
+     "p": "monumentos/obelisco2:bajo:dia"
     },
     {
      "t": "La primera fue la de Zoser, con seis escalones. La ideó Imhotep, que después acabó siendo ¡un dios!",
@@ -264,7 +264,7 @@
      "t": "Para mover las piedras mojaban la arena delante del trineo: así resbala muchísimo mejor.",
      "a": "guina",
      "f": "f_jarra",
-     "p": "monumentos/trineo_"
+     "p": "monumentos/rampa:bajo"
     },
     {
      "t": "Junto a la Gran Pirámide enterraron un barco entero, desmontado en más de 1.200 piezas.",
@@ -276,7 +276,7 @@
      "t": "Los obreros tenían su pueblo al lado, con panaderías y médicos. Si se rompían un hueso, se lo curaban.",
      "a": "aplaude",
      "f": "f_casa",
-     "p": "monumentos/cantera2:alto"
+     "p": "monumentos/casa_m:alto"
     }
    ]
   },
@@ -326,13 +326,13 @@
      "t": "Jepri era un escarabajo que empujaba el Sol cada mañana, como los de verdad empujan su bolita de caca.",
      "a": "cosquillas",
      "f": "f_escarabajo",
-     "p": "dioses/ra:alto"
+     "p": "dioses/arcoiris:lejos:alto"
     },
     {
      "t": "Tueris parecía una hipopótama con cara de pocos amigos, pero protegía a los bebés.",
      "a": "aplaude",
      "f": "f_hipo",
-     "p": "dioses/sobek:lejos"
+     "p": "dioses/bastet:alto"
     }
    ]
   },
@@ -352,7 +352,7 @@
      "t": "Había más de 700. ¡Y tú quejándote del abecedario!",
      "a": "rie",
      "f": "f_escriba",
-     "p": "jeroglificos/zooescrito"
+     "p": "jeroglificos/zooescrito:alto"
     },
     {
      "t": "Se leen hacia donde miran las caras. Si los pájaros miran a la izquierda, empiezas por la izquierda.",
@@ -370,7 +370,7 @@
      "t": "Durante más de mil años nadie supo leerlos. Eran un misterio total.",
      "a": "piensa",
      "f": "f_obelisco",
-     "p": "jeroglificos/rosetta:bajo"
+     "p": "jeroglificos/secadero:alto"
     },
     {
      "t": "La llave fue la piedra Rosetta: el mismo texto en tres escrituras, y una era griego.",
@@ -408,7 +408,7 @@
      "t": "El pan llevaba arena sin querer. Por eso tenían los dientes gastadísimos.",
      "a": "triste",
      "f": "f_pan",
-     "p": "vida/panaderia:cerca"
+     "p": "vida/horno:cerca"
     },
     {
      "t": "Dormían en la azotea en verano, porque dentro no había quien parase de calor.",
@@ -426,13 +426,13 @@
      "t": "Los niños iban con la cabeza afeitada, menos un mechón a un lado. Así nada de piojos.",
      "a": "rie",
      "f": "f_abanico",
-     "p": "vida/escuela"
+     "p": "vida/escuela:alto"
     },
     {
      "t": "Su juego favorito era el senet, un tablero de treinta casillas. Tutankamón se llevó varios a la tumba.",
      "a": "explica",
      "f": "f_senet",
-     "p": "vida/plazajuegos"
+     "p": "vida/plazajuegos:alto"
     },
     {
      "t": "La primera huelga que conocemos la hicieron ellos, hace unos 3.100 años: no les llegaba la comida y se sentaron.",
@@ -445,6 +445,62 @@
      "a": "cosquillas",
      "f": "f_jaima",
      "p": "vida/casavi:cerca"
+    }
+   ]
+  },
+  {
+   "id": "animales",
+   "titulo": "Los vecinos del río",
+   "foto": "f_hipo",
+   "color": "#3FA9C9",
+   "datos": [
+    {
+     "t": "El hipopótamo parece un sofá con patas, pero era el animal más temido del Nilo. ¡Corre más que tú!",
+     "a": "asusta",
+     "f": "f_hipo",
+     "p": "nilo/vivo@hipo:cerca"
+    },
+    {
+     "t": "El cocodrilo toma el sol con la boca abierta. No es de mal genio: así se refresca.",
+     "a": "sorprende",
+     "f": "f_cocodrilo",
+     "p": "nilo/vivo@cocodrilo:cerca:alto"
+    },
+    {
+     "t": "El ibis metía el pico curvo en el barro buscando la cena. A los egipcios les recordaba a un escriba con su pluma.",
+     "a": "explica",
+     "f": "f_thot",
+     "p": "nilo/vivo@garza:cerca"
+    },
+    {
+     "t": "En un cuadro muy antiguo se ve a un gato cazando patos… para su dueño. O eso creía el dueño.",
+     "a": "guina",
+     "f": "f_gato",
+     "p": "nilo/vivo@gato#1:cerca"
+    },
+    {
+     "t": "Los leones vivían en el desierto de al lado. Por eso hasta la Esfinge tiene cuerpo de león.",
+     "a": "senala",
+     "f": "f_esfinge",
+     "p": "nilo/esfinge:lejos:alto"
+    },
+    {
+     "t": "¿Y los camellos? Llegaron tardísimo. Los que hicieron las pirámides no los usaron nunca: iban con burros.",
+     "a": "rie",
+     "f": "f_camello",
+     "p": "nilo/camello:cerca"
+    },
+    {
+     "t": "Entre los papiros había nidos, ranas y peces. Un pantano era el supermercado del pueblo.",
+     "a": "explica",
+     "f": "f_papiro",
+     "p": "nilo/papiro:alto"
+    },
+    {
+     "t": "Ahora mira desde arriba. ¿Cuántos animales encuentras tú?",
+     "a": "arriba",
+     "f": "f_barca",
+     "p": "nilo/rio@-48:lejos:alto"
     }
    ]
   }
@@ -460,7 +516,7 @@
      "t": "Antes de los faraones había dos países: el Alto y el Bajo Egipto. Y se llevaban regular.",
      "a": "explica",
      "f": "f_ruinas",
-     "p": "faraones/paleta:lejos"
+     "p": "faraones/keops:lejos:alto"
     },
     {
      "t": "Hace unos 5.100 años, el rey Narmer los juntó. Es el primero de una lista de tres mil años.",
@@ -478,7 +534,7 @@
      "t": "Por un lado lleva la corona blanca, la del sur. Por el otro, la roja, la del norte.",
      "a": "arriba",
      "f": "f_corona",
-     "p": "faraones/paleta:gira"
+     "p": "faraones/esfinge_m:cerca"
     },
     {
      "t": "Las dos juntas forman la corona doble. Nadie ha encontrado nunca una de verdad.",
@@ -496,7 +552,7 @@
      "t": "El cayado era para guiar a su gente, como un pastor. El látigo, para espantar lo malo.",
      "a": "senala_d",
      "f": "f_cayado",
-     "p": "faraones/obelisco_m"
+     "p": "faraones/zoser:alto"
     },
     {
      "t": "La palabra «faraón» quería decir «casa grande». ¡Como llamar «palacio» a tu rey!",
@@ -528,13 +584,13 @@
      "t": "En vez de guerras, prefirió viajes. Mandó cinco barcos a un país lejano: Punt.",
      "a": "senala",
      "f": "f_barca",
-     "p": "faraones/hatshepsut:bajo"
+     "p": "faraones/nubia:alto"
     },
     {
      "t": "Volvieron con oro, monos y hasta árboles enteros, con sus raíces en cestos.",
      "a": "sorprende",
      "f": "f_palmera",
-     "p": "faraones/hatshepsut:izq"
+     "p": "faraones/palmera0:cerca"
     },
     {
      "t": "Su templo tiene tres terrazas y parece moderno, pero cumple 3.500 años.",
@@ -552,7 +608,7 @@
      "t": "Después de morir borraron su nombre de los muros. Durante siglos nadie supo de ella.",
      "a": "triste",
      "f": "f_cartucho",
-     "p": "faraones/hatshepsut:tarde"
+     "p": "faraones/columna_caida:alto"
     },
     {
      "t": "En 2007 una muela guardada en una caja ayudó a los expertos a señalar cuál era su momia.",
@@ -596,13 +652,13 @@
      "t": "Lo dibujaban con barriga y jugando con sus hijas. Nunca se había visto a un rey así.",
      "a": "rie",
      "f": "f_abanico",
-     "p": "faraones/amarna:gira"
+     "p": "faraones/vivo@gente#8:cerca"
     },
     {
      "t": "Su mujer era Nefertiti. Su busto de colores está en Berlín, y le falta un ojo.",
      "a": "senala",
      "f": "f_espejo",
-     "p": "faraones/amarna:der"
+     "p": "faraones/amarna:alto"
     },
     {
      "t": "Cuando murió, abandonaron su ciudad y volvieron los dioses de siempre.",
@@ -634,7 +690,7 @@
      "t": "Tuvo unos cien hijos. ¡Imagínate acordarse de los cumpleaños!",
      "a": "marea",
      "f": "f_faraon",
-     "p": "faraones/ramses"
+     "p": "faraones/vivo@gente#12:alto"
     },
     {
      "t": "En Abu Simbel se hizo cuatro estatuas de 20 metros. A él mismo. Cuatro veces.",
@@ -652,25 +708,81 @@
      "t": "En la batalla de Qadesh casi pierde. Al volver, mandó grabar que había ganado él solo.",
      "a": "guina",
      "f": "f_carro",
-     "p": "faraones/ramses:izq:cerca"
+     "p": "faraones/vivo@leon:cerca"
     },
     {
      "t": "Quince años después firmó la paz con los hititas: uno de los tratados más antiguos que tenemos.",
      "a": "aplaude",
      "f": "f_rollo",
-     "p": "faraones/ramses:der"
+     "p": "faraones/ramses:alto"
     },
     {
      "t": "A veces borraba el nombre de otro rey en una estatua… y ponía el suyo.",
      "a": "enfada",
      "f": "f_cartucho",
-     "p": "faraones/ramses:gira"
+     "p": "faraones/esfinge_m:cerca"
     },
     {
      "t": "En 1976 su momia viajó a París para curarse de unos hongos. La recibieron como a un rey.",
      "a": "estrella",
      "f": "f_momia",
      "p": "faraones/ramses:tarde"
+    }
+   ]
+  },
+  {
+   "id": "cosas",
+   "titulo": "La maleta de un faraón",
+   "foto": "f_corona",
+   "color": "#E2A62B",
+   "datos": [
+    {
+     "t": "Un faraón no salía de casa sin su barba. Era postiza y se ataba con una cinta, ¡también si era reina!",
+     "a": "rie",
+     "f": "f_faraon",
+     "p": "faraones/trono:cerca"
+    },
+    {
+     "t": "En la silla, patas de león. Y en el reposapiés, dibujados, sus enemigos. Así los pisaba cada día.",
+     "a": "guina",
+     "f": "f_tronorey",
+     "p": "faraones/trono"
+    },
+    {
+     "t": "Dos señores lo seguían con abanicos de plumas de avestruz. El aire acondicionado de la época.",
+     "a": "senala",
+     "f": "f_abanico",
+     "p": "faraones/zoser:cerca"
+    },
+    {
+     "t": "Tenía cinco nombres. Uno para nacer, otro para reinar… Imagínate rellenar un formulario.",
+     "a": "marea",
+     "f": "f_cartuchorey",
+     "p": "faraones/tesoro:alto"
+    },
+    {
+     "t": "En palacio había perros con nombre propio. A uno lo llamaban «Buen Pastor».",
+     "a": "cosquillas",
+     "f": "f_palacio",
+     "p": "faraones/vivo@gato:cerca"
+    },
+    {
+     "t": "A los treinta años de reinado tocaba examen de gimnasia: correr delante de todos para demostrar que seguía fuerte.",
+     "a": "explica",
+     "f": "f_escalonada",
+     "p": "faraones/zoser:lejos:alto"
+    },
+    {
+     "t": "Nadie podía tocarlo sin permiso. Un ministro presumía en su tumba de que el rey le dejó besarle el pie.",
+     "a": "sorprende",
+     "f": "f_sandalias",
+     "p": "faraones/alejandro:cerca"
+    },
+    {
+     "t": "Y al morir no se iba del todo: cada faraón era Horus en vida, y Osiris después.",
+     "a": "estrella",
+     "f": "f_horus",
+     "p": "faraones/obelisco_m:tarde"
     }
    ]
   }
@@ -692,13 +804,13 @@
      "t": "La mesa tenía cabeza y cola de león. Y estaba un poco inclinada… para que escurriera.",
      "a": "guina",
      "f": "f_taller",
-     "p": "momias/taller:cerca"
+     "p": "momias/mesa:cerca"
     },
     {
      "t": "Cubrían el cuerpo con más de 200 kilos de sal natrón. Cuarenta días después, seco como una pasa.",
      "a": "sorprende",
      "f": "f_jarra",
-     "p": "momias/taller:bajo"
+     "p": "momias/taller:alto"
     },
     {
      "t": "Cada órgano iba a su bote, y cada bote tenía su guardián: persona, babuino, chacal y halcón.",
@@ -716,13 +828,13 @@
      "t": "Si se ponen en fila todas las vendas de una momia rica, pasan del kilómetro.",
      "a": "arriba",
      "f": "f_vendas",
-     "p": "momias/vendas"
+     "p": "momias/haz:alto"
     },
     {
      "t": "Mientras vendaban, alguien leía oraciones en voz alta. Si se equivocaba de línea… vuelta a empezar.",
      "a": "rie",
      "f": "f_rollo",
-     "p": "momias/taller:izq"
+     "p": "momias/estatua:cerca"
     },
     {
      "t": "Setenta días en total. Los mismos que la estrella Sirio pasa escondida cada año.",
@@ -742,7 +854,7 @@
      "t": "Para los egipcios, morirse era mudarse. Por eso se llevaban los muebles.",
      "a": "guina",
      "f": "f_camara",
-     "p": "momias/camara"
+     "p": "momias/camara:alto"
     },
     {
      "t": "Los amuletos eran el equipaje de mano: uno para la salud, otro para levantarse, otro para la suerte.",
@@ -766,7 +878,7 @@
      "t": "Tutankamón llevaba 413. Uno por día del año, y otros con látigo para que nadie se escaqueara.",
      "a": "sorprende",
      "f": "f_ushebtis",
-     "p": "momias/ushebtis:gira:alto"
+     "p": "momias/ushebtis:cerca"
     },
     {
      "t": "El ataúd llevaba pintada tu cara. Así tu alma, que salía a volar de día, sabía volver a casa.",
@@ -778,7 +890,7 @@
      "t": "En el techo, estrellas. En las paredes, instrucciones para pasar las doce puertas de la noche.",
      "a": "arriba",
      "f": "f_valle",
-     "p": "momias/camara:bajo"
+     "p": "momias/pozo_t:alto"
     },
     {
      "t": "Y al final, la balanza. Si tu corazón pesaba lo mismo que una pluma, ¡adentro!",
@@ -816,7 +928,7 @@
      "t": "A la diosa Bastet le regalaban gatos, a Thot ibis y a Sobek cocodrilos. Hay túneles con millones.",
      "a": "senala",
      "f": "f_animales",
-     "p": "momias/animales:cerca:alto"
+     "p": "momias/vivo@gato:cerca"
     },
     {
      "t": "Con una impresora 3D copiaron la garganta de una momia de 3.000 años. Y sonó. Dijo algo como «eee».",
@@ -834,13 +946,69 @@
      "t": "La maldición de Tutankamón la inventaron los periódicos. Carter vivió diecisiete años más.",
      "a": "guina",
      "f": "f_tesoro",
-     "p": "momias/laboratorio:gira:alto"
+     "p": "momias/laboratorio:lejos:alto"
     },
     {
      "t": "En 2021, 22 reyes y reinas cruzaron El Cairo en carrozas doradas. Un desfile de 3.000 años.",
      "a": "aplaude",
      "f": "f_camara",
+     "p": "momias/carro_t:cerca"
+    }
+   ]
+  },
+  {
+   "id": "tumba",
+   "titulo": "Dentro de una pirámide",
+   "foto": "f_camara",
+   "color": "#C98450",
+   "datos": [
+    {
+     "t": "Por dentro, una pirámide es casi toda piedra. Lo hueco cabe en unos pasillos y un par de salas.",
+     "a": "explica",
+     "f": "f_camara",
      "p": "momias/camara:lejos:alto"
+    },
+    {
+     "t": "¿Con qué se alumbraban? Con lámparas de aceite. Les echaban sal para que no hicieran humo.",
+     "a": "guina",
+     "f": "f_valle",
+     "p": "momias/canopos4:alto"
+    },
+    {
+     "t": "El sarcófago de Keops es más ancho que el pasillo. Lo pusieron antes de cerrar el techo.",
+     "a": "sorprende",
+     "f": "f_sarcofagos",
+     "p": "momias/sarco:alto"
+    },
+    {
+     "t": "Dejaban barcos pequeños para cruzar el cielo con el dios Sol.",
+     "a": "arriba",
+     "f": "f_barca",
+     "p": "momias/barca_t:cerca"
+    },
+    {
+     "t": "Y sillas, camas y juegos. Mudarse para siempre pide una maleta grande.",
+     "a": "rie",
+     "f": "f_senet",
+     "p": "momias/trono_t:cerca"
+    },
+    {
+     "t": "También comida: pan, patos y vino con su etiqueta. ¡Con el año y el nombre de la bodega!",
+     "a": "cosquillas",
+     "f": "f_jarra",
+     "p": "momias/vendas:alto"
+    },
+    {
+     "t": "Casi todas las tumbas las robaron muy pronto. A veces, los mismos que las habían hecho.",
+     "a": "enfada",
+     "f": "f_tesoro",
+     "p": "momias/sarcofagos:cerca"
+    },
+    {
+     "t": "Hoy buscan salas secretas con rayos que llegan del espacio y atraviesan la piedra. En 2017 encontraron un hueco enorme.",
+     "a": "estrella",
+     "f": "f_piramide",
+     "p": "momias/dintel:lejos"
     }
    ]
   }
@@ -862,7 +1030,7 @@
      "t": "Tenía un nombre para cada hora: Jepri por la mañana, Ra al mediodía y Atum por la tarde.",
      "a": "explica",
      "f": "f_escarabajo",
-     "p": "dioses/ra:cerca"
+     "p": "dioses/vivo@leon:cerca"
     },
     {
      "t": "El cielo era una diosa, Nut, doblada como un puente. Se apoya en los pies y en las manos.",
@@ -880,25 +1048,25 @@
      "t": "Al llegar la noche, Nut se tragaba el Sol. Y por la mañana lo volvía a dar a luz.",
      "a": "duerme",
      "f": "f_nut",
-     "p": "dioses/ra:noche"
+     "p": "dioses/nut:noche"
     },
     {
      "t": "De noche la barca viaja por debajo del mundo, con doce puertas y una serpiente enorme: Apofis.",
      "a": "asusta",
      "f": "f_ra",
-     "p": "dioses/ra:lejos:alto"
+     "p": "dioses/puerta_c:lejos:alto"
     },
     {
      "t": "Seth va delante con una lanza. Hasta el dios de los líos hace algo bueno.",
      "a": "guina",
      "f": "f_seth",
-     "p": "dioses/juicio:lejos"
+     "p": "dioses/seth:cerca"
     },
     {
      "t": "Y si hoy ha amanecido… es que ha vuelto a ganar Ra.",
      "a": "aplaude",
      "f": "f_ra",
-     "p": "dioses/ra:tarde"
+     "p": "dioses/arcoiris:alto"
     }
    ]
   },
@@ -924,7 +1092,7 @@
      "t": "La tiró al río. Y no contento con eso, luego hizo catorce trozos y los repartió por el país.",
      "a": "enfada",
      "f": "f_seth",
-     "p": "dioses/seth:cerca"
+     "p": "dioses/osiris:alto"
     },
     {
      "t": "Isis, su mujer, se convirtió en pájaro y los buscó uno a uno.",
@@ -942,7 +1110,7 @@
      "t": "Tuvieron un hijo, Horus, que creció escondido entre papiros para que su tío no lo encontrara.",
      "a": "explica",
      "f": "f_horus",
-     "p": "dioses/horus"
+     "p": "dioses/fuente:cerca:alto"
     },
     {
      "t": "Ya mayor, peleó con Seth ochenta años. Perdió un ojo, pero ganó el trono.",
@@ -992,13 +1160,13 @@
      "t": "Una vez le ganó a la Luna trocitos de luz jugando. Con ellos hizo cinco días más. Por eso el año tiene 365.",
      "a": "sorprende",
      "f": "f_thot2",
-     "p": "dioses/thot:cerca"
+     "p": "dioses/templete:alto"
     },
     {
      "t": "Sejmet se enfadó tanto que quiso acabar con todos. La frenaron con cerveza teñida de rojo. ¡Se durmió!",
      "a": "duerme",
      "f": "f_hathor",
-     "p": "dioses/hathor:cerca"
+     "p": "dioses/arpa:cerca"
     },
     {
      "t": "Maat no tenía garras ni rugía. Era una pluma. Y aun así, la más importante: la verdad.",
@@ -1010,7 +1178,63 @@
      "t": "Al final, todos esperan junto a la balanza. Hasta Ammit, que se come los corazones tramposos.",
      "a": "asusta",
      "f": "f_juicio",
+     "p": "dioses/templete:lejos:alto"
+    }
+   ]
+  },
+  {
+   "id": "amuletos",
+   "titulo": "Un amuleto para cada cosa",
+   "foto": "f_amuletos",
+   "color": "#2FB3A8",
+   "datos": [
+    {
+     "t": "El ojo de Horus protegía de casi todo. Todavía hoy lo pintan en la proa de algunas barcas.",
+     "a": "explica",
+     "f": "f_ojohorus",
+     "p": "dioses/horus:cerca"
+    },
+    {
+     "t": "El ankh parece una llave. Quiere decir «vida», y los dioses la llevan de la mano.",
+     "a": "senala",
+     "f": "f_ankh",
+     "p": "dioses/fuente:alto"
+    },
+    {
+     "t": "El nudo de Isis era rojo y cuidaba de las madres. Se colgaba al cuello.",
+     "a": "aplaude",
+     "f": "f_isis",
+     "p": "dioses/isis:cerca"
+    },
+    {
+     "t": "El pilar dyed es la espalda de Osiris. Servía para sentirse firme. ¡Ponte recto!",
+     "a": "rie",
+     "f": "f_dyed",
+     "p": "dioses/osiris:cerca"
+    },
+    {
+     "t": "Con un gatito de cerámica azul, Bastet te cuidaba la casa.",
+     "a": "cosquillas",
+     "f": "f_bastet",
+     "p": "dioses/bastet:cerca"
+    },
+    {
+     "t": "También los había de cocodrilo: para que los de verdad miraran a otro lado.",
+     "a": "guina",
+     "f": "f_sobek",
+     "p": "dioses/sobek:alto"
+    },
+    {
+     "t": "Una pluma pequeña, la de Maat, recordaba que hay que decir la verdad.",
+     "a": "estrella",
+     "f": "f_juicio",
      "p": "dioses/juicio:cerca"
+    },
+    {
+     "t": "Se llevaban en la ropa, en el pelo y entre las vendas. Por si acaso, cuantos más, mejor.",
+     "a": "explica",
+     "f": "f_collar",
+     "p": "dioses/horus:lejos:alto"
     }
    ]
   }
@@ -1038,7 +1262,7 @@
      "t": "También puede ser una palabra entera: dibujas un sol y pone «Ra».",
      "a": "arriba",
      "f": "f_zooescrito",
-     "p": "jeroglificos/zooescrito"
+     "p": "jeroglificos/sol_:alto"
     },
     {
      "t": "¿Por dónde se empieza? Mira a los animales. Se lee siempre yendo hacia sus caras.",
@@ -1056,7 +1280,7 @@
      "t": "Casi nunca escribían las vocales. Por eso nadie sabe del todo cómo sonaba.",
      "a": "piensa",
      "f": "f_cartuchorey",
-     "p": "jeroglificos/cartuchorey:cerca"
+     "p": "jeroglificos/bic:cerca"
     },
     {
      "t": "Al final ponían un dibujo mudo para aclarar. Dos piernas: esto va de andar.",
@@ -1094,7 +1318,7 @@
      "t": "¿Y qué contaba? Que el rey Ptolomeo V era estupendo y bajaba los impuestos.",
      "a": "rie",
      "f": "f_rosetta",
-     "p": "jeroglificos/rosetta:bajo"
+     "p": "jeroglificos/rosetta:alto"
     },
     {
      "t": "Un chico francés, Champollion, llevaba desde niño soñando con entenderlos.",
@@ -1106,7 +1330,7 @@
      "t": "Estudió una docena de lenguas. Hasta hablaba consigo mismo en copto, el nieto del egipcio.",
      "a": "marea",
      "f": "f_champollion",
-     "p": "jeroglificos/champollion:cerca"
+     "p": "jeroglificos/rollo:cerca"
     },
     {
      "t": "Comparó dos nombres: Ptolomeo y Cleopatra. Compartían letras… ¡y los dibujos coincidían!",
@@ -1118,7 +1342,7 @@
      "t": "En 1822 salió corriendo a contárselo a su hermano: «¡Ya lo tengo!». Y se desmayó.",
      "a": "marea",
      "f": "f_champollion",
-     "p": "jeroglificos/champollion:gira"
+     "p": "jeroglificos/escalera:alto"
     },
     {
      "t": "Y de golpe, tres mil años de historias empezaron a hablar.",
@@ -1144,7 +1368,7 @@
      "t": "Se sentaban en el suelo con la falda estirada: esa era la mesa.",
      "a": "sienta",
      "f": "f_escriba",
-     "p": "jeroglificos/mesaescriba:cerca"
+     "p": "jeroglificos/vivo@gente#6:cerca"
     },
     {
      "t": "Dos tintas: negra, de hollín, para casi todo; y roja, de ocre, para títulos y correcciones.",
@@ -1180,7 +1404,63 @@
      "t": "Un viejo texto decía: el hombre muere, pero el libro hace que lo recuerden.",
      "a": "estrella",
      "f": "f_casavida",
-     "p": "jeroglificos/casavida:cerca"
+     "p": "jeroglificos/estan:cerca"
+    }
+   ]
+  },
+  {
+   "id": "papiro",
+   "titulo": "Cómo se hacía el papel",
+   "foto": "f_papiro",
+   "color": "#5EA84C",
+   "datos": [
+    {
+     "t": "Todo empieza en un pantano: el papiro es una planta más alta que un jugador de baloncesto.",
+     "a": "arriba",
+     "f": "f_papiro",
+     "p": "jeroglificos/juncal:alto"
+    },
+    {
+     "t": "Se le quita la piel verde y el corazón blanco se corta en tiras finas.",
+     "a": "explica",
+     "f": "f_papiro",
+     "p": "jeroglificos/juncos:cerca"
+    },
+    {
+     "t": "Una capa de tiras de pie y otra tumbada encima. Luego, a prensar.",
+     "a": "senala",
+     "f": "f_rollo",
+     "p": "jeroglificos/prensa:alto"
+    },
+    {
+     "t": "No lleva pegamento: la propia savia de la planta lo une. Después, a secar al sol.",
+     "a": "sorprende",
+     "f": "f_rollo",
+     "p": "jeroglificos/secadero:cerca"
+    },
+    {
+     "t": "Para hacer un libro pegaban hojas y hojas. El papiro Harris mide ¡42 metros!",
+     "a": "marea",
+     "f": "f_rollo",
+     "p": "jeroglificos/rollazo:cerca"
+    },
+    {
+     "t": "Con el mismo papiro hacían cuerdas, cestas, sandalias y barcas.",
+     "a": "aplaude",
+     "f": "f_sandalias",
+     "p": "jeroglificos/balsa:alto"
+    },
+    {
+     "t": "Egipto lo vendía por todo el Mediterráneo. Hoy la palabra «papel» viene de «papiro».",
+     "a": "estrella",
+     "f": "f_casavida",
+     "p": "jeroglificos/estan:lejos"
+    },
+    {
+     "t": "Y como era caro, los apuntes se hacían en trozos de vasija rota. ¡Reciclaje de hace 3.000 años!",
+     "a": "guina",
+     "f": "f_mesaescriba",
+     "p": "jeroglificos/mesa_e:cerca:alto"
     }
    ]
   }
@@ -1214,7 +1494,7 @@
      "t": "Y cerveza, espesa como un batido. La bebían con pajita, para no tragarse los grumos.",
      "a": "rie",
      "f": "f_panaderia",
-     "p": "vida/panaderia:cerca"
+     "p": "vida/horno:cerca"
     },
     {
      "t": "En el mercado no había monedas. Tú traes un pescado, yo tengo cebollas… ¿hacemos trato?",
@@ -1226,19 +1506,19 @@
      "t": "Para no pelearse, ponían precio con pesos de cobre: los deben. Una cama, unos veinte.",
      "a": "explica",
      "f": "f_mercado",
-     "p": "vida/mercado:cerca"
+     "p": "vida/puesto:alto"
     },
     {
      "t": "Las mujeres podían tener casa propia, trabajar, divorciarse e ir a juicio. Hace 3.000 años.",
      "a": "aplaude",
      "f": "f_casavi",
-     "p": "vida/casita:lejos"
+     "p": "vida/villa:lejos:alto"
     },
     {
      "t": "Y el gato, a sus anchas: cazaba ratones y serpientes. Se llamaba «miu». Lo has entendido, ¿no?",
      "a": "cosquillas",
      "f": "f_gato",
-     "p": "vida/casavi:tarde"
+     "p": "vida/vivo@gato#2:cerca"
     }
    ]
   },
@@ -1270,7 +1550,7 @@
      "t": "Tenían pelotas, peonzas y animales con ruedas. Y un cocodrilo de madera que abría la boca.",
      "a": "rie",
      "f": "f_plazajuegos",
-     "p": "vida/plazajuegos:cerca"
+     "p": "vida/plazajuegos:alto"
     },
     {
      "t": "Jugaban a saltar por encima de los brazos y piernas de dos amigos sentados. ¡Cada vez más alto!",
@@ -1282,13 +1562,13 @@
      "t": "De mascotas, gatos, perros y monos. Los monos eran listos… y ladrones de fruta.",
      "a": "guina",
      "f": "f_mercado",
-     "p": "vida/casavi:cerca"
+     "p": "vida/mercado:cerca"
     },
     {
      "t": "A los doce o catorce años, fuera trenza: a aprender el oficio de la familia.",
      "a": "senala",
      "f": "f_artesanos",
-     "p": "vida/escuela:bajo"
+     "p": "vida/artesanos:alto"
     },
     {
      "t": "Y en las fiestas, todos a la calle: el dios salía de paseo en su barca, a hombros.",
@@ -1308,13 +1588,13 @@
      "t": "El campo mandaba: cuatro meses de crecida, cuatro de siembra y cuatro de cosecha.",
      "a": "explica",
      "f": "f_campo",
-     "p": "vida/campo"
+     "p": "vida/campo:alto"
     },
     {
      "t": "Los bueyes tiraban del arado y los burros cargaban. El camello aún no se había apuntado.",
      "a": "guina",
      "f": "f_campo",
-     "p": "vida/campo:cerca"
+     "p": "vida/vivo@arado:cerca"
     },
     {
      "t": "En la ciudad había calles enteras de talleres: barro, madera, vidrio, oro…",
@@ -1338,7 +1618,7 @@
      "t": "Curaban heridas con miel, y funciona: mata las bacterias. Aún se usa hoy.",
      "a": "estrella",
      "f": "f_medico",
-     "p": "vida/medico:cerca"
+     "p": "vida/villa:cerca:alto"
     },
     {
      "t": "Todos se pintaban los ojos, hasta los obreros. El kohl quitaba el brillo del sol.",
@@ -1351,6 +1631,62 @@
      "a": "enfada",
      "f": "f_fiesta",
      "p": "vida/fiesta:lejos:noche"
+    }
+   ]
+  },
+  {
+   "id": "comer",
+   "titulo": "¿Qué hay de comer?",
+   "foto": "f_pan",
+   "color": "#E2A62B",
+   "datos": [
+    {
+     "t": "Del trigo salía casi todo: el pan, la cerveza y hasta el sueldo.",
+     "a": "explica",
+     "f": "f_trigal",
+     "p": "vida/cul_trigo:alto"
+    },
+    {
+     "t": "Los panes se hacían en moldes de barro. Los había con forma de cono, de vaca y de pez.",
+     "a": "rie",
+     "f": "f_panaderia",
+     "p": "vida/panaderia:cerca"
+    },
+    {
+     "t": "En la huerta, lechugas, pepinos, ajos y cebollas. Los ricos dejaban la cebolla para los demás.",
+     "a": "guina",
+     "f": "f_campo",
+     "p": "vida/cul_huerta:cerca:alto"
+    },
+    {
+     "t": "El azúcar no existía: endulzaban con dátiles, higos y miel.",
+     "a": "cosquillas",
+     "f": "f_palmera",
+     "p": "vida/higuera:cerca"
+    },
+    {
+     "t": "Criaban patos y ocas. Para las fiestas, asados con sal.",
+     "a": "senala",
+     "f": "f_mercado",
+     "p": "vida/mercado:cerca"
+    },
+    {
+     "t": "El grano se guardaba en silos altos, con una puertecita abajo. Así el pan duraba todo el año.",
+     "a": "explica",
+     "f": "f_campo",
+     "p": "vida/silos:alto"
+    },
+    {
+     "t": "No usaban tenedor: comían con la mano, y entre plato y plato se lavaban con agua perfumada.",
+     "a": "sorprende",
+     "f": "f_jarra",
+     "p": "vida/kiosko:cerca"
+    },
+    {
+     "t": "Y en los banquetes, un cono de perfume en la cabeza. Al menos, así salen en las pinturas.",
+     "a": "marea",
+     "f": "f_fiesta",
+     "p": "vida/fiesta:noche"
     }
    ]
   }
@@ -1378,13 +1714,13 @@
      "t": "Las piedras viajaban en barco. En la crecida, el agua llegaba casi hasta la obra.",
      "a": "senala",
      "f": "f_barca",
-     "p": "monumentos/barcaza"
+     "p": "monumentos/barcaza:alto"
     },
     {
      "t": "En tierra, trineo. Y un señor echando agua en la arena: con eso basta la mitad de gente.",
      "a": "guina",
      "f": "f_rampa",
-     "p": "monumentos/trineo_"
+     "p": "monumentos/estatua_o:cerca"
     },
     {
      "t": "Luego, arriba por una rampa. Cómo era exactamente… aún se discute.",
@@ -1396,13 +1732,13 @@
      "t": "Los equipos competían. Dejaron pintados sus nombres: uno era «Los amigos de Keops».",
      "a": "rie",
      "f": "f_rampa",
-     "p": "monumentos/rampa:cerca"
+     "p": "monumentos/casa_m:cerca"
     },
     {
      "t": "Tenían pueblo, panaderos y médicos. Y comían carne más a menudo que mucha gente.",
      "a": "aplaude",
      "f": "f_casavi",
-     "p": "monumentos/cantera2:alto"
+     "p": "monumentos/casa_m:alto"
     },
     {
      "t": "Unos veinte años después… la cosa más alta del mundo. Y lo fue durante 3.800 años.",
@@ -1434,7 +1770,7 @@
      "t": "En Karnak hay 134 columnas gigantes. Imitan un pantano de papiros, el lugar donde nació el mundo.",
      "a": "explica",
      "f": "f_bosquecolumnas",
-     "p": "monumentos/bosquecolumnas"
+     "p": "monumentos/bosquecolumnas:alto"
     },
     {
      "t": "Encima de una sola columna cabrían cincuenta personas de pie. Bien apretadas, eso sí.",
@@ -1452,7 +1788,7 @@
      "t": "El más grande sigue tumbado en su cantera: se agrietó. ¡Menudo disgusto!",
      "a": "triste",
      "f": "f_obelisco2",
-     "p": "monumentos/obelisco2:cerca"
+     "p": "monumentos/obelisco2:lejos:alto"
     },
     {
      "t": "Estos dos gigantes son los colosos de Memnón. Uno silbaba cada mañana al calentarse la piedra.",
@@ -1464,7 +1800,7 @@
      "t": "Un emperador romano lo arregló… y se quedó mudo para siempre.",
      "a": "triste",
      "f": "f_memnon",
-     "p": "monumentos/memnon:cerca"
+     "p": "monumentos/estatua_o:cerca:alto"
     }
    ]
   },
@@ -1514,13 +1850,69 @@
      "t": "Los restauradores limpian con pinceles y bastoncillos. Despacio: prisa no hay, ya esperó 3.000 años.",
      "a": "explica",
      "f": "f_museo",
-     "p": "monumentos/museo:cerca"
+     "p": "monumentos/estatua_o:cerca"
     },
     {
      "t": "Y si algún día encuentras algo antiguo, no lo muevas: avisa. Donde está cuenta la mitad de la historia.",
      "a": "guina",
      "f": "f_museo",
-     "p": "monumentos/museo:gira"
+     "p": "monumentos/museo:lejos:alto"
+    }
+   ]
+  },
+  {
+   "id": "maravillas",
+   "titulo": "Las siete maravillas",
+   "foto": "f_maravillas",
+   "color": "#8E72EE",
+   "datos": [
+    {
+     "t": "Hace más de dos mil años, unos viajeros griegos hicieron una lista: lo que hay que ver en la vida.",
+     "a": "explica",
+     "f": "f_maravillas",
+     "p": "monumentos/maravillas:lejos"
+    },
+    {
+     "t": "El Faro de Alejandría medía más de cien metros. Su fuego se veía desde muy lejos en el mar.",
+     "a": "arriba",
+     "f": "f_faro",
+     "p": "monumentos/maravillas:alto"
+    },
+    {
+     "t": "De los jardines colgantes de Babilonia nadie ha encontrado ni una maceta. ¡Quizá nunca existieron!",
+     "a": "piensa",
+     "f": "f_oasis",
+     "p": "monumentos/fuente_m:alto"
+    },
+    {
+     "t": "La estatua de Zeus, en Olimpia, estaba sentada. Si se hubiera puesto de pie, adiós techo.",
+     "a": "rie",
+     "f": "f_coloso",
+     "p": "monumentos/estatua_o:cerca"
+    },
+    {
+     "t": "En Éfeso había un templo de Artemisa enorme. Uno lo quemó solo para hacerse famoso.",
+     "a": "enfada",
+     "f": "f_bosquecolumnas",
+     "p": "monumentos/jardin_m:alto"
+    },
+    {
+     "t": "El Coloso de Rodas aguantó en pie unos cincuenta años. Un terremoto le rompió las rodillas.",
+     "a": "triste",
+     "f": "f_coloso",
+     "p": "monumentos/barcaza:cerca"
+    },
+    {
+     "t": "Y la tumba del rey Mausolo era tan bonita que hoy decimos «mausoleo».",
+     "a": "senala",
+     "f": "f_maravillas",
+     "p": "monumentos/maravillas:noche"
+    },
+    {
+     "t": "¿La única que queda? La más vieja de todas: la Gran Pirámide.",
+     "a": "aplaude",
+     "f": "f_piramide",
+     "p": "monumentos/rampa:lejos:alto"
     }
    ]
   }

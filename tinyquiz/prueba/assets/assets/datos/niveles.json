@@ -114,19 +114,19 @@
   "nombre": "Momias",
   "ancho": 4,
   "tono": "#FFFFFF",
-  "senda": "#F2C24E",
+  "senda": "#E9B84E",
   "roca": 0,
   "suelo": 2,
-  "niebla": "#2A2350",
+  "niebla": "#5A3A22",
   "luz": [
-   "#A8A0F0",
-   "#C07848",
-   1.35,
-   "#FFD9A8",
-   1.75,
-   "#2B2558",
-   "#17143A",
-   0.8
+   "#FFE2C0",
+   "#A85A3A",
+   1.02,
+   "#FFCF90",
+   1.5,
+   "#4A2818",
+   "#2A1610",
+   0.95
   ],
   "altas": 0,
   "niveles": [
@@ -154,11 +154,11 @@
     "id": "mo_vendas",
     "nombre": "La sala de las vendas",
     "reino": "Momias",
-    "juego": "Cifras",
+    "juego": "Frío o caliente",
     "x": -1.2,
     "z": -35,
     "foto": "f_vendas",
-    "texto": "Metros de lino, kilos de sal y días de espera. Aquí todo se mide: afina."
+    "texto": "Metros de lino, kilos de sal y días de espera. Busca el número a tientas."
    },
    {
     "id": "mo_ataudes",
@@ -229,12 +229,11 @@
   "senda": "#FFD25E",
   "roca": 0,
   "suelo": 3,
-  "nubes": 1,
-  "niebla": "#FBD9E6",
+  "niebla": "#CFE6FF",
   "agua": [
-   "#FFFFFF",
-   "#F2B4D4",
-   "#9CC2F6"
+   "#6CC8F6",
+   "#4B9DF0",
+   "#B9A6F5"
   ],
   "niveles": [
    {
@@ -347,6 +346,18 @@
     "foto": "f_juicio",
     "texto": "Tu corazón en un plato y una pluma en el otro. Diez pruebas para pasar."
    }
+  ],
+  "borde": 1,
+  "nubes": 1,
+  "luz": [
+   "#FFFFFF",
+   "#A9B4FF",
+   1.28,
+   "#FFF4E6",
+   1.62,
+   "#BFE0FF",
+   "#6DB9FA",
+   0
   ]
  },
  "jeroglificos": {
@@ -377,7 +388,7 @@
     "id": "je_letras",
     "nombre": "El patio de las letras",
     "reino": "Jeroglíficos",
-    "juego": "Jeroglíficos",
+    "juego": "Códigos",
     "x": 1.4,
     "z": -20,
     "foto": "f_letras",
@@ -528,11 +539,11 @@
     "id": "vi_taller",
     "nombre": "La calle de los artesanos",
     "reino": "Vida diaria",
-    "juego": "El intruso",
+    "juego": "A su cesta",
     "x": -1.4,
     "z": -104.8,
     "foto": "f_artesanos",
-    "texto": "Oro, barro, madera y vidrio. ¿Qué sobra en cada taller?"
+    "texto": "El taller está patas arriba. Cada cosa, a su cesta."
    },
    {
     "id": "vi_campo",
@@ -629,11 +640,11 @@
     "id": "mn_faro",
     "nombre": "El Faro y las maravillas",
     "reino": "Monumentos",
-    "juego": "Adivina la imagen",
+    "juego": "Zoom",
     "x": 1.4,
     "z": -94,
     "foto": "f_maravillas",
-    "texto": "Se veía desde muy lejos. ¿Y tú, lo reconoces de lejos?"
+    "texto": "Se veía desde muy lejos. ¿Y tú, lo reconoces desde muy cerca?"
    },
    {
     "id": "mn_museo",
