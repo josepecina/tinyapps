@@ -28,7 +28,7 @@
      "t": "Para ir al norte se dejaban llevar por la corriente. Para volver al sur subían la vela, porque el viento sopla justo al contrario. ¡Una autopista de ida y vuelta!",
      "a": "senala_d",
      "f": "w_barca",
-     "p": "nilo/rio@-90:bajo:tarde"
+     "p": "nilo/rio@-90:alto:tarde"
     },
     {
      "t": "Tenían reglas gigantes de piedra, los nilómetros, para medir cuánto subía el agua. Si subía bien, ese año habría pan.",
@@ -134,7 +134,7 @@
      "t": "Hablaba un montón de lenguas y casi nunca necesitaba traductor.",
      "a": "explica",
      "f": "f_rollo",
-     "p": "nilo/escriba"
+     "p": "nilo/escriba:alto"
     },
     {
      "t": "Para ver a Julio César sin que la pillaran, cuentan que se coló en el palacio escondida en un saco de tela.",
@@ -146,7 +146,7 @@
      "t": "Tuvo un hijo con César. Lo llamaban Cesarión, que quiere decir «pequeño César».",
      "a": "explica",
      "f": "f_trono",
-     "p": "nilo/vivo@gato:cerca"
+     "p": "nilo/vivo@gato#2:cerca"
     },
     {
      "t": "Era Cleopatra… ¡séptima! Antes que ella hubo otras seis en la familia.",
@@ -464,7 +464,7 @@
      "t": "El cocodrilo toma el sol con la boca abierta. No es de mal genio: así se refresca.",
      "a": "sorprende",
      "f": "f_cocodrilo",
-     "p": "nilo/vivo@cocodrilo:cerca:alto"
+     "p": "nilo/vivo@cocodrilo#1:alto"
     },
     {
      "t": "El ibis metía el pico curvo en el barro buscando la cena. A los egipcios les recordaba a un escriba con su pluma.",
@@ -476,7 +476,7 @@
      "t": "En un cuadro muy antiguo se ve a un gato cazando patos… para su dueño. O eso creía el dueño.",
      "a": "guina",
      "f": "f_gato",
-     "p": "nilo/vivo@gato#1:cerca"
+     "p": "nilo/vivo@pato:cerca"
     },
     {
      "t": "Los leones vivían en el desierto de al lado. Por eso hasta la Esfinge tiene cuerpo de león.",
@@ -1262,7 +1262,7 @@
      "t": "También puede ser una palabra entera: dibujas un sol y pone «Ra».",
      "a": "arriba",
      "f": "f_zooescrito",
-     "p": "jeroglificos/sol_:alto"
+     "p": "jeroglificos/secadero:cerca:izq"
     },
     {
      "t": "¿Por dónde se empieza? Mira a los animales. Se lee siempre yendo hacia sus caras.",
@@ -1280,7 +1280,7 @@
      "t": "Casi nunca escribían las vocales. Por eso nadie sabe del todo cómo sonaba.",
      "a": "piensa",
      "f": "f_cartuchorey",
-     "p": "jeroglificos/bic:cerca"
+     "p": "jeroglificos/cartuchorey:alto"
     },
     {
      "t": "Al final ponían un dibujo mudo para aclarar. Dos piernas: esto va de andar.",
@@ -1374,7 +1374,7 @@
      "t": "Dos tintas: negra, de hollín, para casi todo; y roja, de ocre, para títulos y correcciones.",
      "a": "explica",
      "f": "f_mesaescriba",
-     "p": "jeroglificos/tintero:alto"
+     "p": "jeroglificos/mesaescriba:alto"
     },
     {
      "t": "El papiro era caro. Para borrar, lo más rápido era… lamer la tinta.",
