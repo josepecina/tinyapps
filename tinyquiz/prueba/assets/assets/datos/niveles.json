@@ -667,5 +667,117 @@
     "texto": "Dos gigantes sentados que silbaban al amanecer. Diez pruebas delante de ellos."
    }
   ]
+ },
+ "fundacion": {
+  "nombre": "Fundación",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#E6C48E",
+  "roca": 0,
+  "suelo": 6,
+  "niebla": "#DDF0F4",
+  "moda": "roma",
+  "niveles": [
+   {
+    "id": "fu_loba",
+    "nombre": "La cueva de la loba",
+    "reino": "Fundación",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -4,
+    "foto": "f_loba",
+    "texto": "Dos bebés, un río y una loba. ¿Qué es verdad y qué es puro cuento?"
+   },
+   {
+    "id": "fu_remo",
+    "nombre": "El surco de Rómulo",
+    "reino": "Fundación",
+    "juego": "Ordena",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_cabanas",
+    "texto": "Aquí empezó todo, con un arado. Pon la historia en su orden."
+   },
+   {
+    "id": "fu_colinas",
+    "nombre": "Las siete colinas",
+    "reino": "Fundación",
+    "juego": "La torre",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_colinas",
+    "texto": "Siete colinas y una ciudad. Sube pregunta a pregunta."
+   },
+   {
+    "id": "fu_sabinas",
+    "nombre": "La fiesta de las sabinas",
+    "reino": "Fundación",
+    "juego": "El puente",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_sabinas",
+    "texto": "Roma invitó a sus vecinos a una fiesta… con trampa. Pisa donde aguante."
+   },
+   {
+    "id": "fu_reyes",
+    "nombre": "Los siete reyes",
+    "reino": "Fundación",
+    "juego": "Adivina con pistas",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_reyes",
+    "texto": "Roma tuvo siete reyes antes que senadores. ¿De quién te hablo?"
+   },
+   {
+    "id": "fu_etruscos",
+    "nombre": "Los vecinos etruscos",
+    "reino": "Fundación",
+    "juego": "El mentiroso",
+    "x": -1.4,
+    "z": -76,
+    "foto": "f_etrusco",
+    "texto": "Enseñaron muchísimo a Roma. Pero aquí alguien se inventa cosas."
+   },
+   {
+    "id": "fu_vesta",
+    "nombre": "El fuego de Vesta",
+    "reino": "Fundación",
+    "juego": "El intruso",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_vesta",
+    "texto": "Una llama que nunca se podía apagar. ¿Quién sobra en cada grupo?"
+   },
+   {
+    "id": "fu_mercado",
+    "nombre": "El mercado del río",
+    "reino": "Fundación",
+    "juego": "Cifras",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_mercadorio",
+    "texto": "Vacas, sal y barcas junto al Tíber. Calcula a ojo."
+   },
+   {
+    "id": "fu_piedra",
+    "nombre": "La piedra negra",
+    "reino": "Fundación",
+    "juego": "Anagrama",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_piedranegra",
+    "texto": "La escritura más antigua de Roma está en esta piedra. Ordena las letras."
+   },
+   {
+    "id": "fu_capitolio",
+    "nombre": "El templo del Capitolio",
+    "reino": "Fundación",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_capitolio",
+    "texto": "El rey más soberbio te espera arriba. Diez pruebas y Roma será libre."
+   }
+  ]
  }
 }

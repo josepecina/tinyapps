@@ -347,7 +347,8 @@
     "id": "fundacion",
     "nombre": "Fundación",
     "frase": "La loba, siete colinas y siete reyes",
-    "color": "#C98450"
+    "color": "#C98450",
+    "abierto": true
    },
    {
     "id": "republica",
