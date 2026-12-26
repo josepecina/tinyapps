@@ -340,5 +340,63 @@
    "z": -5.3,
    "abierto": true
   }
- ]
+ ],
+ "paises": {
+  "roma": [
+   {
+    "id": "fundacion",
+    "nombre": "Fundación",
+    "frase": "La loba, siete colinas y siete reyes",
+    "color": "#C98450"
+   },
+   {
+    "id": "republica",
+    "nombre": "República",
+    "frase": "Senadores, votos y discursos",
+    "color": "#3F78CF"
+   },
+   {
+    "id": "punicas",
+    "nombre": "Púnicas",
+    "frase": "Aníbal, sus elefantes y Cartago",
+    "color": "#2FB3A8"
+   },
+   {
+    "id": "cesar",
+    "nombre": "César",
+    "frase": "La Galia, el Rubicón y los idus de marzo",
+    "color": "#E0604A"
+   },
+   {
+    "id": "augusto",
+    "nombre": "Augusto",
+    "frase": "El primer emperador y su paz",
+    "color": "#E2A62B"
+   },
+   {
+    "id": "emperadores",
+    "nombre": "Emperadores",
+    "frase": "De Nerón a Adriano, con un volcán",
+    "color": "#8E5BB5"
+   },
+   {
+    "id": "legiones",
+    "nombre": "Legiones",
+    "frase": "Escudos, campamentos y calzadas",
+    "color": "#C24A3C"
+   },
+   {
+    "id": "ingenieria",
+    "nombre": "Ingeniería",
+    "frase": "Acueductos, termas y hormigón",
+    "color": "#4FA9DE"
+   },
+   {
+    "id": "caida",
+    "nombre": "Caída",
+    "frase": "El fin de un imperio enorme",
+    "color": "#7C93B8"
+   }
+  ]
+ }
 }

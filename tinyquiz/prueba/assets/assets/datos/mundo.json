@@ -36,7 +36,7 @@
   {
    "id": "roma",
    "nombre": "Roma",
-   "estado": "pronto",
+   "estado": "abierto",
    "lat": 44,
    "lon": -50,
    "color": "#E0604A",
