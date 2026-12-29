@@ -90608,7 +90608,7 @@ GP(){var s,r,q=t.t,p=A.a([],q)
 for(s=0;s<9;++s)p.push(s)
 do{B.b.bs(p,this.a.e)
 r=A.a([],q)
-for(s=0;s<p.length;++s)if(p[s]===s)r.push(s)}while(r.length>1)
+for(s=0;s<p.length;++s)if(p[s]===s)r.push(s)}while(r.length!==0)
 return p},
 geO(){var s=this.w
 if(s<=9)s=3
