@@ -354,49 +354,57 @@
     "id": "republica",
     "nombre": "República",
     "frase": "Senadores, votos y discursos",
-    "color": "#3F78CF"
+    "color": "#3F78CF",
+    "abierto": true
    },
    {
     "id": "punicas",
     "nombre": "Púnicas",
     "frase": "Aníbal, sus elefantes y Cartago",
-    "color": "#2FB3A8"
+    "color": "#2FB3A8",
+    "abierto": true
    },
    {
     "id": "cesar",
     "nombre": "César",
     "frase": "La Galia, el Rubicón y los idus de marzo",
-    "color": "#E0604A"
+    "color": "#E0604A",
+    "abierto": true
    },
    {
     "id": "augusto",
     "nombre": "Augusto",
     "frase": "El primer emperador y su paz",
-    "color": "#E2A62B"
+    "color": "#E2A62B",
+    "abierto": true
    },
    {
     "id": "emperadores",
     "nombre": "Emperadores",
     "frase": "De Nerón a Adriano, con un volcán",
-    "color": "#8E5BB5"
+    "color": "#8E5BB5",
+    "abierto": true
    },
    {
     "id": "legiones",
     "nombre": "Legiones",
     "frase": "Escudos, campamentos y calzadas",
-    "color": "#C24A3C"
+    "color": "#C24A3C",
+    "abierto": true
    },
    {
     "id": "ingenieria",
     "nombre": "Ingeniería",
     "frase": "Acueductos, termas y hormigón",
-    "color": "#4FA9DE"
+    "color": "#4FA9DE",
+    "abierto": true
    },
    {
     "id": "caida",
     "nombre": "Caída",
     "frase": "El fin de un imperio enorme",
-    "color": "#7C93B8"
+    "color": "#7C93B8",
+    "abierto": true
    }
   ]
  }

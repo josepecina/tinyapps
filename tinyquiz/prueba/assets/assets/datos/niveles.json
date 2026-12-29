@@ -674,7 +674,15 @@
   "tono": "#FFFFFF",
   "senda": "#E6C48E",
   "roca": 0,
-  "suelo": 6,
+  "suelo": 7,
+  "piso": [
+   "#8CC83F",
+   "#58A838",
+   "#EBDAB6",
+   "#CDB78C",
+   "#EFD79C"
+  ],
+  "textura": 5,
   "niebla": "#DDF0F4",
   "moda": "roma",
   "niveles": [
@@ -777,6 +785,978 @@
     "z": -134,
     "foto": "f_capitolio",
     "texto": "El rey más soberbio te espera arriba. Diez pruebas y Roma será libre."
+   }
+  ]
+ },
+ "republica": {
+  "nombre": "República",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#E2C79B",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#E4EEF2",
+  "moda": "roma",
+  "piso": [
+   "#A9C452",
+   "#7FA53A",
+   "#EDE0C6",
+   "#CFBD9A",
+   "#EFD79C"
+  ],
+  "niveles": [
+   {
+    "id": "re_senado",
+    "nombre": "El Senado",
+    "reino": "República",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_re_curia",
+    "texto": "Trescientos señores con toga y muchas opiniones. ¿Qué te crees?"
+   },
+   {
+    "id": "re_consules",
+    "nombre": "Los dos cónsules",
+    "reino": "República",
+    "juego": "La torre",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_re_consules",
+    "texto": "Dos jefes a la vez, y solo un año. Sube con ellos."
+   },
+   {
+    "id": "re_foro",
+    "nombre": "El Foro",
+    "reino": "República",
+    "juego": "¿Dónde estoy?",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_re_rostra",
+    "texto": "Todos los caminos salen de aquí. ¿Sabes adónde van?"
+   },
+   {
+    "id": "re_plebe",
+    "nombre": "La plebe se planta",
+    "reino": "República",
+    "juego": "Ordena",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_re_plebe",
+    "texto": "Un día, media Roma se fue de Roma. Pon en orden lo que pasó."
+   },
+   {
+    "id": "re_tablas",
+    "nombre": "Las Doce Tablas",
+    "reino": "República",
+    "juego": "Mensaje secreto",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_re_tablas",
+    "texto": "La ley, en bronce y a la vista de todos. Descífrala."
+   },
+   {
+    "id": "re_gansos",
+    "nombre": "Las ocas del Capitolio",
+    "reino": "República",
+    "juego": "El mentiroso",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_re_gansos",
+    "texto": "Los perros dormían; las ocas, no. ¿Quién se lo inventa?"
+   },
+   {
+    "id": "re_via",
+    "nombre": "La vía Apia",
+    "reino": "República",
+    "juego": "Cifras",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_re_via",
+    "texto": "La reina de las carreteras. Calcula sus números a ojo."
+   },
+   {
+    "id": "re_elecciones",
+    "nombre": "Las elecciones",
+    "reino": "República",
+    "juego": "El intruso",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_re_elecciones",
+    "texto": "Todos quieren tu voto. Aquí sobra uno."
+   },
+   {
+    "id": "re_domus",
+    "nombre": "La casa romana",
+    "reino": "República",
+    "juego": "La palabra",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_re_domus",
+    "texto": "Pasa, no te quedes en la puerta. ¿Cómo se llamaba cada cosa?"
+   },
+   {
+    "id": "re_cincinato",
+    "nombre": "El campo de Cincinato",
+    "reino": "República",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_re_cincinato",
+    "texto": "Le dieron todo el poder y lo devolvió a los quince días. ¿Y tú?"
+   }
+  ]
+ },
+ "punicas": {
+  "nombre": "Guerras Púnicas",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#EBCF9A",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#D9EDF6",
+  "moda": "roma",
+  "piso": [
+   "#B9C75A",
+   "#93AE4A",
+   "#F1E2C2",
+   "#D9BE93",
+   "#EFD79C"
+  ],
+  "nieveZ": [
+   -94,
+   -85,
+   -72,
+   -64
+  ],
+  "niveles": [
+   {
+    "id": "pu_puerto",
+    "nombre": "El puerto de Cartago",
+    "reino": "Guerras Púnicas",
+    "juego": "¿Dónde estoy?",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_pu_cothon",
+    "texto": "Un puerto redondo con garaje para barcos. ¿Te sabes el mapa?"
+   },
+   {
+    "id": "pu_corvus",
+    "nombre": "El puente con garfio",
+    "reino": "Guerras Púnicas",
+    "juego": "El puente",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_pu_corvus",
+    "texto": "Los romanos no sabían pelear en el mar. Así que se llevaron la tierra encima."
+   },
+   {
+    "id": "pu_juramento",
+    "nombre": "La promesa de Aníbal",
+    "reino": "Guerras Púnicas",
+    "juego": "Quién es quién",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_pu_juramento",
+    "texto": "Con nueve años prometió no ser nunca amigo de Roma. Y cumplió."
+   },
+   {
+    "id": "pu_sagunto",
+    "nombre": "El cerco de Sagunto",
+    "reino": "Guerras Púnicas",
+    "juego": "¿Más o menos?",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_pu_sagunto",
+    "texto": "Ocho meses aguantó la ciudad. ¿Más o menos?"
+   },
+   {
+    "id": "pu_rodano",
+    "nombre": "Elefantes en balsa",
+    "reino": "Guerras Púnicas",
+    "juego": "Anagrama",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_pu_balsa",
+    "texto": "Un río, treinta y tantos elefantes y ningún puente. ¡Menudo lío de letras!"
+   },
+   {
+    "id": "pu_alpes",
+    "nombre": "Los Alpes",
+    "reino": "Guerras Púnicas",
+    "juego": "Pistas",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_pu_alpes",
+    "texto": "Nieve, frío y elefantes. Sigue las pistas antes de que se borren."
+   },
+   {
+    "id": "pu_cannas",
+    "nombre": "La trampa de Cannas",
+    "reino": "Guerras Púnicas",
+    "juego": "Las trampillas",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_pu_cannas",
+    "texto": "Los romanos entraron contentos. Cuidado con lo que pisas."
+   },
+   {
+    "id": "pu_cartagena",
+    "nombre": "Escipión en Cartagena",
+    "reino": "Guerras Púnicas",
+    "juego": "Cinco letras",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_pu_cartagena",
+    "texto": "La laguna bajó y Escipión pasó andando. Encuentra la palabra."
+   },
+   {
+    "id": "pu_siracusa",
+    "nombre": "Los inventos de Arquímedes",
+    "reino": "Guerras Púnicas",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_pu_arquimedes",
+    "texto": "Un sabio contra toda una flota. Pon sus cosas en orden."
+   },
+   {
+    "id": "pu_zama",
+    "nombre": "Zama",
+    "reino": "Guerras Púnicas",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_pu_zama",
+    "texto": "Aníbal contra Escipión. Ochenta elefantes corriendo hacia ti. ¿Listo?"
+   }
+  ]
+ },
+ "cesar": {
+  "nombre": "Julio César",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#DDBB86",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#DCEEE6",
+  "moda": "roma",
+  "piso": [
+   "#8CC24E",
+   "#5E9F3C",
+   "#EFE2C8",
+   "#D2C0A0",
+   "#E9D6A2"
+  ],
+  "niveles": [
+   {
+    "id": "ce_piratas",
+    "nombre": "César y los piratas",
+    "reino": "Julio César",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_ce_piratas",
+    "texto": "Lo secuestraron y les pidió que subieran el rescate. ¿Te lo crees?"
+   },
+   {
+    "id": "ce_galia",
+    "nombre": "La aldea gala",
+    "reino": "Julio César",
+    "juego": "El intruso",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_ce_galia",
+    "texto": "Chozas, bigotes y mucho ruido. Aquí hay alguien que no pinta nada."
+   },
+   {
+    "id": "ce_alesia",
+    "nombre": "El cerco de Alesia",
+    "reino": "Julio César",
+    "juego": "La torre",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_ce_alesia",
+    "texto": "Un muro para que no salgan. Y otro para que no entren. Sube."
+   },
+   {
+    "id": "ce_rin",
+    "nombre": "Un puente en diez días",
+    "reino": "Julio César",
+    "juego": "Mensaje secreto",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_ce_rin",
+    "texto": "César mandaba cartas en clave. A ver si las lees."
+   },
+   {
+    "id": "ce_rubicon",
+    "nombre": "El Rubicón",
+    "reino": "Julio César",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_ce_rubicon",
+    "texto": "Un río pequeñito que lo cambió todo. La suerte está echada."
+   },
+   {
+    "id": "ce_cleopatra",
+    "nombre": "La sorpresa de Cleopatra",
+    "reino": "Julio César",
+    "juego": "La palabra",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_ce_cleopatra",
+    "texto": "La reina se coló en palacio dentro de un saco. ¿Qué palabra es?"
+   },
+   {
+    "id": "ce_triunfo",
+    "nombre": "Vine, vi, vencí",
+    "reino": "Julio César",
+    "juego": "Cifras",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_ce_triunfo",
+    "texto": "Cuatro desfiles en un mes. Ponle número a la fiesta."
+   },
+   {
+    "id": "ce_calendario",
+    "nombre": "El año más largo",
+    "reino": "Julio César",
+    "juego": "Quién es quién",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_ce_calendario",
+    "texto": "Un año de 445 días. ¿Quién tuvo la culpa?"
+   },
+   {
+    "id": "ce_idus",
+    "nombre": "Los idus de marzo",
+    "reino": "Julio César",
+    "juego": "El mentiroso",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_ce_idus",
+    "texto": "Un adivino avisó. Aquí uno miente, y no es el adivino."
+   },
+   {
+    "id": "ce_templo",
+    "nombre": "La estrella de César",
+    "reino": "Julio César",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_ce_templo",
+    "texto": "Un cometa cruzó el cielo siete noches. Te toca brillar."
+   }
+  ]
+ },
+ "augusto": {
+  "nombre": "Augusto",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#F0DDB8",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#E6F0F8",
+  "moda": "roma",
+  "piso": [
+   "#A6D66A",
+   "#7DBE58",
+   "#FBF6EC",
+   "#E3D9CC",
+   "#F1DDA8"
+  ],
+  "niveles": [
+   {
+    "id": "au_accio",
+    "nombre": "La batalla de Accio",
+    "reino": "Augusto",
+    "juego": "Trivial",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_au_accio",
+    "texto": "Barcos, fuego y una reina con prisa. ¿Quién se quedará con todo?"
+   },
+   {
+    "id": "au_paz",
+    "nombre": "El altar de la Paz",
+    "reino": "Augusto",
+    "juego": "Cinco letras",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_au_arapacis",
+    "texto": "Doscientos años de calma empiezan con una palabra. Encuéntrala."
+   },
+   {
+    "id": "au_casa",
+    "nombre": "La casa de Augusto",
+    "reino": "Augusto",
+    "juego": "Memoria",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_au_casaug",
+    "texto": "Mandaba en medio mundo y dormía en un cuartito. ¿Te acordarás?"
+   },
+   {
+    "id": "au_poetas",
+    "nombre": "El jardín de los poetas",
+    "reino": "Augusto",
+    "juego": "Anagrama",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_au_poetas",
+    "texto": "A Virgilio se le han caído las letras. Ayúdale."
+   },
+   {
+    "id": "au_reloj",
+    "nombre": "El reloj de sol gigante",
+    "reino": "Augusto",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_au_relojsol",
+    "texto": "La aguja es un obelisco de Egipto. Pon las cosas en su hora."
+   },
+   {
+    "id": "au_bomberos",
+    "nombre": "Los primeros bomberos",
+    "reino": "Augusto",
+    "juego": "Quién es quién",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_au_vigiles",
+    "texto": "¡Fuego! Alguien se dejó el brasero encendido. ¿Quién?"
+   },
+   {
+    "id": "au_marmol",
+    "nombre": "De ladrillo a mármol",
+    "reino": "Augusto",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_au_obra",
+    "texto": "Ochenta y dos templos arreglados en un año. ¿Verdad o cuento?"
+   },
+   {
+    "id": "au_correo",
+    "nombre": "El correo de Augusto",
+    "reino": "Augusto",
+    "juego": "Mensaje secreto",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_au_correo",
+    "texto": "Noticias al galope por todo el Imperio. Lee la carta."
+   },
+   {
+    "id": "au_bosque",
+    "nombre": "El bosque de las águilas",
+    "reino": "Augusto",
+    "juego": "Sopa de letras",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_au_teutoburgo",
+    "texto": "Tres legiones entraron en el bosque. Busca lo que se perdió."
+   },
+   {
+    "id": "au_mausoleo",
+    "nombre": "Una ciudad de mármol",
+    "reino": "Augusto",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_au_mausoleo",
+    "texto": "«¿He hecho bien mi papel?», preguntó al final. Ahora te toca a ti."
+   }
+  ]
+ },
+ "emperadores": {
+  "nombre": "Emperadores",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#E3BE93",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#EADFE0",
+  "moda": "roma",
+  "piso": [
+   "#A3C457",
+   "#7CA13E",
+   "#F0D9BE",
+   "#D8AE8C",
+   "#EFD79C"
+  ],
+  "niveles": [
+   {
+    "id": "em_neron",
+    "nombre": "La Casa Dorada de Nerón",
+    "reino": "Emperadores",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_em_neron",
+    "texto": "Canta fatal, pero nadie se atreve a irse. ¿Qué es verdad?"
+   },
+   {
+    "id": "em_gladiadores",
+    "nombre": "La escuela de gladiadores",
+    "reino": "Emperadores",
+    "juego": "Las trampillas",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_em_ludus",
+    "texto": "Aquí se entrena con espadas de madera. Y se cae mucha gente."
+   },
+   {
+    "id": "em_circo",
+    "nombre": "El Circo Máximo",
+    "reino": "Emperadores",
+    "juego": "Cinco letras",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_em_circo",
+    "texto": "Siete vueltas y doscientos mil gritos. ¡Una palabra, rápido!"
+   },
+   {
+    "id": "em_pompeya",
+    "nombre": "Pompeya",
+    "reino": "Emperadores",
+    "juego": "Restaura",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_em_pompeya",
+    "texto": "El volcán lo rompió todo. Vuelve a juntarlo."
+   },
+   {
+    "id": "em_trajano",
+    "nombre": "La columna de Trajano",
+    "reino": "Emperadores",
+    "juego": "La palabra",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_em_trajano",
+    "texto": "Un cómic de piedra que sube y sube. Pon tú las letras."
+   },
+   {
+    "id": "em_panteon",
+    "nombre": "El Panteón de Adriano",
+    "reino": "Emperadores",
+    "juego": "Pistas",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_em_panteon",
+    "texto": "Tiene un agujero en el techo y no es un error. Pista a pista."
+   },
+   {
+    "id": "em_muro",
+    "nombre": "El muro de Adriano",
+    "reino": "Emperadores",
+    "juego": "¿Dónde estoy?",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_em_muro",
+    "texto": "Aquí se acaba Roma. O empieza, según se mire."
+   },
+   {
+    "id": "em_termas",
+    "nombre": "Las termas",
+    "reino": "Emperadores",
+    "juego": "Memoria",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_em_termas",
+    "texto": "Agua fría, agua templada y agua que quema. ¿Te acuerdas de cuál era?"
+   },
+   {
+    "id": "em_marco",
+    "nombre": "El emperador filósofo",
+    "reino": "Emperadores",
+    "juego": "Mensaje secreto",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_em_marco",
+    "texto": "Escribía de noche, en su tienda, solo para él. Léelo tú."
+   },
+   {
+    "id": "em_coliseo",
+    "nombre": "El Coliseo",
+    "reino": "Emperadores",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_em_coliseo",
+    "texto": "Cincuenta mil personas te están mirando. Sin presión."
+   }
+  ]
+ },
+ "legiones": {
+  "nombre": "Legiones",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#D2B48A",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#E3EDF6",
+  "moda": "roma",
+  "piso": [
+   "#A2BF5E",
+   "#7D9D48",
+   "#DCD3C4",
+   "#B7AC9C",
+   "#D9CDB4"
+  ],
+  "nieveZ": [
+   -400,
+   -399,
+   -66,
+   -56
+  ],
+  "niveles": [
+   {
+    "id": "le_alistar",
+    "nombre": "¡Siguiente!",
+    "reino": "Legiones",
+    "juego": "El intruso",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_le_alistar",
+    "texto": "Te miden, te dan un casco y firmas por veinticinco años. ¿Qué sobra aquí?"
+   },
+   {
+    "id": "le_marcha",
+    "nombre": "Las mulas de Mario",
+    "reino": "Legiones",
+    "juego": "¿Más o menos?",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_le_marcha",
+    "texto": "Treinta kilos a la espalda y treinta kilómetros por delante. ¿O más?"
+   },
+   {
+    "id": "le_tortuga",
+    "nombre": "La tortuga",
+    "reino": "Legiones",
+    "juego": "Cinco letras",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_le_tortuga9",
+    "texto": "Mi formación favorita, no te voy a mentir. Busca la palabra."
+   },
+   {
+    "id": "le_castra",
+    "nombre": "El campamento",
+    "reino": "Legiones",
+    "juego": "Ordena",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_le_castra",
+    "texto": "Se monta cada tarde y se quita cada mañana. Pon orden."
+   },
+   {
+    "id": "le_aguila",
+    "nombre": "El águila",
+    "reino": "Legiones",
+    "juego": "Quién es quién",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_le_aguila9",
+    "texto": "El que la pierde se lleva la bronca del siglo. ¿Quién la tiene?"
+   },
+   {
+    "id": "le_maquinas",
+    "nombre": "Máquinas de guerra",
+    "reino": "Legiones",
+    "juego": "La torre",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_le_maquinas",
+    "texto": "Catapultas, ballestas y una torre con ruedas. ¡Arriba!"
+   },
+   {
+    "id": "le_limes",
+    "nombre": "La frontera helada",
+    "reino": "Legiones",
+    "juego": "Anagrama",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_le_limes",
+    "texto": "Con este frío hasta las letras tiemblan."
+   },
+   {
+    "id": "le_rancho",
+    "nombre": "La hora del rancho",
+    "reino": "Legiones",
+    "juego": "La palabra",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_le_rancho",
+    "texto": "Hay gachas. Otra vez. ¿Qué palabra se cuece?"
+   },
+   {
+    "id": "le_entreno",
+    "nombre": "El entrenamiento",
+    "reino": "Legiones",
+    "juego": "Sopa de letras",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_le_entreno",
+    "texto": "Espadas de madera que pesan el doble. Busca y no te canses."
+   },
+   {
+    "id": "le_fortaleza",
+    "nombre": "La fortaleza",
+    "reino": "Legiones",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_le_fortaleza",
+    "texto": "La última guardia es tuya. Que no pase nadie."
+   }
+  ]
+ },
+ "ingenieria": {
+  "nombre": "Ingeniería",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#E6C890",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#EAF0EC",
+  "moda": "roma",
+  "piso": [
+   "#C9C65C",
+   "#A3B148",
+   "#F0E4CC",
+   "#D3C1A0",
+   "#EFD79C"
+  ],
+  "niveles": [
+   {
+    "id": "in_calzada",
+    "nombre": "Una carretera recta",
+    "reino": "Ingeniería",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_in_calzada9",
+    "texto": "Zanja, piedra gorda, grava y losas. ¿En qué orden era?"
+   },
+   {
+    "id": "in_agua",
+    "nombre": "El agua que baja sola",
+    "reino": "Ingeniería",
+    "juego": "Trivial",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_in_fuentec",
+    "texto": "Ni bombas ni motores: solo cuesta abajo. ¿Cuánto sabes?"
+   },
+   {
+    "id": "in_hormigon",
+    "nombre": "La receta secreta",
+    "reino": "Ingeniería",
+    "juego": "Anagrama",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_in_hormigon",
+    "texto": "Ceniza de volcán, cal y agua de mar. Mezcla las letras."
+   },
+   {
+    "id": "in_molinos",
+    "nombre": "La fábrica de harina",
+    "reino": "Ingeniería",
+    "juego": "Cifras",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_in_molinos",
+    "texto": "Dieciséis ruedas en escalera. A ojo, ¿cuánto muelen?"
+   },
+   {
+    "id": "in_alcantara",
+    "nombre": "El puente de Alcántara",
+    "reino": "Ingeniería",
+    "juego": "El puente",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_in_alcantara",
+    "texto": "«Este puente durará siempre», escribió su autor. Pues crúzalo."
+   },
+   {
+    "id": "in_calor",
+    "nombre": "Calefacción por el suelo",
+    "reino": "Ingeniería",
+    "juego": "Memoria",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_in_hipocausto",
+    "texto": "Pies calentitos hace dos mil años. ¿Te acuerdas de todo?"
+   },
+   {
+    "id": "in_vidrio",
+    "nombre": "El soplador de vidrio",
+    "reino": "Ingeniería",
+    "juego": "Sopa de letras",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_in_vidrio",
+    "texto": "Sopla despacio… y encuentra las palabras."
+   },
+   {
+    "id": "in_oro",
+    "nombre": "La montaña que reventó",
+    "reino": "Ingeniería",
+    "juego": "¿Dónde estoy?",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_in_medulas",
+    "texto": "Metieron un río dentro de una montaña. ¿Dónde fue?"
+   },
+   {
+    "id": "in_faro",
+    "nombre": "El faro que no se apaga",
+    "reino": "Ingeniería",
+    "juego": "Mensaje secreto",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_in_torrehercules",
+    "texto": "Lleva dos mil años mandando señales. Descífralas."
+   },
+   {
+    "id": "in_segovia",
+    "nombre": "El acueducto de Segovia",
+    "reino": "Ingeniería",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_in_segovia",
+    "texto": "Veinte mil piedras y ni gota de cemento. Tú tampoco te caigas."
+   }
+  ]
+ },
+ "caida": {
+  "nombre": "La caída",
+  "ancho": 4,
+  "tono": "#FFFFFF",
+  "senda": "#DDB98A",
+  "roca": 0,
+  "suelo": 7,
+  "textura": 5,
+  "niebla": "#F0E2D2",
+  "moda": "roma",
+  "piso": [
+   "#CDB45A",
+   "#B08F42",
+   "#E6D9C4",
+   "#C2AF98",
+   "#E9D2A0"
+  ],
+  "niveles": [
+   {
+    "id": "ca_crisis",
+    "nombre": "La moneda que no vale nada",
+    "reino": "La caída",
+    "juego": "Verdad o mito",
+    "x": 1.4,
+    "z": -4.0,
+    "foto": "f_ca_crisis",
+    "texto": "El pan sube, la plata desaparece. ¿Qué es verdad y qué es cuento?"
+   },
+   {
+    "id": "ca_muralla",
+    "nombre": "La muralla a toda prisa",
+    "reino": "La caída",
+    "juego": "La palabra",
+    "x": -1.4,
+    "z": -18.4,
+    "foto": "f_ca_aureliana",
+    "texto": "Cuatro años y diecinueve kilómetros. Letra a letra."
+   },
+   {
+    "id": "ca_cuatro",
+    "nombre": "Cuatro emperadores a la vez",
+    "reino": "La caída",
+    "juego": "Quién es quién",
+    "x": 1.4,
+    "z": -32.8,
+    "foto": "f_ca_tetrarcas",
+    "texto": "Se abrazan, pero no se fían. ¿Quién es el tuyo?"
+   },
+   {
+    "id": "ca_constantino",
+    "nombre": "La señal en el cielo",
+    "reino": "La caída",
+    "juego": "El mentiroso",
+    "x": -1.4,
+    "z": -47.2,
+    "foto": "f_ca_milvio",
+    "texto": "Constantino vio algo y cambió el mundo. Aquí uno se lo inventa."
+   },
+   {
+    "id": "ca_nueva",
+    "nombre": "La ciudad nueva",
+    "reino": "La caída",
+    "juego": "Cinco letras",
+    "x": 1.4,
+    "z": -61.6,
+    "foto": "f_ca_constantinopla",
+    "texto": "Roma se muda. Encuentra la palabra antes de que cierren la puerta."
+   },
+   {
+    "id": "ca_alarico",
+    "nombre": "El rescate de Alarico",
+    "reino": "La caída",
+    "juego": "Las trampillas",
+    "x": -1.4,
+    "z": -76.0,
+    "foto": "f_ca_alarico",
+    "texto": "Pidió oro, seda y pimienta. Cuidado dónde te colocas."
+   },
+   {
+    "id": "ca_atila",
+    "nombre": "Atila",
+    "reino": "La caída",
+    "juego": "Ordena",
+    "x": 1.4,
+    "z": -90.4,
+    "foto": "f_ca_atila",
+    "texto": "Donde pisaba su caballo, decían, no crecía la hierba. Pon orden."
+   },
+   {
+    "id": "ca_ultimo",
+    "nombre": "El último emperador",
+    "reino": "La caída",
+    "juego": "Mensaje secreto",
+    "x": -1.4,
+    "z": -104.8,
+    "foto": "f_ca_romulin",
+    "texto": "Era casi un niño y se llamaba como el primero. Dejó una nota."
+   },
+   {
+    "id": "ca_oriente",
+    "nombre": "Mil años más",
+    "reino": "La caída",
+    "juego": "Restaura",
+    "x": 1.4,
+    "z": -119.2,
+    "foto": "f_ca_sofia",
+    "texto": "La otra mitad siguió como si nada. Junta los trozos."
+   },
+   {
+    "id": "ca_hoy",
+    "nombre": "Roma, hoy",
+    "reino": "La caída",
+    "juego": "Batalla final",
+    "x": 0.2,
+    "z": -134,
+    "foto": "f_ca_foroh",
+    "texto": "Las ruinas siguen aquí. Y tú, después de todo el viaje, también."
    }
   ]
  }
