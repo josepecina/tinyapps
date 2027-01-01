@@ -30,7 +30,7 @@ export const REGIONES = [
 ]; REGIONES.forEach((r, i) => { r.niveles = L.TOTAL + 20 * i; r.k = i; });          // cada pueblo, 20 batallas más que el anterior: 300, 320, 340… Se pueden añadir más cuando queramos: lo que ya has abierto no se cierra nunca
 export const TROPAS_MUNDO = REGIONES.map((r) => r.u);
 export const jugables = () => [...Array.from({ length: L.ULTIMO }, (_, i) => i + 1), ...Object.keys(L.CLAVE).map(Number)];
-export const totalEst = () => Object.values(D.estrellas).reduce((a, b) => a + b, 0), maxEst = () => jugables().length * 3, conquista = () => Math.round(totalEst() / maxEst() * 100);
+export const totalEst = () => Object.values(D.estrellas).reduce((a, b) => a + b, 0), maxEst = () => jugables().length * 3, conquista = () => Math.floor(totalEst() / maxEst() * 100);
 export const abierto = (n) => n > L.ULTIMO || n === 1 || (D.estrellas[n - 1] || 0) > 0 || (D.estrellas[n] || 0) > 0 || Q.has('todo') || D.todo;          // en la prueba, los especiales (60, 68…) están siempre abiertos
 export const etapa = () => Q.has('et') ? +Q.get('et') : D.todo ? 9 : Math.min(9, Math.floor(conquista() / 10));
 // ---- mejoras: 6 piezas por tropa, 30 niveles (6 tramos de 5). Cada pieza hace UNA cosa y tiene SU dibujo en cada tropa (iconos/z_<tropa>_<pieza>.webp). El tope sube con lo que conquistas
