@@ -1,5 +1,5 @@
 // TinyQuiz · la app instalada vive en el móvil. Cada archivo se guarda con su HUELLA (archivos.json): si no ha cambiado, sale del móvil al instante, sin preguntar a la red; si ha cambiado, se baja solo ese.
-const C = 'tinyquiz-r8', B = self.registration.scope; let M = null, pide = null;
+const C = 'tinyquiz-r10', B = self.registration.scope; let M = null, pide = null;
 const lista = () => pide ||= fetch(B + 'archivos.json', { cache: 'no-store' }).then((r) => r.json()).then(async (j) => { M = j; await (await caches.open(C)).put(B + 'archivos.json', new Response(JSON.stringify(j))); return j; }).catch(async () => { const r = await caches.match(B + 'archivos.json'); return (M = r ? await r.json() : {}); }).finally(() => setTimeout(() => { pide = null; }, 15000));
 const llave = (r, h) => B + r + '?h=' + h;
 self.addEventListener('install', () => self.skipWaiting());
