@@ -208,7 +208,7 @@ export const LOGROSP = [
   F('retirada','menta',kp('retirada'),'Retira # escuadrones con Premium',[[3,'Buen ojo'],[15,'A salvo'],[50,'Con cabeza'],[150,'Siempre a tiempo'],[400,'Ninguno atrás']])
 ].flat().map((l) => ({ ...l, id: 'p_' + l.id, prem: true }));
 export const porCobrar = () => [...LOGROS, ...(D.prem ? LOGROSP : [])].filter((l) => !D.cobrados.includes(l.id) && l.f() >= l.m).length;
-export const VERSION = { n: '13', cuando: (typeof document !== 'undefined' && document.querySelector('meta[name=compilado]')?.content) || '' };
+export const VERSION = { n: '14', cuando: (typeof document !== 'undefined' && document.querySelector('meta[name=compilado]')?.content) || '' };
 
 // prueba de Jose (P13): una sola vez, un veterano de cada tropa para verlos en el campo
 if (D.pruebaVet !== '13') { D.pruebaVet = '13'; TROPAS.forEach((_, t) => { D.guardia[t] = [...guardiaDe(t), 6.2 + t * .09].sort((a, b) => b - a); }); salva(); }
